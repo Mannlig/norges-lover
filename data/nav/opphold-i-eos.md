@@ -1,11 +1,11 @@
-<!-- innholds-hash: 0fb5cf864df0f641dd7813c0538249574d88937a14bc3c4c466d02c41934af67 -->
+<!-- innholds-hash: 9d07354aaafdbe3796a418f495d46f9d876a277548d3d14f8cf6039900d98b26 -->
 
 # Opphold i EØS eller Sveits - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/opphold-i-eos
-- **Sist oppdatert i arkivet:** 2026-11-07T01:03:29Z
+- **Sist oppdatert i arkivet:** 2026-11-29T05:22:48Z
 
 ## Innhold
 
@@ -357,7 +357,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -367,7 +367,7 @@ Ring oss på +47 21 07 37 00
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -387,3 +387,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: 3a38abc54cc85690f819a01e850da4a1066f8cd42f5f33891612ad896848ef6f -->
+<!-- innholds-hash: 1cf849b20817fd91a907e7784a64afc80b6f1808f33fa8f9f1253836a02b1649 -->
 
 # Avtalefestet pensjon (AFP) i offentlig sektor, født før 1963 - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/afp-offentlig
-- **Sist oppdatert i arkivet:** 2026-11-07T01:08:22Z
+- **Sist oppdatert i arkivet:** 2026-11-29T05:27:46Z
 
 ## Innhold
 
@@ -14,14 +14,6 @@ Pengestøtte
 ## Avtalefestet pensjon (AFP) i offentlig sektor, født før 1963
 
 En tidligpensjonsordning for deg som jobber i offentlig sektor og er født før 1963.
-
-Hadde du AFP fra SPK i 2025 og var under 65 år?
-
-Da vil Nav beregne et etteroppgjør for deg i løpet av høsten.
-
-Nav sjekker om du har tjent mer eller mindre enn inntekten du oppga til Nav at du forventet å ha. Etteroppgjøret kan gjøre at du får etterbetalt AFP eller må betale tilbake AFP.
-
-Når du får brev fra Nav om etteroppgjøret, må du sjekke at opplysningene stemmer, se [etteroppgjør](https://www.nav.no/afp-offentlig#etteroppgjor).
 
 ### Hvem kan få?
 
@@ -379,10 +371,6 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 
 ### Når du har AFP i offentlig sektor
 
-AFP i offentlig sektor reguleres hvert år med gjennomsnittet av pris- og lønnsveksten. AFP øker med 4,69 prosent fra 1. mai 2026.
-
-Du vil se den nye satsen på utbetalingen for juni. Sammen med utbetalingen i juni får du også etterbetalt økning av pensjon for mai måned hvis du hadde pensjon i mai.
-
 #### Utbetaling og skatt
 
 Når du logger inn på [utbetalingsoversikten](https://tjenester.nav.no/utbetalingsoversikt/), får du informasjon fra Nav og Statens pensjonskasse:
@@ -670,7 +658,7 @@ AFP-pensjonister kan også søke om [frivillig medlemskap](https://www.nav.no/fr
 
 [Lov om avtalefestet pensjon for medlemmer av Statens pensjonskasse (lovdata.no)](https://lovdata.no/dokument/NL/lov/2010-06-25-28)
 
-Oppdatert 03.11.2026
+Oppdatert 27.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -684,7 +672,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -694,7 +682,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -715,3 +703,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-28** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

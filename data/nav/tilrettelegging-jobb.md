@@ -1,11 +1,11 @@
-<!-- innholds-hash: 236ca1938fa02fe841912ecbf4e96e390a1e832bf48a2a005e8bdac5126a9ac3 -->
+<!-- innholds-hash: 455a6ca0494255e471a16432a5a77c643ececb90e09117cbbeb3f4da11a2acaf -->
 
 # Trenger tilrettelegging på jobb eller i utdanning - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tilrettelegging-jobb
-- **Sist oppdatert i arkivet:** 2026-11-07T01:23:11Z
+- **Sist oppdatert i arkivet:** 2026-11-29T05:42:42Z
 
 ## Innhold
 
@@ -125,6 +125,10 @@ Programvare som støtter lese- og skrivearbeid for deg som har lese- og skriveva
 
 Gir støtte til taxi til og fra jobb eller utdanning når du har vanskeligheter med å forflytte deg.
 
+[Tolking for døve, døvblinde og hørselshemmede](https://www.nav.no/tolking-for-dove-dovblinde-horselshemmede)
+
+Tolketjenesten utfører tolkeoppdrag for døve, døvblinde og hørselshemmede.
+
 ### Tilskuddsordninger
 
 Dersom du har behov for hjelpemidler som ikke lånes ut av Nav, finnes det tilskuddsordninger som kan dekke beløpet eller deler av det.
@@ -160,7 +164,7 @@ Gir studiestøtte og stipend under utdanning
 
 PENGESTØTTE FRA LÅNEKASSEN
 
-Oppdatert 18.09.2026
+Oppdatert 20.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -182,7 +186,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -203,3 +207,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

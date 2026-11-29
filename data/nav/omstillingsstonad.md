@@ -1,11 +1,11 @@
-<!-- innholds-hash: 0292f93d2de8742efd23f26f15e54a2a8fa2414233e11c933ff0f41e076a5e7c -->
+<!-- innholds-hash: 064a0fef80be906418f21c8736540066a26f87acf9ce948861e4483f5fc7bd77 -->
 
 # Omstillingsstønad - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/omstillingsstonad
-- **Sist oppdatert i arkivet:** 2026-11-07T01:02:44Z
+- **Sist oppdatert i arkivet:** 2026-11-29T05:22:05Z
 
 ## Innhold
 
@@ -866,7 +866,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -876,7 +876,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -896,3 +896,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

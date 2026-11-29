@@ -1,11 +1,11 @@
-<!-- innholds-hash: 7fd33aa09d32d417972d5122a8a8e05d7d1e1d0bc439853a68a00f6308de98f9 -->
+<!-- innholds-hash: a19316d97fc6578db49780e3836ecc82c608acb6c13cab0609cc8f12900701f7 -->
 
 # Varig tilrettelagt arbeid - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/varig-tilrettelagt-arbeid
-- **Sist oppdatert i arkivet:** 2026-11-07T01:07:40Z
+- **Sist oppdatert i arkivet:** 2026-11-29T05:26:57Z
 
 ## Innhold
 
@@ -74,7 +74,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 | Saken gjelder | Forventa saksbehandlingstid |
 | --- | --- |
 | Klage til Nav-enhet | 5 måneder |
-| Klage til Nav klageinstans | 5 måneder |
+| Klage til Nav klageinstans | 9 måneder |
 
 ### Når du får varig tilrettelagt arbeid
 
@@ -115,7 +115,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -125,7 +125,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -145,3 +145,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

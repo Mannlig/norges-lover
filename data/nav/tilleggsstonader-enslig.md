@@ -1,11 +1,11 @@
-<!-- innholds-hash: 96a0d4e3b5b0c107f092b56681f58b287f8a2bcbb1b31224fa81a3c4de9bf428 -->
+<!-- innholds-hash: a2d4307b9685c9c989e159facdc0d4bb7d9a675dda74ea9e62cfb64b6d62b5ee -->
 
 # Tilleggsstønader til enslig mor eller far - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tilleggsstonader-enslig
-- **Sist oppdatert i arkivet:** 2026-11-07T01:28:56Z
+- **Sist oppdatert i arkivet:** 2026-11-29T05:48:20Z
 
 ## Innhold
 
@@ -478,7 +478,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Finn ditt Nav-kontor](https://www.nav.no/sok-nav-kontor)
 
@@ -488,7 +488,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -508,3 +508,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

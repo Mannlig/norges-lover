@@ -1,11 +1,11 @@
-<!-- innholds-hash: 9554adc8e6ab9b660bf727da9f86d640d5f906a81e8b4aa8d62d3de2486c60f9 -->
+<!-- innholds-hash: cda9eceed61ded5f64b5ff84d0fe1d45aaa41e149cbf97ac9ab945e075ece170 -->
 
 # Har vansker med tale og språk - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tale-sprak
-- **Sist oppdatert i arkivet:** 2026-11-07T01:21:04Z
+- **Sist oppdatert i arkivet:** 2026-11-29T05:40:36Z
 
 ## Innhold
 
@@ -159,7 +159,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -180,3 +180,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

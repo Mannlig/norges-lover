@@ -1,11 +1,11 @@
-<!-- innholds-hash: c8279fbcf55653f2bcad29567aa11d02c1d2f4d4f0a9ab0dff9154757556a3f3 -->
+<!-- innholds-hash: bdbb2a3b8cce99143f89cbac12920b07f8c4893491d70412877d252b05e6e77b -->
 
 # Har pensjon - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/har-pensjon
-- **Sist oppdatert i arkivet:** 2026-11-07T01:09:50Z
+- **Sist oppdatert i arkivet:** 2026-11-29T05:29:14Z
 
 ## Innhold
 
@@ -22,16 +22,6 @@ Logg inn for å endre pensjonen din og se brev og beregninger:
 [Din pensjon](https://www.nav.no/no/ditt-nav/flere-tjenester/din-pensjon)
 
 ### Utbetalinger og skatt
-
-Økt minstepensjon
-
-Det er bestemt at satsene for minstepensjon skal øke med 8000 kroner i året fra 1. mai 2026. Økningen gjelder den gamle alderspensjonen for dem født i 1953 eller tidligere, og blir gradvis lavere til og med 1962-kullet. De fleste som får økt sats, vil få etterbetalt i løpet av september.
-
-#### Har du offentlig tjenestepensjon?
-
-Hvis du er født før 1963 og har offentlig tjenestepensjon, skal pensjonene samordnes. Det betyr at når alderspensjonen fra folketrygden (Nav) øker, vil tjenestepensjonen reduseres.
-
-Etterbetalingen og nytt fast beløp kommer senere i høst når samordningen er klar. Les mer om endringen på [regjeringen.no](https://www.regjeringen.no/no/aktuelt/minstepensjonistene-far-okt-pensjon-i-september/id3167312/)
 
 Logg inn for å se utbetalingene dine:
 
@@ -357,7 +347,7 @@ Her får du en samlet oversikt over dine opptjente pensjonsrettigheter og privat
 
 En tjeneste fra Forbrukerrådet. Her kan du sammenligne private pensjonstjenester og få nyttige råd om pensjon og pensjonssparing.
 
-Oppdatert 06.10.2026
+Oppdatert 09.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -371,7 +361,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -381,7 +371,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -402,3 +392,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)
