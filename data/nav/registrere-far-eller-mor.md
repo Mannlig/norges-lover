@@ -1,11 +1,11 @@
-<!-- innholds-hash: 470916100424f1268cf3555efdef460b955acc9512372ce69445c38fababf69e -->
+<!-- innholds-hash: f34f3d219345cbee6337a96e555e1765c405472f9d52e43497280622a81e445e -->
 
 # Vil registrere farskap, morskap eller medmorskap - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/registrere-far-eller-mor
-- **Sist oppdatert i arkivet:** 2026-11-06T16:00:40Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:25:15Z
 
 ## Innhold
 
@@ -357,7 +357,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -367,7 +367,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -386,3 +386,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

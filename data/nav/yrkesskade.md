@@ -1,11 +1,11 @@
-<!-- innholds-hash: 2938249dbf1439f3f6b60c86e1e92a9aee3ab59d6955505624503094d3a3eaa8 -->
+<!-- innholds-hash: 5c9ba19bb56f641fa28293fa1e7426a1c0bfea81438dca3212bb6a574ac8c97e -->
 
 # Har blitt skadet under arbeid, undervisning, rednings- eller militærtjeneste - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/yrkesskade
-- **Sist oppdatert i arkivet:** 2026-11-06T15:50:36Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:15:13Z
 
 ## Innhold
 
@@ -356,7 +356,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -381,3 +381,4 @@ Hverdager 9-15. Vi kan ringe deg tilbake hvis ventetiden er over 5 minutter.
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

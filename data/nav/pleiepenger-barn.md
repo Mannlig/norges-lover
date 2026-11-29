@@ -1,11 +1,11 @@
-<!-- innholds-hash: d103e4ba32044ebd77455a8059f957c9d0759ee876d5ff4b1615fb77da7f1b08 -->
+<!-- innholds-hash: 42315960ecd1e771062f68822f75788cceb4be42a7ff28363bdf65c5eca6e922 -->
 
 # Pleiepenger for sykt barn - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/pleiepenger-barn
-- **Sist oppdatert i arkivet:** 2026-11-06T15:59:57Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:24:33Z
 
 ## Innhold
 
@@ -71,10 +71,10 @@ For å ha rett til pleiepenger, må du ha fravær fra jobb på grunn av pleien s
 Det er flere forhold som må være oppfylt:
 
 - Du har en årsinntekt som er minst 68 275 kroner (halvparten av folketrygdens grunnbeløp).
-- Arbeidstiden eller inntekten din er redusert med minst 20%
-- Du er under 70 år
+- Arbeidstiden eller inntekten din er redusert med minst 20 %.
+- Du er under 70 år.
 
-Bor du i Norge er du vanligvis [medlem av folketrygden](https://www.nav.no/no/person/flere-tema/arbeid-og-opphold-i-norge/relatert-informasjon/medlemskap-i-folketrygden).
+Hvis du bor i Norge, er du vanligvis [medlem av folketrygden](https://www.nav.no/no/person/flere-tema/arbeid-og-opphold-i-norge/relatert-informasjon/medlemskap-i-folketrygden).
 
 #### Situasjoner som ikke gir rett til pleiepenger
 
@@ -482,7 +482,7 @@ Saksbehandlingstiden er tiden fra vi får søknaden din og til vi har gjort et v
 
 | Saken gjelder | Forventet saksbehandlingstid |
 | --- | --- |
-| Søknad | 8 uker |
+| Søknad | 6 uker |
 | Internasjonal søknad | 6 måneder |
 
 #### Kan jeg påvirke saksbehandlingstiden?
@@ -491,7 +491,7 @@ Saksbehandlingstiden er den samme for alle søknader om pleiepenger. Men søknad
 
 I tillegg kan saksbehandlingstiden bli lengre hvis du søker for en periode frem i tid, fordi vi trenger oppdaterte opplysninger om inntekt. Dette gjelder særlig første gang du søker om pleiepenger eller hvis du søker etter et lengre opphold, da inntektsmeldingen tidligst kan sendes fire uker før du starter perioden med pleiepenger.
 
-Saksbehandlingstiden er for tiden 8 uker fra vi fikk søknaden din.
+Saksbehandlingstiden er for tiden 6 uker fra vi fikk søknaden din.
 
 #### Vil du endre på noe?
 
@@ -561,7 +561,7 @@ Blir søknaden din innvilget før den 15. i måneden, blir pengene utbetalt inne
 
 Hvis søknaden blir innvilget etter den 15. i måneden eller du får innvilget for måneder bakover i tid, vil etterbetalingen vanligvis være på konto innen 5 dager etter du fikk svar på søknaden.
 
-Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
+Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt innen den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
 
 #### Skatt
 
@@ -711,8 +711,6 @@ Hvis endringen gjelder utenfor denne tidsrammen, må du også melde fra. Det sam
 
 [Meld fra om endring](https://www.nav.no/familie/sykdom-i-familien/soknad/endringsmelding-pleiepenger)
 
-#### Andre endringer
-
 Du må også melde fra når
 
 - barnet ikke lenger har behov for kontinuerlig omsorg og pleie på grunn av sykdom.
@@ -730,7 +728,7 @@ Hvis du trenger mer veiledning, kan du ringe oss på 55 55 33 33.
 
 [Folketrygdloven kapittel 9](https://lovdata.no/nav/folketrygdloven/kap9)
 
-Oppdatert 12.10.2026
+Oppdatert 24.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -744,7 +742,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -754,7 +752,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -773,3 +771,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

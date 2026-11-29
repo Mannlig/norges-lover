@@ -1,11 +1,11 @@
-<!-- innholds-hash: a30b083b56b183ae842a61268a3da5fd03be8fdfefebc81af5b0a15f9149102f -->
+<!-- innholds-hash: 99761d252bb2ef288f1062ec792816af3586a4f75f77fdacafc8981713e441d6 -->
 
 # Utvidet barnetrygd - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/utvidet-barnetrygd
-- **Sist oppdatert i arkivet:** 2026-11-06T16:07:37Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:32:15Z
 
 ## Innhold
 
@@ -451,7 +451,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -461,7 +461,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -480,3 +480,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

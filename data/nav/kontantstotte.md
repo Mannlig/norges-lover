@@ -1,11 +1,11 @@
-<!-- innholds-hash: 85a8a43c55a89aeb116faf14249cfee2857064ca13198b1ef0fca931c5b1b04d -->
+<!-- innholds-hash: 9724a5cbf1490eddd2d501983dd175d2946e2548d190692b4dbbbde23b131845 -->
 
 # Kontantstøtte - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/kontantstotte
-- **Sist oppdatert i arkivet:** 2026-11-06T16:10:30Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:35:08Z
 
 ## Innhold
 
@@ -374,7 +374,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -384,7 +384,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -404,3 +404,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

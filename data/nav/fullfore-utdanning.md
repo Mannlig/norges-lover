@@ -1,11 +1,11 @@
-<!-- innholds-hash: 675bf4f8eff6037a6ef1f6739dae9ff1351fc20e0f745873b93edc0b467964cc -->
+<!-- innholds-hash: 5c6efff6e5b1a3e2c68a2650a6282acfe4079a1d3a71e97663491eea9446d2e4 -->
 
 # Trenger hjelp til å fullføre utdanning - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/fullfore-utdanning
-- **Sist oppdatert i arkivet:** 2026-11-06T15:57:02Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:21:48Z
 
 ## Innhold
 
@@ -363,7 +363,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -373,7 +373,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -392,3 +392,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

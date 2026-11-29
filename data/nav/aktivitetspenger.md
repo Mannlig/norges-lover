@@ -1,11 +1,11 @@
-<!-- innholds-hash: 09203ee28b2221e812f97a8f27de7f37b8c7f07504c84d443892217ddccfd75b -->
+<!-- innholds-hash: 794a7d7436dc9412d18f45b703813efbb33d0846d4066e5fc65c40b65d1bd7e5 -->
 
 # Aktivitetspenger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/aktivitetspenger
-- **Sist oppdatert i arkivet:** 2026-11-06T15:16:21Z
+- **Sist oppdatert i arkivet:** 2026-11-28T22:41:11Z
 
 ## Innhold
 
@@ -21,9 +21,11 @@ Du kan ha rett på aktivitetspenger hvis du
 
 - er mellom 18 og 30 år
 - er bosatt i Trondheim kommune
-- har fått en vurdering fra Nav om at du har behov for bistand for å komme i jobb eller utdanning
+- har fått en vurdering fra Nav om at du har behov for bistand for å komme i jobb eller utdanning*
 - ikke mottar andre livsoppholdsytelser
 - har vært medlem i folketrygden sammenhengende i minst fem år når du søker om aktivitetspenger
+
+*Dette gjelder ikke deg hvis du mellom 1. august og 31. oktober 2026 registrerte deg som arbeidssøker hos Nav eller fikk en vurdering fra Nav om at du hadde behov for bistand. Da kan du ikke søke om aktivitetspenger før 1. mai 2027.
 
 Les mer om [forsøket "Et enklere Nav"](https://www.nav.no/samarbeidspartner/etenklerenav) som aktivitetspenger er den del av.
 
@@ -397,7 +399,7 @@ Det er viktig at du følger planen og møter opp til aktivitetene som dere har a
 - [Lov om folketrygd (folketrygdloven) (lovdata.no)](https://lovdata.no/lov/1997-02-28-19)
 - [Forskrift om forsøk med aktivitetspenger for unge (forsøket Et enklere Nav), Trondheim kommune, Trøndelag](https://lovdata.no/pro/#document/LTII/forskrift/2026-09-27-1944)
 
-Oppdatert 02.11.2026
+Oppdatert 17.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -411,7 +413,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -421,7 +423,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -431,3 +433,4 @@ Stengt nå, åpner mandag kl. 9
 ## Endringshistorikk
 
 - **2026-11-06** Første gang hentet
+- **2026-11-28** Innhold endret (se git-historikk for diff)

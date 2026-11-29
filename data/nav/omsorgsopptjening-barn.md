@@ -1,11 +1,11 @@
-<!-- innholds-hash: 36c140b5a3917d2411b9b1aa01725cfe278a3070c92d2861784d36d477eb2e14 -->
+<!-- innholds-hash: 21b5f7ce4a523b15bd655ac0bd594abdf9074386f329ddbe33948ad0a3e9f03b -->
 
 # Pensjonsopptjening ved omsorg for barn - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/omsorgsopptjening-barn
-- **Sist oppdatert i arkivet:** 2026-11-06T15:59:12Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:23:50Z
 
 ## Innhold
 
@@ -242,7 +242,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -252,7 +252,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -271,3 +271,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

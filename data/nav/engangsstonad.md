@@ -1,11 +1,11 @@
-<!-- innholds-hash: f360133e93e138aa5b83c38072202645d23e4a279f794dae0d12877c12aa924b -->
+<!-- innholds-hash: 270ba3e30edec188c41a4777366bc9bdb94edebef49b0b9047f7430a4db9f47e -->
 
 # Engangsstønad - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/engangsstonad
-- **Sist oppdatert i arkivet:** 2026-11-06T15:53:30Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:18:07Z
 
 ## Innhold
 
@@ -316,7 +316,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -326,7 +326,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -345,3 +345,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

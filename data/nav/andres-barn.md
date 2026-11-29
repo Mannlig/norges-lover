@@ -1,11 +1,11 @@
-<!-- innholds-hash: 1606e78b6b86c0e02c1816cb38bcb86f3899e1cdf25d5bd4d0ef9e9700b640d1 -->
+<!-- innholds-hash: 52b98db2aac930e59f1da76591c74adc4e8f493b5e636c0e83b8ca72c230d8bd -->
 
 # Har ansvar for andres barn - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/andres-barn
-- **Sist oppdatert i arkivet:** 2026-11-06T16:03:32Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:27:59Z
 
 ## Innhold
 
@@ -238,7 +238,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -248,7 +248,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -267,3 +267,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

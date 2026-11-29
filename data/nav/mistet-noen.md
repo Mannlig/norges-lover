@@ -1,11 +1,11 @@
-<!-- innholds-hash: 0187755270f0a884a5bc9f153f795e2d9816ecbcc14128f81541feaef31f1383 -->
+<!-- innholds-hash: 49e18031f34220b293b36c19d5b809bc313301ede18c802c2ceca266ab51f4e7 -->
 
 # Har mistet noen i nær familie - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/mistet-noen
-- **Sist oppdatert i arkivet:** 2026-11-06T15:58:26Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:23:10Z
 
 ## Innhold
 
@@ -364,7 +364,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -374,7 +374,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -393,3 +393,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

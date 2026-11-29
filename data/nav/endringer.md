@@ -1,11 +1,11 @@
-<!-- innholds-hash: e1ea96989f0a3b173fe3b863cfcb05f76bedaeeac927ad435f460dde156b6835 -->
+<!-- innholds-hash: 4b81b81ffe9c1742bc1a9730de5491d63a5da08f7e36c7509ba4e2b67627e0e6 -->
 
 # Gi riktige opplysninger til Nav - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/endringer
-- **Sist oppdatert i arkivet:** 2026-11-06T15:52:46Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:17:24Z
 
 ## Innhold
 
@@ -93,7 +93,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -112,3 +112,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

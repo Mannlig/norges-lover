@@ -1,11 +1,11 @@
-<!-- innholds-hash: c8c0151388a9614b34e6c89d20f00127f571ec18995bd2d3708cda5f8cee9ce4 -->
+<!-- innholds-hash: 0ed5acb566385233ea53209b0f684e5bba71396589ade2279b343e3f01d2b52a -->
 
 # Har barn som ikke har full barnehageplass - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ikke-barnehageplass
-- **Sist oppdatert i arkivet:** 2026-11-06T16:09:04Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:33:41Z
 
 ## Innhold
 
@@ -61,7 +61,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -71,7 +71,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -90,3 +90,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

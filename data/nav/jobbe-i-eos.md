@@ -1,11 +1,11 @@
-<!-- innholds-hash: d377206cb936a2df1d277ad41f1334b59dbdf17892104722020f520a64795380 -->
+<!-- innholds-hash: 76edd973be5516adb600d4397a48f847d875d688cdace09afcac1228ca678d30 -->
 
 # Jobbe i EØS eller Sveits - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/jobbe-i-eos
-- **Sist oppdatert i arkivet:** 2026-11-06T16:05:37Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:30:09Z
 
 ## Innhold
 
@@ -359,7 +359,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -369,7 +369,7 @@ Ring oss på +47 21 07 37 00
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -385,3 +385,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-13** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: 7b6604ae00a7afc3e070d15584f7ff78130797fd3236c9826bc7a4ef12e4f3b5 -->
+<!-- innholds-hash: 3e962db46e29f7aa19ab63b043a776a56b1bd3733312591ecd2dc546aa8a318a -->
 
 # Søk om frivillig medlemskap under opphold i utlandet - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/frivillig-medlemskap
-- **Sist oppdatert i arkivet:** 2026-10-14T14:38:45Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:37:59Z
 
 ## Innhold
 
@@ -110,7 +110,7 @@ Pensjonsdelen omfatter
 - arbeidsavklaringspenger
 - støtte til tidligere familiepleier
 
-Du kan også søke om rett til særfordeler ved yrkesskade.
+Gir normalt ikke rett til særfordeler ved yrkesskade.
 
 ### Hva koster det?
 
@@ -270,7 +270,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 
 - [Folketrygdloven om frivillig medlemskap utenfor Norge (lovdata.no)](https://lovdata.no/nav/folketrygdloven/kap2#%C2%A72-8)
 
-Oppdatert 27.05.2026
+Oppdatert 11.11.2026
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/frivillig-medlemskap) av norges-lover-bot.*
@@ -280,3 +280,4 @@ Oppdatert 27.05.2026
 - **2026-05-15** Første gang hentet
 - **2026-06-02** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

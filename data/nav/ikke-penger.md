@@ -1,11 +1,11 @@
-<!-- innholds-hash: b183fdc3fa1230d52d990fef6f86250c330464955f697ae39dc39d9bd100f7c9 -->
+<!-- innholds-hash: b5ca8554c47936b00f3eb3b84972f10d608c843dc2ebb92ed297fcc732c7dd40 -->
 
 # Har ikke penger til mat, bolig eller andre utgifter - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ikke-penger
-- **Sist oppdatert i arkivet:** 2026-11-06T16:14:49Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:39:24Z
 
 ## Innhold
 
@@ -199,7 +199,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -218,3 +218,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

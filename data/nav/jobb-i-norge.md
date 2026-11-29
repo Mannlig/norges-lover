@@ -1,11 +1,11 @@
-<!-- innholds-hash: 64f919dc96b5c4b4315e067780dc00fde334f962c7b3ffad2087bc1073390c57 -->
+<!-- innholds-hash: e3860724722fc01bd11cac478e28e23f10050035a8d7f1674f577651861bd445 -->
 
 # Jobbe i Norge  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/jobb-i-norge
-- **Sist oppdatert i arkivet:** 2026-11-06T16:04:56Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:29:26Z
 
 ## Innhold
 
@@ -15,7 +15,7 @@ Medlemskap i folketrygden
 
 Når du jobber i Norge, blir du som regel pliktig medlem i folketrygden fra første arbeidsdag. Her får du en oversikt over hvilke trygderegler som gjelder for deg, avhengig av hvor du kommer fra og hva som er arbeidssituasjonen din.
 
-### Om medlemskap i folketrygden
+### Om medlemskap
 
 Medlemskap i folketrygden fungerer som en forsikring som gir deg helse- og pensjonsrettigheter. Du kan også ha rett til [pengestøtte](https://www.nav.no/tjenester).
 
@@ -293,7 +293,7 @@ Medlemskap i folketrygden
 - [Folketrygdloven om medlemskap (lovdata.no)](https://lovdata.no/nav/folketrygdloven/kap2)
 - [Trygdeavtalene (lovdata.no)](https://lovdata.no/nav/andre-rettskilder/Trygdeavtaler)
 
-Oppdatert 08.06.2026
+Oppdatert 13.11.2026
 
 ### Noe du ikke finner svaret på her? Ta kontakt med oss
 
@@ -307,7 +307,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -317,7 +317,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -332,3 +332,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-26** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

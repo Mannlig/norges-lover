@@ -1,11 +1,11 @@
-<!-- innholds-hash: 5469aa988ff13f218a7f79ae081393cf10a2d1ea52e0e872cac1b81dc4802401 -->
+<!-- innholds-hash: 1a089a15bedf1f39b874ef4729404337bbdca6530bb574e7d2a86c5b454a365a -->
 
 # Uføretrygd - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/uforetrygd
-- **Sist oppdatert i arkivet:** 2026-11-06T16:12:42Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:37:16Z
 
 ## Innhold
 
@@ -81,7 +81,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -108,3 +108,4 @@ Alltid åpen
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: b479304af8cf4e9e98979c55cb5daf0b99fdcb9c09b74b8d0c9fea7eaefa8549 -->
+<!-- innholds-hash: 37dca910c51a7e94b59442ae8271fd51f69d2df4877bf8e9c4837c136d1bcb79 -->
 
 # Foreldrepenger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/foreldrepenger
-- **Sist oppdatert i arkivet:** 2026-11-06T15:54:11Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:18:48Z
 
 ## Innhold
 
@@ -1343,7 +1343,7 @@ Blir søknaden din innvilget før den 15. i måneden, blir pengene utbetalt inne
 
 Hvis søknaden blir innvilget etter den 15. i måneden eller du får innvilget for måneder bakover i tid, vil etterbetalingen vanligvis være på konto innen 5 dager etter du fikk svar på søknaden.
 
-Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
+Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt innen den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
 
 #### Feriepenger
 
@@ -1699,7 +1699,7 @@ Dette kan du ha rett til
 
 [Folketrygdloven, Kapittel 14, Ytelser ved svangerskap, fødsel og adopsjon (lovdata.no)](https://lovdata.no/nav/folketrygdloven/kap14)
 
-Oppdatert 06.11.2026
+Oppdatert 18.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -1713,7 +1713,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -1723,7 +1723,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -1743,3 +1743,4 @@ Stengt nå, åpner mandag kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)

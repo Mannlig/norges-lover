@@ -1,11 +1,11 @@
-<!-- innholds-hash: 472f7cb4b3431f134b5dacda58bdd49107bfcf60d0f4e84432ec4c8236a957c0 -->
+<!-- innholds-hash: ace74e39ebf4ce6d5de245030e309b7b1a0c62138c2b3658e7bc9d506dcbcba8 -->
 
 # Foreldrepenger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/foreldrepenger
-- **Sist oppdatert i arkivet:** 2026-11-06T15:51:20Z
+- **Sist oppdatert i arkivet:** 2026-11-28T23:15:58Z
 
 ## Innhold
 
@@ -195,7 +195,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner mandag kl. 9
+Stengt nå, åpner i morgen kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -226,3 +226,4 @@ Alltid åpen
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-11-28** Innhold endret (se git-historikk for diff)
