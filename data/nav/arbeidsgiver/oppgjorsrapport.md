@@ -1,11 +1,11 @@
-<!-- innholds-hash: 90a50f32734cc26b2132050e62a76d872ad830eb421afcc324a956decf6d9327 -->
+<!-- innholds-hash: a746504f517a55cb65e260e16a4dc6c24ddf80d10c91bfbefc121fe7bce81021 -->
 
 # Oppgjørsrapport arbeidsgiver – refusjoner fra Nav  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/oppgjorsrapport
-- **Sist oppdatert i arkivet:** 2026-11-07T18:02:35Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:04:04Z
 
 ## Innhold
 
@@ -115,11 +115,10 @@ Leverandører av lønns- og personalsystem som skal ta i bruk nytt API, finner m
   - [Mer informasjon om tilgangsstyring i Altinn](https://info.altinn.no/nyheter/enklere-tilgangsstyring-i-nye-altinn/).
 - Hvis andre i virksomheten har sett på rapporten, kan den ligge som arkivert. Da finner du rapporten i arkivmappen i Altinn.
 - Hvis andre i virksomheten har slettet rapporten, ligger den i Slettede elementer i Altinn.
-- Hvis du har avsluttet en virksomhet og har fått refusjon, men ikke har fått oppgjørsrapport, avvent og følg med i Altinn eller på nav.no. Ta kontakt med Nav hvis rapporten ikke har dukket opp innen midten av måneden.
-  - Eksempel: Hvis du skulle fått rapporten 1. april, kan du vente til 15. april før du eventuelt kontakter Nav.
+- Hvis du har avsluttet en virksomhet og har fått refusjon, men ikke har fått oppgjørsrapport, ta kontakt med Nav.
   - [Sjekk her hva du må gjøre hvis du omorganiserer](https://www.nav.no/arbeidsgiver/refusjon-underenhet).
 
-Oppdatert 16.10.2026
+Oppdatert 10.11.2026
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/arbeidsgiver/oppgjorsrapport) av norges-lover-bot.*
@@ -133,3 +132,4 @@ Oppdatert 16.10.2026
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

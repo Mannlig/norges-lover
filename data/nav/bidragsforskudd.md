@@ -1,11 +1,11 @@
-<!-- innholds-hash: a3df4880cff6d71dabb86f2244b1bf3b6f3543afdf444f7b3ba23cdc56a1dd96 -->
+<!-- innholds-hash: bffaf328dccf270c32d3ff19ed2ec489c1878d096e3371f0030cb428d2c973c4 -->
 
 # Bidragsforskudd - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/bidragsforskudd
-- **Sist oppdatert i arkivet:** 2026-11-07T18:06:51Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:08:20Z
 
 ## Innhold
 
@@ -328,7 +328,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -338,7 +338,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -357,3 +357,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

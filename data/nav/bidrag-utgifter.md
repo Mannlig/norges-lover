@@ -1,11 +1,11 @@
-<!-- innholds-hash: 08bca45c976a673f0b468bb447b034dd3e3072ac80e3de7c17862fcda99b07c9 -->
+<!-- innholds-hash: 3ff10e37746a2745fe570feea3192a54114452b66b504f46db87281682274412 -->
 
 # Særbidrag (tidligere bidrag til særlige utgifter) - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/bidrag-utgifter
-- **Sist oppdatert i arkivet:** 2026-11-07T18:06:06Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:07:37Z
 
 ## Innhold
 
@@ -168,7 +168,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -178,7 +178,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -197,3 +197,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

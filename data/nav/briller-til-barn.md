@@ -1,11 +1,11 @@
-<!-- innholds-hash: 816445e358b3a29ffe2f54080ec902e47aa3e3e1a8a124686e1bcdd323b2bb0f -->
+<!-- innholds-hash: 82624480eaf09fd34d2b43ba9bf7e5fce3d5c2f67d2ae27e7260b6e9d7d5cf1b -->
 
 # Briller til barn - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/briller-til-barn
-- **Sist oppdatert i arkivet:** 2026-11-07T18:09:01Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:10:25Z
 
 ## Innhold
 
@@ -270,7 +270,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/briller-til-barn) av norges-lover-bot.*
@@ -286,3 +286,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

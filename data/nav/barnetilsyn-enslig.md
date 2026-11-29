@@ -1,11 +1,11 @@
-<!-- innholds-hash: 7c175ca7ccbffd53d28cbea46616bdd41a026ecbbfea2a3c8c2ce50daa030b0f -->
+<!-- innholds-hash: 6f17239ccee5b59339ccb5e77255a5e5963f83fba2c70e30b59a0975e857e830 -->
 
 # Stønad til barnetilsyn for enslig mor eller far - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/barnetilsyn-enslig
-- **Sist oppdatert i arkivet:** 2026-11-07T18:05:23Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:06:57Z
 
 ## Innhold
 
@@ -347,7 +347,7 @@ Saksbehandlingstiden er tiden fra vi får søknaden din og til vi har gjort et v
 
 | Saken gjelder | Forventet saksbehandlingstid |
 | --- | --- |
-| Søknad | 6 uker |
+| Søknad | 5 uker |
 
 #### Klagerettigheter
 
@@ -503,7 +503,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -513,7 +513,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -532,3 +532,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

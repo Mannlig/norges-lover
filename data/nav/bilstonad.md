@@ -1,11 +1,11 @@
-<!-- innholds-hash: 1142bd9944383541fbca3fa262ad68f1059100baceb8a4dee922171ecef37026 -->
+<!-- innholds-hash: a33c89736ac805e4fa0bd5a7e265d322cbfbdfe6f8652b41c3a8702e47cf5bda -->
 
 # Bilstønad - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/bilstonad
-- **Sist oppdatert i arkivet:** 2026-11-07T18:07:33Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:09:04Z
 
 ## Innhold
 
@@ -685,7 +685,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -705,3 +705,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: f77d67f912c1b302cafa9396f1302dd71746e9e7493e318b0cb1a8ac6ccd0320 -->
+<!-- innholds-hash: e847694fde35abee76ab7bf7db0fb911ecb57888b019fd52d415d897fa0dc911 -->
 
 # Sykepenger i arbeidsgiverperioden  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/sykepenger-i-arbeidsgiverperioden
-- **Sist oppdatert i arkivet:** 2026-11-07T18:01:10Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:02:41Z
 
 ## Innhold
 
@@ -281,7 +281,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -299,3 +299,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

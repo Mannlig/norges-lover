@@ -1,11 +1,11 @@
-<!-- innholds-hash: 72064a1430a851736d9d6beb32f5ec4713248f5f7e6a2ab982d57aad85c248ca -->
+<!-- innholds-hash: d9b625904afd211640df001f3e7e2c2a9b86ebeb6bcebeec034a89bb965c629d -->
 
 # Alderspensjon - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/alderspensjon
-- **Sist oppdatert i arkivet:** 2026-11-07T18:12:34Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:13:59Z
 
 ## Innhold
 
@@ -35,13 +35,13 @@ Du kan ta ut alderspensjon fra og med måneden etter at du fyller 67 år. Alders
 
 Hvis du har høy nok opptjening, kan du ta ut pensjon fra du er 62 år. Du får da mindre utbetalt hver måned fordi du fordeler pensjonen din over flere år.
 
-Stortinget har foreslått å øke pensjonsalderen gradvis i takt med økt levealder. Politikerne har ikke bestemt når endringene skal gjelde fra.
+Regjeringen har sendt på høring et forslag om å øke pensjonsalderen gradvis i takt med økt levealder. De foreslår samtidig et slitertillegg til dem som ikke klarer å stå lenger i jobb. I forslaget ligger det også inne bedre alderspensjon for uføre og for dem med lavest pensjon.
 
-I stedet for dagens vanlige aldersgrense på 67 år, blir det en normert pensjonsalder. Hvert årskull må jobbe én til to måneder lenger enn forrige årskull for å få samme pensjon.
+Fordi vi lever lenger, og de fleste er friske lenger, må vi jobbe litt lenger. Det skal sikre et bærekraftig og mer rettferdig pensjonssystem. De som er født i 1967, må jobbe omtrent tre måneder lenger enn forrige årskull for å få samme pensjon som dem som er født før. For årskullene etter er økningen én til to måneder lenger enn kullet før for å få pensjon på samme nivå.
 
-Den nedre aldersgrensen på 62 år for å ta ut alderspensjon økes i takt med den normerte pensjonsalderen.
+Forslaget innebærer også styrking av rettighetene til dem som ikke har mulighet til å jobbe lenger. Det vil fortsatt være slik at de som jobber lenger vil sitte igjen med mer, men ordningen skal sikre en trygg og verdig alderdom for alle.
 
-Vi legger ut mer informasjon så snart det er mer avklart. Se også informasjon om [pensjonsforliket på regjeringen.no](https://www.regjeringen.no/no/tema/pensjon-trygd-og-sosiale-tjenester/pensjonsreform/sporsmal-og-svar-om-pensjon/id86829/#:~:text=Korleis%20vil%20pensjonssystemet%20utvikla%20seg%20framover%3F).
+Du kan lese mer om forslaget til endringer på [regjeringen.no](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-gradvis-oke-pensjonsalderen-dagens-30-aringer-ma-jobbe-tre-ar-lenger/id3193175/).
 
 #### Når lønner det seg for deg å ta ut pensjon?
 
@@ -1014,6 +1014,10 @@ Du trenger vanligvis ikke søke om gjenlevenderett. Nav sender ut informasjon ti
 
 Hvis du er født i 1963 eller senere, har du ikke gjenlevenderett.
 
+#### Har du gjenlevenderett i alderspensjonen?
+
+Fra 1. januar 2027 er det endringer i gjenlevendepensjonen fra Nav for dem som er under 67 år. Du som har fylt 67 år og får gjenlevendetillegg i alderspensjonen, blir ikke berørt av denne endringen.
+
 Du regnes som gjenlevende hvis ektefellen, partneren eller samboeren din er død eller forsvunnet.
 
 For å ha rettigheter som gjenlevende ektefelle eller partner, må ekteskapet ha vart i minst 5 år, eller du må ha felles barn med avdøde.
@@ -1404,16 +1408,6 @@ Alderspensjon under utbetaling øker hver vår med gjennomsnittet av pris- og l�
 
 Du vil se det nye beløpet på utbetalingen for juni. Sammen med utbetalingen i juni får du også etterbetalt økning av pensjon for mai måned hvis du hadde pensjon i mai.
 
-Økt minstepensjon
-
-Det er bestemt at satsene for minstepensjon skal øke med 8000 kroner i året fra 1. mai 2026. Økningen gjelder den gamle alderspensjonen for dem født i 1953 eller tidligere, og blir gradvis lavere til og med 1962-kullet. De fleste som får økt sats, vil få etterbetalt i løpet av september.
-
-#### Har du offentlig tjenestepensjon?
-
-Hvis du er født før 1963 og har offentlig tjenestepensjon, skal pensjonene samordnes. Det betyr at når alderspensjonen fra folketrygden (Nav) øker, vil tjenestepensjonen reduseres.
-
-Etterbetalingen og nytt fast beløp kommer senere i høst når samordningen er klar. Les mer om endringen på [regjeringen.no](https://www.regjeringen.no/no/aktuelt/minstepensjonistene-far-okt-pensjon-i-september/id3167312/)
-
 Minstepensjonen reguleres hvert år med gjennomsnittet av pris- og lønnsveksten, på samme måte som alderspensjon til utbetaling.
 
 Hvis pensjonen din blir regulert slik at den blir lavere enn satsen for minstepensjon, får du et tillegg i pensjonen din slik at du har samme beløp som andre minstepensjonister. Dette tillegget kalles minstenivåtillegg.
@@ -1599,7 +1593,7 @@ Hvis du skal sende inn leveattest, vil du få et skjema og informasjonsbrev fra 
 
 [Folketrygdloven kapittel 20 – nye regler (lovdata.no)](https://lovdata.no/lov/1997-02-28-19/%C2%A720-1)
 
-Oppdatert 20.10.2026
+Oppdatert 18.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -1613,7 +1607,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -1623,7 +1617,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -1643,3 +1637,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

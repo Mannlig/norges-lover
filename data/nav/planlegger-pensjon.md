@@ -1,11 +1,11 @@
-<!-- innholds-hash: b807be534b6bca20060864fd9d98ca935775c59bdcefdff0015e53e09fda4f12 -->
+<!-- innholds-hash: 7a2eaaf902118844d30d5b739aee9e99cc29cca9a5886ecc8909bf452bd4f595 -->
 
 # Planlegger pensjon - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/planlegger-pensjon
-- **Sist oppdatert i arkivet:** 2026-11-07T18:13:59Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:15:25Z
 
 ## Innhold
 
@@ -209,13 +209,13 @@ Det kan være andre grunner enn de rent økonomiske som gjør at du ønsker å t
 
 [Analyse (PDF) fra NAV: Når lønner det seg å ta ut alderspensjon?](https://www.nav.no/_/attachment/inline/e7f18452-2a39-4cef-af5d-7f65c2917ab5:394a84f61a612919369cf5006fe9ff6378d34c7b/NAV-notat%201-2021%20N%C3%A5r%20l%C3%B8nner%20det%20seg%20%C3%A5%20ta%20ut%20alderspensjon.pdf)
 
-Stortinget har foreslått å øke pensjonsalderen gradvis i takt med økt levealder. Politikerne har ikke bestemt når endringene skal gjelde fra.
+Regjeringen har sendt på høring et forslag om å øke pensjonsalderen gradvis i takt med økt levealder. De foreslår samtidig et slitertillegg til dem som ikke klarer å stå lenger i jobb. I forslaget ligger det også inne bedre alderspensjon for uføre og for dem med lavest pensjon.
 
-I stedet for dagens vanlige aldersgrense på 67 år, blir det en normert pensjonsalder. Hvert årskull må jobbe én til to måneder lenger enn forrige årskull for å få samme pensjon.
+Fordi vi lever lenger, og de fleste er friske lenger, må vi jobbe litt lenger. Det skal sikre et bærekraftig og mer rettferdig pensjonssystem. De som er født i 1967, må jobbe omtrent tre måneder lenger enn forrige årskull for å få samme pensjon som dem som er født før. For årskullene etter er økningen én til to måneder lenger enn kullet før for å få pensjon på samme nivå.
 
-Den nedre aldersgrensen på 62 år for å ta ut alderspensjon økes i takt med den normerte pensjonsalderen.
+Forslaget innebærer også styrking av rettighetene til dem som ikke har mulighet til å jobbe lenger. Det vil fortsatt være slik at de som jobber lenger vil sitte igjen med mer, men ordningen skal sikre en trygg og verdig alderdom for alle.
 
-Vi legger ut mer informasjon så snart det er mer avklart. Se også informasjon om [pensjonsforliket på regjeringen.no](https://www.regjeringen.no/no/tema/pensjon-trygd-og-sosiale-tjenester/pensjonsreform/sporsmal-og-svar-om-pensjon/id86829/#:~:text=Korleis%20vil%20pensjonssystemet%20utvikla%20seg%20framover%3F).
+Du kan lese mer om forslaget til endringer på [regjeringen.no](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-gradvis-oke-pensjonsalderen-dagens-30-aringer-ma-jobbe-tre-ar-lenger/id3193175/).
 
 ### Kombinere jobb og pensjon
 
@@ -540,7 +540,7 @@ Her får du en samlet oversikt over de opptjente pensjonsrettighetene dine.
 
 En tjeneste fra Forbrukerrådet. Her kan du sammenligne private pensjonstjenester og få nyttige råd om pensjon og pensjonssparing.
 
-Oppdatert 03.11.2026
+Oppdatert 18.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -554,7 +554,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -564,7 +564,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -584,3 +584,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

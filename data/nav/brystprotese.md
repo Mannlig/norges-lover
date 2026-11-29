@@ -1,11 +1,11 @@
-<!-- innholds-hash: 84355bfa2dd5a2cd49b82bc14ed3ecbe874e3b899832668ba558b184f9fe1e19 -->
+<!-- innholds-hash: 47986592a5fe5d7ee0d92b614145bc27d15ec47f631e37757ae951d5ea26afba -->
 
 # Brystprotese - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/brystprotese
-- **Sist oppdatert i arkivet:** 2026-11-07T18:09:45Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:11:08Z
 
 ## Innhold
 
@@ -137,7 +137,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -151,7 +151,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/brystprotese) av norges-lover-bot.*
@@ -166,3 +166,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

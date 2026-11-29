@@ -1,11 +1,11 @@
-<!-- innholds-hash: 919aa9a015cd1b83cc275823cfcc06f1576e3630823cd470f108d11c0a3afc39 -->
+<!-- innholds-hash: 482eddf506590c837d7013ac3db398a3362bbf986e46c18c2088ffaef47984dc -->
 
 # Якщо вас торкнулася війна в Україні - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ukraina/uk
-- **Sist oppdatert i arkivet:** 2026-11-07T18:19:46Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:21:08Z
 
 ## Innhold
 
@@ -351,7 +351,7 @@ Ring oss på 55 55 33 33
 
 Графік роботи: будні 09:00–15:00
 
-Closed now, opens tomorrow at 9
+Closed now, opens at 9
 
 [See more phone numbers and calling options](https://www.nav.no/kontaktoss/en#call-us)
 
@@ -371,3 +371,4 @@ Closed now, opens tomorrow at 9
 - **2026-07-28** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

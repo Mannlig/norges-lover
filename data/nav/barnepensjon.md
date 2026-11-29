@@ -1,11 +1,11 @@
-<!-- innholds-hash: f617fb63b13e9479788446c135187920d0706c25cef63ee71ba95fda4fdcba55 -->
+<!-- innholds-hash: 9aa9a81b75bf2692243c530a712a3e91fd0d9341376f4a3b3ef024a409f512f6 -->
 
 # Barnepensjon - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/barnepensjon
-- **Sist oppdatert i arkivet:** 2026-11-07T17:56:07Z
+- **Sist oppdatert i arkivet:** 2026-11-29T20:57:45Z
 
 ## Innhold
 
@@ -70,34 +70,34 @@ Hvis forelderen din døde som følge av godkjent [yrkesskade eller yrkessykdom](
 
 Hvor mye du får i barnepensjon, avhenger av hvor mange søsken du har. Er du foreldreløs, vil også avdødes pensjonsopptjening avgjøre hva du får.
 
-#### Når du har mistet en av foreldrene dine
+#### Når du har mistet én av foreldrene dine
 
-Hvis du ikke har søsken, vil du få 40 prosent av [grunnbeløpet](https://www.nav.no/grunnbelopet). Det er grunnbeløpet som gjelder for den perioden du får innvilget støtte i, som blir brukt til å beregne beløpet.
+Hvis du ikke har søsken, får du 40 prosent av folketrygdens [grunnbeløp](https://www.nav.no/grunnbelopet) (G). Dette utgjør i dag 54 620 kroner i året eller 4 552 kroner i måneden.
 
-Hvis dere er flere søsken, blir den samlede barnepensjonen dere har rett på lagt sammen og delt likt mellom dere. Dere får en månedlig utbetaling.
+Hvis du har søsken, blir den samlede barnepensjonen dere har rett til lagt sammen og deretter fordelt likt mellom dere. Du får utbetaling hver måned.
 
-Slik blir det samlede beløpet beregnet, som altså skal deles likt mellom søsknene:
+Slik beregnes den samlede barnepensjonen, som deretter fordeles likt mellom søsknene:
 
-- For det eldste barnet beregner Nav 40 prosent av grunnbeløpet.
-- For øvrige søsken beregner Nav for hvert barn 25 prosent av grunnbeløpet.
+- For det eldste barnet beregner Nav 40 prosent av folketrygdens grunnbeløp (G), som i dag utgjør NOK 54 620 kroner i året.
+- For de øvrige søsknene beregner Nav 25 prosent av folketrygdens grunnbeløp (G) for hvert barn, det vil si 34 137 kroner i året.
 
 #### Når du har mistet begge foreldrene dine eller er foreldreløs
 
 Hvis du ikke har søsken, vil du få pensjon som tilsvarer gjenlevendepensjonen etter den forelderen som har best pensjonsopptjening.
 
-Hvis dere er flere søsken, blir den samlede pensjonen dere har rett på lagt sammen og delt likt mellom dere. Slik beregner Nav det samlede beløpet
+Hvis du har søsken, blir den samlede pensjonen dere har rett til lagt sammen og deretter fordelt likt mellom dere. Nav beregner den samlede pensjonen slik:
 
 - For det eldste barnet beregner Nav et beløp som tilsvarer gjenlevendepensjonen etter den forelderen som har best pensjonsopptjening.
-- For det nest eldst barnet beregner Nav 40 prosent av grunnbeløpet.
-- For øvrige søsken beregner Nav for hvert barn 25 prosent av grunnbeløpet.
+- For det nest eldste barnet beregner Nav 40 prosent av folketrygdens grunnbeløp (G), som i dag utgjør 54 620 kroner i året.
+- For de øvrige søsknene beregner Nav 25 prosent av folketrygdens grunnbeløp (G) for hvert barn, det vil si 34 137 kroner i året.
 
-Disse beløpene blir lagt sammen og deles likt mellom søsknene som får en månedlig utbetaling.
+Disse beløpene legges sammen og fordeles deretter likt mellom søsknene. Du får utbetaling hver måned.
 
-Hvis den avdøde forelderen din har kortere trygdetid enn 40 år (botid i Norge), får du mindre utbetalt i barnepensjon.
+Hvis den avdøde forelderen hadde kortere trygdetid (botid i Norge) enn 40 år, vil du få lavere barnepensjon.
 
-Hvis den avdøde forelderen din har opptjening i et land som Norge har trygdeavtale med, kan du ha rett til pensjon fra dette landet.
+Hvis den avdøde forelderen har opptjent pensjonsrettigheter i et land som Norge har trygdeavtale med, kan du ha rett til pensjon fra dette landet.
 
-Hvis forelderen din døde som følge av godkjent [yrkesskade eller yrkessykdom](https://www.nav.no/yrkesskade) som er godkjent av Nav, kan du få beregnet barnepensjonen etter egne regler.
+Hvis forelderen din døde som følge av en godkjent [yrkesskade eller yrkessykdom](https://www.nav.no/yrkesskade), blir barnepensjonen beregnet etter særskilte regler.
 
 #### Hvor lenge kan du få?
 
@@ -443,7 +443,7 @@ Vergen må kontakte Skatteetaten om skattepliktreglene til Norge.
 
 [Kapittel 18. Barnepensjon (lovdata.no)](https://lovdata.no/lov/1997-02-28-19/%C2%A718-1)
 
-Oppdatert 27.10.2026
+Oppdatert 16.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -457,7 +457,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -467,7 +467,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -485,3 +485,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: a20bca8e1222f68d6064dd07ebf6af254a2c3776d8e965cf7295e945318826f2 -->
+<!-- innholds-hash: ffc9aa6a553eef6fdcc1a9fbc604c0ea4f411f986daf3703c6a54a65eb70a145 -->
 
 # Briller og kontaktlinser for synshemmede - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/briller-kontaktlinser-for-synshemmede
-- **Sist oppdatert i arkivet:** 2026-11-07T18:08:17Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:09:44Z
 
 ## Innhold
 
@@ -232,7 +232,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -252,3 +252,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

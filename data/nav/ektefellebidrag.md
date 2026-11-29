@@ -1,11 +1,11 @@
-<!-- innholds-hash: 577c449a89d9bbee6a1e3eca6f3db80c6b1b6a288a22fa32372097f57b4dd6bf -->
+<!-- innholds-hash: d110614f7bb4dee7fcd5b3c085997bdb9f203c97556c5ecbd1f92315ab208039 -->
 
 # Ektefellebidrag - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ektefellebidrag
-- **Sist oppdatert i arkivet:** 2026-11-07T18:10:30Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:11:50Z
 
 ## Innhold
 
@@ -156,7 +156,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -166,7 +166,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -183,3 +183,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

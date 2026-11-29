@@ -1,11 +1,11 @@
-<!-- innholds-hash: f53badac2313e48b084ad168c7ee5091dcd643a1451b6fb84513c7bd87597498 -->
+<!-- innholds-hash: 73395e25182360b6e175e52a2a99f186cff00aa6261da1a182a1a16a22da1e96 -->
 
 # Briller til forebygging eller behandling av amblyopi - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/amblyopi
-- **Sist oppdatert i arkivet:** 2026-11-07T18:03:15Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:04:44Z
 
 ## Innhold
 
@@ -220,7 +220,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/amblyopi) av norges-lover-bot.*
@@ -236,3 +236,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

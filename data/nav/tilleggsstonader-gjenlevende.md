@@ -1,11 +1,11 @@
-<!-- innholds-hash: f4a251fedda76940e72ed9194996252ae1dc82a6ba9f1a4e9ba478bd61419016 -->
+<!-- innholds-hash: 47f3acaf3fed976a8756ff2746f1520c33a9cad4a14a6f4436a087d26e2c8d39 -->
 
 # Tilleggsstønader til gjenlevende ektefelle - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tilleggsstonader-gjenlevende
-- **Sist oppdatert i arkivet:** 2026-11-07T17:55:23Z
+- **Sist oppdatert i arkivet:** 2026-11-29T20:57:03Z
 
 ## Innhold
 
@@ -410,7 +410,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -420,7 +420,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -439,3 +439,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

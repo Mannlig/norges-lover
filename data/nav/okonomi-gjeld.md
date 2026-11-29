@@ -1,11 +1,11 @@
-<!-- innholds-hash: c82f2bda98eb279e992c09a1414d8f5178d9d529abb25a2b948d7901a0b59ff9 -->
+<!-- innholds-hash: acabf195603a8a55992541b62e1d04188748ee9c4bea4bebab10e66c0336f487 -->
 
 # Trenger rådgivning om økonomi og gjeld - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/okonomi-gjeld
-- **Sist oppdatert i arkivet:** 2026-11-07T18:15:28Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:16:52Z
 
 ## Innhold
 
@@ -376,7 +376,7 @@ Ring oss på 55 55 33 39
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -396,3 +396,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-20** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

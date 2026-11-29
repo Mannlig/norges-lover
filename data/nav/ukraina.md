@@ -1,11 +1,11 @@
-<!-- innholds-hash: 4674f0ac5fd258a509964b62eeca8190480059fb3e7a3b4f7a2a1b5a0feeec52 -->
+<!-- innholds-hash: 2dec243c8d1c83ad4233a583feb649d8ced7318d8c1b556bd7097be2a29103e1 -->
 
 # Er berørt av krigen i Ukraina  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ukraina
-- **Sist oppdatert i arkivet:** 2026-11-07T18:18:18Z
+- **Sist oppdatert i arkivet:** 2026-11-29T21:19:44Z
 
 ## Innhold
 
@@ -374,13 +374,13 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -400,3 +400,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-07-28** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)
