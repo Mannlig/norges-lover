@@ -1,4 +1,4 @@
-<!-- innholds-hash: 968f916720c55d18f15c5915970513b9d32800c7b3c0e5c2f94a64eb1977c76f -->
+<!-- innholds-hash: 04c0ade4d0767bff39db58f695859190267f0d5f751ffd1284e873b6bd0a337d -->
 
 # For deg som har søkt om eller mottatt bostøtte
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/har-sokt-eller-mottatt-bostotte/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-21T14:38:11Z
+- **Sist oppdatert i arkivet:** 2026-11-29T14:45:59Z
 
 ## Innhold
 
@@ -24,11 +24,11 @@ Next response and payment: 18 December
 
 Boahtte vástádus ja máksin: juovlamánus 18.b.
 
-Neste søknadsfrist: 25. november
+Neste søknadsfrist: 25. desember
 
-Next application deadline: 25. November
+Next application deadline: 25 December
 
-Boahtte ohcanáigemearri: skábmamánus 25.b.
+Boahtte ohcanáigemearri: juovlamánus 25.b.
 
 [Datoer for utbetaling](https://www.husbanken.no/person/bostotte/utbetalingsdatoer/)
 
@@ -69,3 +69,4 @@ Sist oppdatert: 01.06.2026
 - **2026-10-23** Innhold endret (se git-historikk for diff)
 - **2026-10-30** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

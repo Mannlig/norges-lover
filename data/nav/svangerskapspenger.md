@@ -1,11 +1,11 @@
-<!-- innholds-hash: 346e3ddf865e57205c5a906d6fd3c114cdc087f7dc53bd597eab01bddc81f27f -->
+<!-- innholds-hash: c2174af5ca3b7aa3f571c2c4981fab694ef39051098daad5c257079ded9bae4a -->
 
 # Svangerskapspenger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/svangerskapspenger
-- **Sist oppdatert i arkivet:** 2026-11-07T10:22:07Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:14:21Z
 
 ## Innhold
 
@@ -459,7 +459,7 @@ Blir søknaden din innvilget før den 15. i måneden, blir pengene utbetalt inne
 
 Hvis søknaden blir innvilget etter den 15. i måneden eller du får innvilget for måneder bakover i tid, vil etterbetalingen vanligvis være på konto innen 5 dager etter du fikk svar på søknaden.
 
-Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
+Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt innen den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
 
 #### Feriepenger
 
@@ -655,7 +655,7 @@ Du kan lese mer her om du har [mistet barnet](https://www.nav.no/mistet-noen#/ba
 
 [Folketrygdloven, Kapittel 14, Ytelser ved svangerskap, fødsel og adopsjon (lovdata.no)](https://lovdata.no/nav/folketrygdloven/kap14)
 
-Oppdatert 26.08.2026
+Oppdatert 18.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -669,7 +669,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -679,7 +679,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -699,3 +699,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

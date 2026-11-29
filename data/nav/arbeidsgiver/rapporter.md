@@ -1,11 +1,11 @@
-<!-- innholds-hash: 2875b86d28b1d7456bb6009d63dbfba1044bbb1a2d48ea21e37030ed74b9cfd6 -->
+<!-- innholds-hash: 5d6db5e38e15fd9b753e856c469ff8a52fadc2a095cccf6cb3824a1d31772bd0 -->
 
 # Inntektsmelding, kontonummer, rapporter og register - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/rapporter
-- **Sist oppdatert i arkivet:** 2026-11-07T10:31:17Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:23:35Z
 
 ## Innhold
 
@@ -56,7 +56,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -88,3 +88,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

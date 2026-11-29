@@ -1,11 +1,11 @@
-<!-- innholds-hash: c1ddca39e16171ec206aa8daf2e52e988c092f8fe104414af016f1fd8fff75ec -->
+<!-- innholds-hash: 81e39890a4dea62331ae02aa5ad13b75b7e78ff131e1d8abca1d9e109eade4c6 -->
 
 # Skal jobbe eller oppholde deg i Norge - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/jobb-eller-opphold-i-norge
-- **Sist oppdatert i arkivet:** 2026-11-07T10:22:50Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:15:04Z
 
 ## Innhold
 
@@ -67,7 +67,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -77,7 +77,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -93,3 +93,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

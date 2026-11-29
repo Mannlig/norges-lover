@@ -1,11 +1,11 @@
-<!-- innholds-hash: 5fad59b082b437f601f69ef1521f70de47e5f55425015ae45eb1ecbef3dbde47 -->
+<!-- innholds-hash: a22c5ed5ec0cb24c0501f069ef88beb03daca2a3a591a35f1564146f734d0138 -->
 
 # Må permittere eller nedbemanne - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/permittere-nedbemanne
-- **Sist oppdatert i arkivet:** 2026-11-07T10:30:34Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:22:52Z
 
 ## Innhold
 
@@ -45,7 +45,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -73,3 +73,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

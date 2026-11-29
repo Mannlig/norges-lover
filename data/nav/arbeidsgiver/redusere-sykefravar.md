@@ -1,11 +1,11 @@
-<!-- innholds-hash: 5a9a80fe1cb4d66b3924ffbdbe7ebdcd96218631292fcfa2ab0a533ef103de5e -->
+<!-- innholds-hash: a2b41359d7b48b04efcb9c275d8599c9284382e60322e9fa5b8fdc6e46ec0a36 -->
 
 # Vil redusere sykefravær og beholde ansatte i jobb - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/redusere-sykefravar
-- **Sist oppdatert i arkivet:** 2026-11-07T10:31:58Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:24:18Z
 
 ## Innhold
 
@@ -148,7 +148,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -180,3 +180,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

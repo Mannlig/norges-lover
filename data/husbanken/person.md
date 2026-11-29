@@ -1,4 +1,4 @@
-<!-- innholds-hash: b668a4da6050f740075d174d90a592e513a5067c0020af5de9af878b44ef7e16 -->
+<!-- innholds-hash: 2fdb06d6e9887b061a8fe446a327f99f3156772ac0d488449379ffcc96c35db9 -->
 
 # Forside for privatpersoner
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-21T14:30:48Z
+- **Sist oppdatert i arkivet:** 2026-11-29T14:39:18Z
 
 ## Innhold
 
@@ -16,6 +16,7 @@
 
 - [Bostøtte](https://www.husbanken.no/person/bostotte/)
 - [Startlån fra kommunen](https://www.husbanken.no/person/startlaan/)
+- [Husleie](https://www.husbanken.no/husleie/)
 - [Lån og tilskudd fra Husbanken](https://www.husbanken.no/person/lan-fra-husbanken/)
 - [For lånekunder](https://www.husbanken.no/kunde-i-husbanken/)
 - [Renter](https://www.husbanken.no/rente/)
@@ -46,6 +47,14 @@ Til å bygge eller oppgradere miljøvennlige og livsløpsboliger.
 Her kan du finne informasjon om lover og regler som gjelder når du leier eller leier ut bolig. Oppstår det en konflikt i leieforholdet, kan Husleietvistutvalget hjelpe med å løse saken.
 
 [Gå til Husleietvistutvalget](https://www.husbanken.no/husleie/)
+
+### Søk om tilskudd til aldersvennlig oppgradering av egen bolig
+
+Nå kan du søke om tilskudd for å gjøre boligen din mer aldersvennlig.
+
+Vi behandler søknader fortløpende.
+
+[Les mer om tilskuddet](https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/)
 
 ### For deg som har søkt
 
@@ -89,3 +98,4 @@ Når Norges Bank endrer styringsrenten, påvirker det også rentene i Husbanken.
 - **2026-10-07** Første gang hentet
 - **2026-11-07** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

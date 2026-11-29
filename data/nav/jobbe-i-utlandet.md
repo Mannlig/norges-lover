@@ -1,11 +1,11 @@
-<!-- innholds-hash: ad14defabcf18b54347199b473135a2cf3ea550ce0c671ff2a9e2da8e12c9ffd -->
+<!-- innholds-hash: 972682dfbc89acf85f7dd8edac72d843a679975c9fb6e142ff461dc0e556bf7f -->
 
 # Skal jobbe i utlandet - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/jobbe-i-utlandet
-- **Sist oppdatert i arkivet:** 2026-11-07T10:23:29Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:15:48Z
 
 ## Innhold
 
@@ -139,7 +139,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -149,7 +149,7 @@ Ring oss på +47 21 07 37 00
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -169,3 +169,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

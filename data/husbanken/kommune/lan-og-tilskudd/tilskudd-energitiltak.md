@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2c0a033027d311c346fbb0bde6e2eca0ab30ae60c9658f46e9135e7533210eed -->
+<!-- innholds-hash: 00e18ed7bcd224b1c99ad58f4aa2124fb4f181ed6efae21497580e0a12c0b69f -->
 
 # Tilskot til energitiltak i kommunale bustader
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-energitiltak/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T11:37:02Z
+- **Sist oppdatert i arkivet:** 2026-11-29T15:40:03Z
 
 ## Innhold
 
@@ -16,18 +16,9 @@ Tilskotet skal gå til tiltak som minskar behov for energi i kommunale utleigebu
 
 Målet er at dei som leiger bustad av kommunen skal få lågare utgifter til kjøpt energi og ei permanent forbetring av bygget dei bur i.
 
-### Viktig informasjon om tilskotet i 2026
+### Tomt for tilskot til energitiltak i 2026
 
-Vi har justert berekningsmodellen for 2026. Den er blant anna oppdatert med dagens kostnader og effektinnsparingar for dei ulike tiltaka, og nokre av vilkåra er endra. Målet er at ordninga framleis skal være enkel å søke på og treffe enda betre.
-
-Merk spesielt følgande endringar:
-
-- Dører kan bli inkluderte i arealet når de søker om tilskot til utskifting og oppgradering av vindauge.
-- Tiltaket «etterisolering av yttertak/kaldt loft» er delt i to: «etterisolering av yttertak» og «etterisolering av kaldt loft».
-- Verdiane som skal leggast inn i kalkulator og søknadsskjema er endra for tiltaka «termisk isolering av rør og delar i energisentral», «varmepumpe væske-til-vatn» og «varmepumpe luft-vatn». Verdiane er oppgitt i kalkulatoren. Sjå også rettleiaren.
-- Tekniske minstekrav er justerte for fleire tiltak. Sjå rettleiaren for meir informasjon før de søker.
-
-[Søk om tilskot](https://boligfinansiering.husbanken.no/)
+Husbanken har brukt opp tilskotsmidla for i år, og tar difor ikkje imot fleie søknader. Regjeringa foreslår å avvikle tilskotsordninga i statsbudsjettet for 2027.
 
 ### Eksempel på energitiltak i kommunane
 
@@ -53,7 +44,7 @@ Kommunen reduserte straumbruken og halverte byggekostnadene ved å gjenbruke vin
 
 [Rettleiar](https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-energitiltak/veileder/)
 
-Sist oppdatert: 17.03.2026
+Sist oppdatert: 27.11.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-energitiltak/) av norges-lover-bot.*
@@ -61,3 +52,4 @@ Sist oppdatert: 17.03.2026
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-11-29** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: fe0ef72e42a5f78c972c93510708137c31d1b61dc6f3c303aa60eb854c1eb83b -->
+<!-- innholds-hash: 5ca5f13d021a704b2968284bb7b0c1949dc23d54aea3b13658774e8dcccffd2f -->
 
 # Førde: Fagdag om framtidsretta bustadutvikling og busetjing
 
@@ -6,14 +6,14 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kommune/forde-fagsamling-251126/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T10:44:12Z
+- **Sist oppdatert i arkivet:** 2026-11-29T14:51:24Z
 
 ## Innhold
 
 ## Førde: Fagdag om framtidsretta bustadutvikling og busetjing
 
 - Tid Start 25. november kl. 10.00 | Slutt 25. november kl. 16.00
-- Sted Kommunestyresalen i Sunnfjord kommune, Førde
+- Sted Møterom Sunnfjord, Sunnfjord rådhus
 - Pris Gratis (reise og eventuelt opphald dekkast av deltakar)
 - [Påmelding](https://apps.husbanken.no/pameld.aspx?hbevt=EB026A69-EE98-486C-9FED-5F2D76ED2428) Påmeldingsfrist er 16. november kl. 13.00
 
@@ -25,14 +25,14 @@ Distriktssenteret, Sunnfjord kommune og Husbanken inviterer kommunar, utbyggjara
 
 Målet er å gi både inspirasjon og idear de kan ta med heim – og kanskje nye samarbeid som kan få fleire bustadprosjekt frå tanke til røyndom.
 
-### Program fra kl. 10.00 - 16.00
+### Program frå kl. 10.00 - 16.00
 
 - Med skråblikk på Trivselsfylket, ved Trond Ueland, konstituert kommunalsjef i Sunnfjord kommune.
 - Over eit fjell, gjennom ein tunnel, over ei bru ja der bur du.
 - Om bustadstrategiar for bu-, bli- og flyttelyst, ved Trude Risnes, seniorrådgjevar i Distriktssenteret.
 - Startlån: Eit verkemiddel for samarbeid på tvers for å tiltrekkje arbeidskraft og innbyggjarar ved Lene Nyheim, seniorrådgjevar i Husbanken.
 - Samspelet mellom rådgjeving og økonomiske verkemiddel innan bustadfeltet ved Monica Ketelsen, seniorrådgjevar i Husbanken.
-- Kva kan Nav Hjelpemiddelsentral bidra med? ved Maria Nikoline Kjærland, seniorrådgjevar rørsle/ergoterapeut i Nav Hjelpemiddelsentral Vestland, Førde
+- Kva kan Nav Hjelpemiddelsentral bidra med? Ved Maria Nikoline Kjærland, seniorrådgjevar rørsle/ergoterapeut i Nav Hjelpemiddelsentral Vestland, Førde.
 - To kommuneeksempel: BuLust i Luster kommune ved Lisa Kvålshaugen Bjærum, prosjektleiar i BuLust og Stryn kommune fortel om tverrfagleg bustadteam, og korleis dei arbeider for at eldre skal bu heime lenger ved Anita Skarstein, ergoterapeut og demenskoordinator i Stryn kommune.
 - Lunsj og mingling.
 - Kommunen som aktiv bustadpolitisk aktør ved Bjarte Bøe Alræk.
@@ -44,7 +44,7 @@ Det er eit avgrensa tal plassar. Ved stor pågang vil vi prioritere at flest mog
 
 Ved spørsmål ta kontakt på post@husbaken.no
 
-Sist oppdatert: 11.09.2026
+Sist oppdatert: 23.11.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/kommune/forde-fagsamling-251126/) av norges-lover-bot.*
@@ -52,3 +52,4 @@ Sist oppdatert: 11.09.2026
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-11-29** Innhold endret (se git-historikk for diff)

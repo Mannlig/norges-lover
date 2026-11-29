@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8de02dd742ac921c017174797dcacacdb761c0d3655ee4f82130109ab1b81072 -->
+<!-- innholds-hash: ab1ab42c340bb21ce12107068e0674445cc83fb2b83cb0f5d8cf85d4dc09673f -->
 
 # Lån til å oppgradere bolig
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/lan-fra-husbanken/oppgradering/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-14T13:00:59Z
+- **Sist oppdatert i arkivet:** 2026-11-29T14:49:14Z
 
 ## Innhold
 
@@ -37,7 +37,9 @@ Logg deg inn for å søke om lån:
 
 ### Søk om tilskudd til aldersvennlig oppgradering av egen bolig
 
-Nå kan du søke om tilskudd for å gjøre boligen din mer aldersvennlig. Søknadsfristen er 1. februar 2027.
+Nå kan du søke om tilskudd for å gjøre boligen din mer aldersvennlig.
+
+Vi behandler søknader fortløpende
 
 [Les mer om tilskuddet](https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/)
 
@@ -59,3 +61,4 @@ Sist oppdatert: 02.02.2026
 - **2026-10-07** Første gang hentet
 - **2026-11-07** Innhold endret (se git-historikk for diff)
 - **2026-11-14** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

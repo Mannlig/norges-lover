@@ -1,4 +1,4 @@
-<!-- innholds-hash: b17345a58c7ebc052d85980c0914608d930ed27a83f70517724b05b10f06b824 -->
+<!-- innholds-hash: 79ef687d7a7ca79589a77cdfda35f6f3507e5c3d3cdc44ee77f071d91d519f79 -->
 
 # Forside for kommuner
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kommune/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-21T14:27:19Z
+- **Sist oppdatert i arkivet:** 2026-11-29T14:35:42Z
 
 ## Innhold
 
@@ -20,6 +20,7 @@
 - [Lær fra andre](https://www.husbanken.no/eksempler/)
 - [Arrangementer](https://www.husbanken.no/arrangement/)
 - [Renter](https://www.husbanken.no/rente/)
+- [Boligsosialloven](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/)
 - [Logg inn](https://www.husbanken.no/kommune/logg-inn/)
 
 ### Tilskudd til aldersvennlig oppgradering av bolig
@@ -94,3 +95,4 @@ Lær og la deg bli inspirert av boligsosialt arbeid og boligprosjekter i andre k
 - **2026-10-23** Innhold endret (se git-historikk for diff)
 - **2026-10-30** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

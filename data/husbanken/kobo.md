@@ -1,4 +1,4 @@
-<!-- innholds-hash: 58ccb3a315701691bd0da47956fa943ed0b28890a6c305493b5ee50a74e629ff -->
+<!-- innholds-hash: 13f0fee2bf88151f72feea88c150a7563ef4a75180725384baa1c5b814d029f1 -->
 
 # Kobo
 
@@ -6,20 +6,20 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kobo/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T02:46:52Z
+- **Sist oppdatert i arkivet:** 2026-11-29T14:35:12Z
 
 ## Innhold
 
 ## Kobo
 
-Kobo er en digital tjeneste for kommunale boliger. I tjenesten finner du to systemer – et fagsystem for kommuner og en selvbetjeningsløsning for innbyggere. Alle kommuner kan ta i bruk Kobo. Vi utvikler stadig funksjonaliteten, for å møte de ulike behovene og prosessene i kommunene.
+Kobo er en digital tjeneste for boligsosialt arbeid, som alle kommuner kan ta i bruk. Tjenesten består av to systemer – et fagsystem for kommuner og en selvbetjeningsløsning for innbyggere.
 
 ### Fagsystemet gir kommunen
 
-- god oversikt, utnyttelse og planlegging av boligmassen
+- oversikt over kommunale boliger og bedre grunnlag for å planlegge bruken av dem
 - god match mellom søker og bolig
 - enkel saksbehandling
-- ivaretagelse av bistand etter boligsosial lov
+- kartlegging og vedtak om kommunal bolig og bistand etter boligsosialloven
 - god datakvalitet og rapportering
 
 ### I selvbetjeningen kan innbyggerne
@@ -28,6 +28,8 @@ Kobo er en digital tjeneste for kommunale boliger. I tjenesten finner du to syst
 - følge saken sin
 - ettersende dokumentasjon
 - ha meldingsdialog med saksbehandler
+
+Vi utvikler stadig funksjonaliteten i Kobo, for å møte ulike behov og prosesser i kommunene.
 
 [Kom i gang med Kobo](https://www.husbanken.no/kobo/kom-i-gang/)
 
@@ -53,3 +55,4 @@ Få informasjon og invitasjoner til arrangementer om Kobo rett i innboksen:
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-11-29** Innhold endret (se git-historikk for diff)

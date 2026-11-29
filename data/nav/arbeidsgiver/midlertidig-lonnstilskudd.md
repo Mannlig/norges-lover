@@ -1,11 +1,11 @@
-<!-- innholds-hash: c59029591360cdcfbcd285d4637dcb273bd11f6e90f38a2768607a233b6bfc60 -->
+<!-- innholds-hash: 0b66e9bbc4a63c4d3c728cb4c255ad9c892b47874a97e301b0530225fe5e1b9e -->
 
 # Midlertidig lønnstilskudd - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/midlertidig-lonnstilskudd
-- **Sist oppdatert i arkivet:** 2026-11-07T10:29:51Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:22:11Z
 
 ## Innhold
 
@@ -147,7 +147,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -179,3 +179,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

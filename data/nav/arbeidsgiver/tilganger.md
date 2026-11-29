@@ -1,11 +1,11 @@
-<!-- innholds-hash: ec38c76d8d33a733eb3162ba334976a429bbc1d601a0e39b4f6502f036ae0e7c -->
+<!-- innholds-hash: b6577409fc82e9adc72a23aa81e06d4000370ae670c23b8957fdcfbcc32d7769 -->
 
 # Tilgang til Navs tjenester - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/tilganger
-- **Sist oppdatert i arkivet:** 2026-11-07T10:36:57Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:29:21Z
 
 ## Innhold
 
@@ -17,11 +17,11 @@ For å få tilgang til Navs tjenester for arbeidsgivere, trenger du riktige tilg
 
 ### Logge inn
 
-Du logger inn på Altinn og Nav med BankID slik at vi får bekreftet hvem du er og hva du har tilgang til.
+Du logger inn med elektronisk ID på sikkerhetsnivå høyt, det vil si BankID, Buypass eller Commfides. Sikkerhetsnivå høyt er nødvendig fordi enkelte av Navs tjenester for arbeidsgivere inneholder taushetsbelagte opplysninger om ansatte, blant annet helseopplysninger. Sikkerhetsnivået bidrar til at opplysningene behandles på en trygg og sikker måte.
 
 ### Finn, få og fjern tilganger
 
-Altinn-rollene avvikles 1. desember
+Altinn-rollene avvikles 1. desember i Nav
 
 Altinn-roller blir erstattet av tilgangsspakker. Les mer om [tilgangsstyring i Altinn](https://info.altinn.no/hjelp/).
 
@@ -29,7 +29,7 @@ Finn ut om [avviklingen av Altinn-rollene for Navs tjenester](https://www.nav.no
 
 #### Fra Nav
 
-Du ser hvilke tilganger du har på "Min side – arbeidsgiver", under «Se mine Nav-tilganger».
+Du ser hvilke tilganger du har på "Min side – arbeidsgiver", under "Se mine Nav-tilganger".
 
 Her kan du se om du er registrert som nærmeste leder for sykmeldte ansatte. Du kan også se hvilke Altinn-tilganger du har, og hvilken eventuell rolle i Enhetsregisteret eller tilgangspakke som har gitt deg tilgangen.
 
@@ -43,16 +43,20 @@ Her kan du se om du er registrert som nærmeste leder for sykmeldte ansatte. Du 
 
 Se hvordan du går frem i din situasjon:
 
-#### Hvis du ikke har tilgang fra før
+#### Hvis du ikke har noen tilganger fra før til aktuell virksomhet
 
 Spør virksomheten din hvem som kan gi deg rettigheter i Altinn. Ofte kan det være daglig leder eller styreleder. I større virksomheter har gjerne en annen person fått ansvar for å håndtere Altinn-rettighetene.
 
 #### Hvis du allerede har tilganger
 
+#### Fra Nav
+
 - Logg inn på Min side – arbeidsgiver, velg underenhet.
 - Lengst nede på siden ligger tjenester du kan be om tilgang til.
 - Klikk "Be om tilgang" på tjenesten du trenger.
 - Når du har klikket "Be om tilgang", sender vi deg til Altinn.
+
+#### Fra Altinn
 
 [Du kan også be om tilgang direkte fra Altinn](https://info.altinn.no/hjelp/ny-tilgangsstyring/tilgangspakker).
 
@@ -71,6 +75,8 @@ Har du tilganger i Altinn du mener at du eller andre ikke skal ha, kan du fjerne
 Forskjellige tjenester og skjemaer i Nav krever ulike tilganger i Altinn.
 
 For å få tilgang til innsynstjeneste for arbeidsforhold innrapportert via a-meldingen trenger du enkelttjenesten "Innsyn i Arbeidsgiver- og arbeidstakerregisteret (Aa-registeret) for arbeidsgivere". Tilgang gis også automatisk til personer med følgende roller i enhetsregisteret:
+
+Tilgang gis også automatisk til personer med følgende roller i enhetsregisteret:
 
 - daglig leder/administrerende direktør
 - styreleder
@@ -93,9 +99,9 @@ Daglig leder har automatisk tilgang til tjenestene.
 - avtale om inkluderingstilskudd
 - avtale om mentor
 
-For å se personer med adressesperre, må du i tillegg ha enkelttjenesten «Adressebeskyttelse — avtaler og refusjoner for arbeidsmarkedstiltak».
+For å se personer med adressesperre, må du i tillegg ha enkelttjenesten "Adressebeskyttelse — avtaler og refusjoner for arbeidsmarkedstiltak".
 
-For å benytte denne tjenesten må du enten få delegert enkelttjenesten «Registrere kontonummer for utbetalinger fra Nav til arbeidsgiver» eller ha en av disse rollene i enhetsregisteret:
+For å benytte denne tjenesten må du enten få delegert enkelttjenesten "Registrere kontonummer for utbetalinger fra Nav til arbeidsgiver" eller ha en av disse rollene i enhetsregisteret:
 
 - Bestyrende reder
 - Bostyrer
@@ -118,7 +124,7 @@ I tillegg må du for å kunne videresende/fordele post fra Nav ha tilgang til ti
 
 For å se post fra Nav som ble sendt før april 2026 må du i tillegg ha enkelttjenesten "Taushetsbelagt post fra Nav - migrert fra Altinn 2".
 
-Alle som logger som arbeidsgiver på nav.no (nivå 4 på ID-porten) kan sende skjemaet «Fritak fra arbeidsgiverperioden – gravid ansatt/kronisk sykdom».
+Alle som logger som arbeidsgiver på nav.no (nivå 4 på ID-porten) kan sende skjemaet "Fritak fra arbeidsgiverperioden – gravid ansatt/kronisk sykdom".
 
 Tilgang til kvittering for innsendt skjema "Fritak fra arbeidsgiverperioden – gravid ansatt/kronisk sykdom" kommer i innboksen i Altinn. Den får du ved å ha en av tilgangspakkene:
 
@@ -127,7 +133,11 @@ Tilgang til kvittering for innsendt skjema "Fritak fra arbeidsgiverperioden – 
 - Regnskapsfører uten signeringsrett
 - Regnskapsfører lønn
 
-Alternativt kan du ha tilgang til enkelttjenesten Refusjonskrav for sykepenger i arbeidsgiverperioden.
+Alternativt kan du ha tilgang til enkelttjenesten "Refusjonskrav for sykepenger i arbeidsgiverperioden".
+
+Slik får du tilgang til denne tjenesten.
+
+#### Tilgangspakke
 
 Tilgang til inntektsmelding får du ved å ha en av tilgangspakkene:
 
@@ -136,7 +146,9 @@ Tilgang til inntektsmelding får du ved å ha en av tilgangspakkene:
 - Regnskapsfører uten signeringsrett
 - Regnskapsfører lønn
 
-Alternativt kan en ha tilgang til enkelttjenestene:
+#### Enkelttjeneste
+
+Alternativt kan du ha tilgang til enkelttjenestene:
 
 - Inntektsmelding for sykepenger
 - Inntektsmelding for foreldrepenger og svangerskapspenger
@@ -145,7 +157,7 @@ Alternativt kan en ha tilgang til enkelttjenestene:
 
 [Les mer om inntektsmelding her](https://www.nav.no/arbeidsgiver/inntektsmelding).
 
-For å få tilgang til å melde inn yrkesskade eller yrkessykdom digitalt på vegne av virksomheten må du ha enkelttjenesten «Skademelding til Nav ved arbeidsulykke eller yrkessykdom» eller en av følgende tilgangspakker:
+For å få tilgang til å melde inn yrkesskade eller yrkessykdom digitalt på vegne av virksomheten må du ha enkelttjenesten "Skademelding til Nav ved arbeidsulykke eller yrkessykdom" eller en av følgende tilgangspakker:
 
 - Yrkesskade
 - Ansettelsesforhold
@@ -173,25 +185,25 @@ For å få tilgang til digitalt skjema om permittering uten lønn, masseoppsigel
 
 [Les mer om permittering og nedbemanning](https://www.nav.no/arbeidsgiver/permittere-nedbemanne).
 
-Tilgang til «Refusjonskrav for omsorgspenger» får du ved å ha en av tilgangspakkene:
+Tilgang til "Refusjonskrav for omsorgspenger" får du ved å ha en av tilgangspakkene:
 
 - Lønn med personopplysninger av særlig kategori
 - Regnskapsfører med signeringsrett
 - Regnskapsfører uten signeringsrett
 - Regnskapsfører lønn
 
-Alternativt kan en ha tilgang til enkelttjenesten:
+Alternativt kan du ha tilgang til enkelttjenesten:
 
 - Inntektsmelding for pleie-, opplærings- og omsorgspenger og refusjonskrav for omsorgspenger
 
-Tilgang til skjemaene «refusjon av sykepenger i arbeidsgiverperioden - gravid ansatt/kronisk sykdom» får du ved å ha en av tilgangspakkene:
+Tilgang til skjemaene "refusjon av sykepenger i arbeidsgiverperioden - gravid ansatt/kronisk sykdom" får du ved å ha en av tilgangspakkene:
 
 - Lønn med personopplysninger av særlig kategori
 - Regnskapsfører med signeringsrett
 - Regnskapsfører uten signeringsrett
 - Regnskapsfører lønn
 
-Alternativt kan en ha tilgang til enkelttjenesten:
+Alternativt kan du ha tilgang til enkelttjenesten:
 
 - Refusjonskrav for sykepenger i arbeidsgiverperioden
 
@@ -201,7 +213,7 @@ For å få tilgang til løsningen må du ha enkelttjenesten "Tiltaksrefusjon", e
 - Regnskapsfører lønn
 - Regnskapsfører med signeringsrettighet
 
-Løsningen håndterer refusjon for midlertidig lønnstilskudd, varig lønnstilskudd, tilskudd til sommerjobb, mentortilskudd og varig tilrettelagt arbeid i ordinær virksomhet. Boksen for «Refusjon for tiltak» vises kun om det finnes slike tiltak som er aktuelle for refusjon, eller dere har tidligere digitale refusjonssøknader.
+Løsningen håndterer refusjon for midlertidig lønnstilskudd, varig lønnstilskudd, tilskudd til sommerjobb, mentortilskudd og varig tilrettelagt arbeid i ordinær virksomhet. Boksen for "Refusjon for tiltak" vises kun om det finnes slike tiltak som er aktuelle for refusjon, eller dere har tidligere digitale refusjonssøknader.
 
 På [Arbeidsplassen.no](https://arbeidsplassen.nav.no/) kan du lage stillingsannonser. For å ta tjenesten i bruk må du ha tilgangspakken "Ansettelsesforhold" eller enkelttjenesten “Stillingsannonser på arbeidsplassen.no”.
 
@@ -210,14 +222,14 @@ På [Arbeidsplassen.no](https://arbeidsplassen.nav.no/) kan du lage stillingsann
 Navs tjenester via Altinn knyttet til sykefraværsoppfølging ligger i én tilgangspakke med flere enkelttjenester.
 
 - Tilgangspakken Sykefravær med personopplysninger av særlig kategori gir fullmakter til tjenester knyttet til sykefravær som inkluderer personopplysninger av særlig kategori. Det vil si personopplysninger om enkeltpersoner sitt sykefravær. Denne tilgangspakken gir foreløpig tilgang følgende enkelttjenester:
-  - (NY) Meldinger om sykefraværsoppfølging til arbeidsgiver fra Nav
-  - (NY) Kopi av oppfølgingsplaner
-  - (NY) Kopi av dialogmøtebrev til arbeidsgiver fra Nav
-  - (NY) Oppgi nærmeste leder for sykmeldt ansatt
-- (NY) Meldinger om sykefraværsoppfølging til arbeidsgiver fra Nav. Enkelttjenesten gir tilgang til å lese meldinger som sendes til arbeidsgiver fra Nav om sykefraværsoppfølging. Enkelttjenesten gir ikke tilgang til å lese innholdet. Disse styres av egne enkelttjenester.
-- (NY) Kopi av oppfølgingsplaner. Enkelttjenesten gir tilgang til å lese innholdet i alle oppfølgingsplaner som er laget av arbeidsgiver på Nav sine innloggede sider. For å kunne lese meldingen om en mottatt oppfølgingsplan, trengs også ressursen "(NY) Meldinger om sykefraværsoppfølging til arbeidsgiver fra Nav." [Her kan du lese mer om oppfølgingsplanen](https://www.nav.no/arbeidsgiver/oppfolgingsplan).
-- (NY) Kopi av dialogmøtebrev til arbeidsgiver fra Nav. Enkelttjenesten gir tilgang til å lese innholdet alle dialogmøtebrev som sendes til bedriften fra Nav. For å kunne lese meldingen om et mottatt dialogmøtebrev, trengs også ressursen "(NY) Meldinger om sykefraværsoppfølging til arbeidsgiver fra Nav."
-- (NY) Oppgi nærmeste leder for sykmeldt ansatt. Enkelttjenesten gir tilgang til et skjema på Min side arbeidsgiver hos Nav, hvor arbeidsgiver skal fylle ut hvem som er nærmeste leder for en sykmeldt ansatt i bedriften. Tilgangen gjør også at man mottar meldinger fra Nav når informasjonen om hvem som er nærmeste leder for en sykmeldt ansatt mangler. VIKTIG: Spørsmålet om arbeidsgiver forskutterer lønn er fjernet fra skjemaet. Dette oppgis i inntektsmeldingen.
+  - Meldinger om sykefraværsoppfølging til arbeidsgiver fra Nav
+  - Kopi av oppfølgingsplaner
+  - Kopi av dialogmøtebrev til arbeidsgiver fra Nav
+  - Oppgi nærmeste leder for sykmeldt ansatt
+- Meldinger om sykefraværsoppfølging til arbeidsgiver fra Nav. Enkelttjenesten gir tilgang til å lese meldinger som sendes til arbeidsgiver fra Nav om sykefraværsoppfølging. Enkelttjenesten gir ikke tilgang til å lese innholdet. Disse styres av egne enkelttjenester.
+- Kopi av oppfølgingsplaner. Enkelttjenesten gir tilgang til å lese innholdet i alle oppfølgingsplaner som er laget av arbeidsgiver på Nav sine innloggede sider. For å kunne lese meldingen om en mottatt oppfølgingsplan, trengs også ressursen "(NY) Meldinger om sykefraværsoppfølging til arbeidsgiver fra Nav." [Her kan du lese mer om oppfølgingsplanen](https://www.nav.no/arbeidsgiver/oppfolgingsplan).
+- Kopi av dialogmøtebrev til arbeidsgiver fra Nav. Enkelttjenesten gir tilgang til å lese innholdet alle dialogmøtebrev som sendes til bedriften fra Nav. For å kunne lese meldingen om et mottatt dialogmøtebrev, trengs også ressursen "(NY) Meldinger om sykefraværsoppfølging til arbeidsgiver fra Nav."
+- Oppgi nærmeste leder for sykmeldt ansatt. Enkelttjenesten gir tilgang til et skjema på Min side arbeidsgiver hos Nav, hvor arbeidsgiver skal fylle ut hvem som er nærmeste leder for en sykmeldt ansatt i bedriften. Tilgangen gjør også at man mottar meldinger fra Nav når informasjonen om hvem som er nærmeste leder for en sykmeldt ansatt mangler. VIKTIG: Spørsmålet om arbeidsgiver forskutterer lønn er fjernet fra skjemaet. Dette oppgis i inntektsmeldingen.
 
 #### Hvem skal ha tilgang?
 
@@ -310,11 +322,13 @@ Nav sender digitale tilskuddsbrev for følgende tiltak:
 
 For å se tilskuddsbrev fra Nav som ble sendt før april 2026 må du i tillegg ha enkelttjenesten "Arkiverte tilskuddsbrev arbeidsmarkedstiltak".
 
-For å sende inn søknad om ekspertbistand og se svar på søknaden, trenger du enkelttjenesten «Tilskudd til ekspertbistand». Ingen, heller ikke daglig leder, får automatisk tilgang til denne tjenesten.
+For å sende inn søknad om ekspertbistand og se svar på søknaden, trenger du enkelttjenesten "Tilskudd til ekspertbistand". Ingen, heller ikke daglig leder, får automatisk tilgang til denne tjenesten.
 
 Enkelttjenesten inngår heller ikke i tilgangspakker, så du må be om å få den eksplisitt delegert til deg.
 
-For å få tilgang til skjemaet «Utsendt arbeidstaker til EØS/Sveits» må du ha enkelttjenesten «Søknad om medlemskap i folketrygden eller lovvalgsavklaring» eller tilgangspakken:
+For å få tilgang må hovedadministrator i virksomheten delegere den til deg.
+
+For å få tilgang til skjemaet "Utsendt arbeidstaker til EØS/Sveits" må du ha enkelttjenesten "Søknad om medlemskap i folketrygden eller lovvalgsavklaring" eller tilgangspakken:
 
 - Ansettelsesforhold
 
@@ -377,7 +391,7 @@ Ved å bruke «Avansert søk» i Altinn er det mulig å sette opp søk som leter
 
 Husk at den ansatte som hovedregel ikke kan fylle ut søknaden om sykepenger før siste dag i sykmeldingen.
 
-Oppdatert 05.11.2026
+Oppdatert 16.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -385,7 +399,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -419,3 +433,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

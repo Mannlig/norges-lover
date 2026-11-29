@@ -1,11 +1,11 @@
-<!-- innholds-hash: d6b8540a8666ca73c5bc8d07d6aebaa81934a20c00fae2c8933fd8ad67a2b620 -->
+<!-- innholds-hash: 062ebf331e0e379c865c8bcd43396765503075cf12eb0bf4859fe2b935b11696 -->
 
 # Forsikring for små bedrifter - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/forsikring-sma-bedrifter
-- **Sist oppdatert i arkivet:** 2026-11-07T10:27:02Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:19:20Z
 
 ## Innhold
 
@@ -161,7 +161,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -181,3 +181,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

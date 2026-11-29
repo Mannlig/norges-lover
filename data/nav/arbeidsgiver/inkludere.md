@@ -1,11 +1,11 @@
-<!-- innholds-hash: 4e7bc457399fc16990da63b06ed9e087543f2a882b3e536c491894ac70945fe9 -->
+<!-- innholds-hash: b0d213c2f1a4f322c70a757f2fee77d9d0c543f6fbd16b22edd37ea21d3f13ec -->
 
 # Ansette med støtte fra Nav - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/inkludere
-- **Sist oppdatert i arkivet:** 2026-11-07T10:27:43Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:20:02Z
 
 ## Innhold
 
@@ -131,7 +131,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -163,3 +163,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

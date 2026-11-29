@@ -1,11 +1,11 @@
-<!-- innholds-hash: 676cd86be02270fe5f5a81aad3c3148eba69eb30ebdfa5b22273efc6818c3357 -->
+<!-- innholds-hash: f2216b1af82a89e7f93b2b87788dca0fed3d2596ad864b476f6894a3090f1ed6 -->
 
 # Ansatt har sykdom i familien - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/sykdom-i-familien
-- **Sist oppdatert i arkivet:** 2026-11-07T10:34:49Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:27:10Z
 
 ## Innhold
 
@@ -57,7 +57,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -85,3 +85,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

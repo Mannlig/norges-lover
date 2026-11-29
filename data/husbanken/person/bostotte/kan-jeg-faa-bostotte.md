@@ -1,4 +1,4 @@
-<!-- innholds-hash: e993bd1c3485b130b59ab3cbf63c5c3a5e0a0d89031d773155b834c1da47e619 -->
+<!-- innholds-hash: 6bb71c02a95fe925fef311181da211f1ec2840a92fac93d2cdca186f51ee4503 -->
 
 # Kan du få bostøtte?
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/kan-jeg-faa-bostotte/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-21T14:38:52Z
+- **Sist oppdatert i arkivet:** 2026-11-29T14:46:42Z
 
 ## Innhold
 
@@ -20,7 +20,7 @@ Hvis den samlede inntekten til alle voksne i husstanden er høyere enn den øvre
 
 [Dette regnes som boutgifter](https://www.husbanken.no/person/bostotte/beregning-av-bostotte/boutgifter-som-legges-til-grunn-for-beregningen/)
 
-Finn inntektsgrensen til husstanden din for november Så mye kan husstanden ha i inntekt per måned før skatt:28 241 kr
+Finn inntektsgrensen til husstanden din for desember Så mye kan husstanden ha i inntekt per måned før skatt:28 241 kr
 
 ### Finn ut hvor mye bostøtte du kan få
 
@@ -36,11 +36,11 @@ Next response and payment: 18 December
 
 Boahtte vástádus ja máksin: juovlamánus 18.b.
 
-Neste søknadsfrist: 25. november
+Neste søknadsfrist: 25. desember
 
-Next application deadline: 25. November
+Next application deadline: 25 December
 
-Boahtte ohcanáigemearri: skábmamánus 25.b.
+Boahtte ohcanáigemearri: juovlamánus 25.b.
 
 [Datoer for utbetaling](https://www.husbanken.no/person/bostotte/utbetalingsdatoer/)
 
@@ -71,3 +71,4 @@ Sist oppdatert: 19.06.2026
 - **2026-10-23** Innhold endret (se git-historikk for diff)
 - **2026-10-30** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

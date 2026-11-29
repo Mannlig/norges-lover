@@ -1,11 +1,11 @@
-<!-- innholds-hash: 24fc1e880e6396315868b2ec9b8139eb3bacfe7f8df40fabb95d66e1d8d99584 -->
+<!-- innholds-hash: 29e843055cb47db18a7fb32ae0e9b93da53057892ada0bc27cfa453a962b742b -->
 
 # Tar vare på noen som er syk,  skadet eller har en funksjonsnedsettelse - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tar-vare-pa
-- **Sist oppdatert i arkivet:** 2026-11-07T10:19:11Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:11:35Z
 
 ## Innhold
 
@@ -255,7 +255,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -265,7 +265,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -285,3 +285,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

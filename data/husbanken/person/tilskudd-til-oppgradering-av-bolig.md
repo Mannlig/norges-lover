@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6a732a2e1e96b288072468c19df93eebe1998a4bf8b5944c29ce191ebe737223 -->
+<!-- innholds-hash: a50299daa53165976cbab8faf4b22dcd682a04c7d56c17598d8e5f3b1d209b2a -->
 
 # Tilskudd til aldersvennlig oppgradering av egen bolig
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-14T12:53:34Z
+- **Sist oppdatert i arkivet:** 2026-11-29T14:42:44Z
 
 ## Innhold
 
@@ -21,15 +21,15 @@ Du kan få tilskudd fra Husbanken til å gjøre boligen din mer aldersvennlig. M
 - boligen er din folkeregistrerte adresse
 - du skal oppgradere for minst 40 000 kroner
 
-### Søknadsfrister i 2027
+### Søk om tilskudd i 2026
+
+Det er fortsatt mulig å søke om tilskudd i år. Vi behandler søknader fortløpende.
 
 I 2027 gjelder følgende søknadsfrister for søke om tilskudd:
 
 - 1. februar
 - 3. mai
 - 30. september
-
-Merk at fristene gjelder kun dersom det er satt av penger i statsbudsjettet for 2027 til ordningen.
 
 ### Hvor mye kan du få?
 
@@ -145,3 +145,4 @@ Sist oppdatert: 01.11.2026
 - **2026-10-30** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
 - **2026-11-14** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: acc042394bdbf8cf4ca2eb10804274d1d27a503a37e14992e7db4e30404c7c08 -->
+<!-- innholds-hash: 87f2e187bf39250f8978ccb02970dd4f3a30ba31d0051cb8813f0fb831b4c30d -->
 
 # Skal oppholde deg i utlandet uten å jobbe - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/opphold-i-utlandet
-- **Sist oppdatert i arkivet:** 2026-11-07T10:24:13Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:16:28Z
 
 ## Innhold
 
@@ -87,7 +87,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -97,7 +97,7 @@ Ring oss på +47 21 07 37 00
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -117,3 +117,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

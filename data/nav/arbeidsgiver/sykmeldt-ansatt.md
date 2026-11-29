@@ -1,11 +1,11 @@
-<!-- innholds-hash: 2ef0669232a693e55ae2b07ff576c531682ff6fc85f1168cecb04bb5b6b6b7a9 -->
+<!-- innholds-hash: e0c037d97acbd65258b6fb0fd9467d2ac7bd991a31801c32b110d834065953e1 -->
 
 # Ansatt er sykmeldt - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/sykmeldt-ansatt
-- **Sist oppdatert i arkivet:** 2026-11-07T10:35:29Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:27:54Z
 
 ## Innhold
 
@@ -199,7 +199,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -232,3 +232,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

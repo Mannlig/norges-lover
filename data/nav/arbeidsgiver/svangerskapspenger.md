@@ -1,11 +1,11 @@
-<!-- innholds-hash: 4adb887019af73d518a91ef83abdbd23962d3ecaf777579ad59ebbcf3872ca9c -->
+<!-- innholds-hash: 23cddd2a8a75ded4724e8966a757334285f8f4044f4bfa36fe83b0614e25bffb -->
 
 # Svangerskapspenger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/svangerskapspenger
-- **Sist oppdatert i arkivet:** 2026-11-07T10:19:56Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:12:15Z
 
 ## Innhold
 
@@ -148,7 +148,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -176,3 +176,4 @@ Alltid åpen
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: 5cdaf58fa82d81d95ff8264004311d3fa121c390380d590687bd4989147438a7 -->
+<!-- innholds-hash: 983f190df7db43749e754787ff4bcd77e58ebd8b59066af30fc4452e13070430 -->
 
 # Stønad til barnetilsyn for gjenlevende ektefelle - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/barnetilsyn-gjenlevende
-- **Sist oppdatert i arkivet:** 2026-11-07T10:37:40Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:30:05Z
 
 ## Innhold
 
@@ -332,7 +332,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -342,7 +342,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner i morgen kl. 9
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -362,3 +362,4 @@ Stengt nå, åpner i morgen kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)

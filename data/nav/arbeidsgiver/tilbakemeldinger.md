@@ -1,11 +1,11 @@
-<!-- innholds-hash: cf4a3539681a549a8bc9dfa36e31c13943086acec23f522c88e21544c2bee9e8 -->
+<!-- innholds-hash: a6432b9758b4d101eb9e07cc4197984c0d1acbbafe7db34a6d96f3597fa7ecda -->
 
 # Klage og tilbakemeldinger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/tilbakemeldinger
-- **Sist oppdatert i arkivet:** 2026-10-06T04:12:07Z
+- **Sist oppdatert i arkivet:** 2026-11-29T12:28:38Z
 
 ## Innhold
 
@@ -27,7 +27,7 @@ Har du oppdaget en teknisk feil, feil informasjon eller dårlig tilgjengelighet 
 
 Har du hatt en positiv opplevelse med Nav? [Del gjerne opplevelsen med oss](https://www.nav.no/person/kontakt-oss/nb/tilbakemeldinger/ros-til-nav).
 
-Oppdatert 12.03.2026
+Oppdatert 16.11.2026
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/arbeidsgiver/tilbakemeldinger) av norges-lover-bot.*
@@ -36,3 +36,4 @@ Oppdatert 12.03.2026
 
 - **2026-05-16** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-29** Innhold endret (se git-historikk for diff)
