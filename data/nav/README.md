@@ -2,7 +2,7 @@
 
 Stønader, ytelser, satser og grunnbeløp fra NAV.
 
-**Antall dokumenter:** 12151
+**Antall dokumenter:** 12152
 
 ## Innhold
 
@@ -419,6 +419,7 @@ Stønader, ytelser, satser og grunnbeløp fra NAV.
 - [Funksjonsassistanse i arbeidslivet - nav.no](arbeidsgiver/funksjonsassistanse.md)
 - [HelseIArbeid – samarbeid helsetjenesten og Nav - nav.no](arbeidsgiver/helseiarbeid.md)
 - [Hjelpemidler og tilrettelegging - nav.no](arbeidsgiver/hjelpemiddelsentral.md)
+- [Ny melding i Altinn om refusjon av sykepenger - nav.no](arbeidsgiver/informasjonrefusjon.md)
 - [Ansette med støtte fra Nav - nav.no](arbeidsgiver/inkludere.md)
 - [Inkluderingstilskudd - nav.no](arbeidsgiver/inkluderingstilskudd.md)
 - [Inntektsmelding - nav.no](arbeidsgiver/inntektsmelding.md)

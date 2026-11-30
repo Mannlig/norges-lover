@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0cc8e909f447ded14d89c2fe8ec4edb0e6a0b7a59afde7d4bd928619dc290653 -->
+<!-- innholds-hash: 9b1e91c8b66f5bfd54550b748dee99b8cee5a3fe4713efe709cea8c518e4d147 -->
 
 # Endringar i skatte- og avgiftslovgivinga
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 95 LS (2025-2026), Innst. 459 L (2025-2026), Lovvedtak 91-96 (2025-2026)
 - **Komité:** Finanskomiteen
-- **Emner:** 
+- **Emner:** Skattefradrag, Skatter, Avgifter, Merverdiavgift, Toll
 - **Behandlet i sesjon:** 2025-2026
 - **Hentet fra sesjon:** 2025-2026 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:34Z
+- **Sist oppdatert i arkivet:** 2026-11-30T13:50:15Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200312
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,43 @@
 {
   "behandlet_sesjon_id": "2025-2026",
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 57,
+      "navn": "Skattefradrag",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 58,
+      "navn": "Skatter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 80,
+      "navn": "Avgifter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 81,
+      "navn": "Merverdiavgift",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 82,
+      "navn": "Toll",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 95 LS (2025-2026), Innst. 459 L (2025-2026), Lovvedtak 91-96 (2025-2026)",
   "id": 200312,
@@ -266,3 +302,4 @@
 - **2026-08-01** Innhold endret (se git-historikk for diff)
 - **2026-08-02** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

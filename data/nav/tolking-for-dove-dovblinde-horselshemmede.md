@@ -1,11 +1,11 @@
-<!-- innholds-hash: cc54e337831e97392e625e6226e35283592f640390ce27b5483919e0ce49e340 -->
+<!-- innholds-hash: 58e4361c9602b0407cfb27308ccd83848cbc91ab424c885a69430f620dba74f3 -->
 
 # Tolking for døve, døvblinde og hørselshemmede - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tolking-for-dove-dovblinde-horselshemmede
-- **Sist oppdatert i arkivet:** 2026-11-08T16:21:15Z
+- **Sist oppdatert i arkivet:** 2026-11-30T17:04:20Z
 
 ## Innhold
 
@@ -47,7 +47,7 @@ Flere av disse metodene brukes i kombinasjon med hverandre, og kan veksle underv
 
 Hvilken løsning som velges avhenger av behovet i den konkrete situasjonen. Valg av tolkemetode vil blant annet vurderes opp mot hørselstapet og eventuelt synstapet, kompetansen i norsk tegnspråk, brukerens ønsker, type oppdrag og fysiske omgivelser.
 
-På kunnskapsbanken.net finner du mer om [ulike tolkemetoder](https://www.kunnskapsbanken.net/tolk/kommunikasjon-via-tolk/)
+På kunnskapsbanken.net finner du mer om [ulike tolkemetoder](https://www.kunnskapsbanken.net/tolk/tolkemetoder/)
 
 Tolken sin oppgave er å legge til rette for kommunikasjon for begge parter. Nav benytter både fast ansatte tolker og frilanstolker, det skal ikke ha betydning for tjenesten som gis.
 
@@ -296,7 +296,7 @@ Det er ikke anledning til å gjøre opptak av tolking. Det ble i 2026 gjort en j
 - [Forskrift om stønad til tolke- og ledsagerhjelp for døvblinde (lovdata.no)](https://lovdata.no/nav/forskrift/1997-04-15-321?q=Forskrift%20om%20st%C3%B8nad%20til%20tolke-%20og%20ledsagerhjelp%20for%20d%C3%B8vblinde)
 - [Rundskriv til § 10-7 Bokstav g - Tolke- og ledsagerhjelp for døvblinde (lovdata.no)](https://lovdata.no/nav/rundskriv/r10-07g?q=Tolke-%20og%20ledsagerhjelp%20for%20d%C3%B8vblinde)
 
-Oppdatert 19.10.2026
+Oppdatert 27.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -331,3 +331,4 @@ Stengt nå, åpner kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

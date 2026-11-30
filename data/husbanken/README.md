@@ -2,7 +2,7 @@
 
 Bostøtte, startlån og tilskudd fra Husbanken.
 
-**Antall dokumenter:** 665
+**Antall dokumenter:** 666
 
 ## Innhold
 
@@ -29,6 +29,7 @@ Bostøtte, startlån og tilskudd fra Husbanken.
 ### Boligsosialt Arbeid
 
 - [Boligrådgivning i kommunen](boligsosialt-arbeid/boligradgivning-i-kommunen.md)
+- [Om rettleiaren for bustadsosiallova](boligsosialt-arbeid/boligsosial-lov/veileder.md)
 - [Lov om kommunenes ansvar på det bolig­sosiale feltet](boligsosialt-arbeid/boligsosial-lov.md)
 - [Bustad­sosial metodikk](boligsosialt-arbeid/boligsosial-metodikk.md)
 - [Bumiljøet si betydning for livskvalitet](boligsosialt-arbeid/bomiljo.md)

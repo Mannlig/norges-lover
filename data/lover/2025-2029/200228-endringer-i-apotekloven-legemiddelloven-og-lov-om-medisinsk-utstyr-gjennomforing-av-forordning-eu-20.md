@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6b3fc769706f0c77edca86bdaa82d0d6be02364be7bed6e9355b5318280fe75e -->
+<!-- innholds-hash: 144db3e4221ad90daf8169c90bc5e438a95cf536bfddef2018b6d423b744a344 -->
 
 # Endringer i apotekloven, legemiddelloven og lov om medisinsk utstyr (gjennomføring av forordning (EU) 2022/123, (EU) 2022/2370 og (EU) 2022/2371 om styrket samarbeid ved alvorlige grensekryssende helsetrusler i Europa og forordning (EU) 2024/1860) og samtykke til godkjenning av EØS-komiteens beslutning nr. 167/2024, 180/2024, 181/2024 og 172/2025 om innlemmelse i EØS-avtalen av forordningene
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 77 LS (2025-2026), Innst. 347 L (2025-2026), Lovvedtak 66 (2025-2026)
 - **Komité:** Helse- og omsorgskomiteen
-- **Emner:** 
+- **Emner:** Helsevesen, Eu/eøs
 - **Behandlet i sesjon:** 2025-2026
 - **Hentet fra sesjon:** 2025-2026 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:35Z
+- **Sist oppdatert i arkivet:** 2026-11-30T13:50:15Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200228
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": "2025-2026",
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 61,
+      "id": 61,
+      "navn": "Helsevesen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 173,
+      "navn": "Eu/eøs",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 77 LS (2025-2026), Innst. 347 L (2025-2026), Lovvedtak 66 (2025-2026)",
   "id": 200228,
@@ -95,3 +110,4 @@
 - **2026-06-15** Innhold endret (se git-historikk for diff)
 - **2026-06-15** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

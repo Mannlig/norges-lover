@@ -1,11 +1,11 @@
-<!-- innholds-hash: aa17e2faa2e5e51b0675172e3b161b43d1c4fd845061184ef7dcb397cc1cfaf9 -->
+<!-- innholds-hash: 944a41c0fb62393c2863a4187e58adb85e9d2ac7fa9edd98bf8273cad7e11ca7 -->
 
 # Fyll ut meldekort – tiltakspenger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/send-meldekort-tiltakspenger
-- **Sist oppdatert i arkivet:** 2026-11-08T16:18:27Z
+- **Sist oppdatert i arkivet:** 2026-11-30T17:01:31Z
 
 ## Innhold
 
@@ -15,25 +15,11 @@ Slik gjør du det
 
 For å få utbetalt tiltakspenger, må du som deltar på tiltak hos Nav sende meldekort hver 14. dag.
 
-### Både ny og gammel meldekortløsning i bruk
-
-Nav har nylig innført både ny vedtaksløsning og ny meldekortløsning for tiltakspenger. Fra og med desember 2025 skal alle nye søknader behandles i den nye løsningen.
-
-Hvis du har fått innvilget tiltakspenger i ny vedtaksløsning, vil du få opp det nye meldekortet når du skal sende meldekort.
-
-Hvis vedtaket ditt er gjort i gammel vedtaksløsning, skal du fortsatt bruke den gamle meldekortløsningen.
-
-Det blir ikke mer arbeid for deg. Du vil som vanlig få beskjed på Min side på nav.no når du kan sende meldekort. Der vil du se hvilket meldekort som er tilgjengelig og når du kan sende det.
-
-#### Hvordan vet du om du er på ny eller gammel løsning?
-
-For å finne ut om du skal bruke den gamle eller den nye løsningen, må du lese vedtaket ditt om tiltakspenger. I vedtaket finner du informasjon under avsnittet «Du må sende meldekort» hvis du er på ny meldekortløsning.
-
 ### Hvordan fyller du ut meldekortet?
 
-#### Slik fyller du ut meldekortet i ny løsning
+#### Slik fyller du ut meldekortet
 
-Det nye meldekortet har fire steg:
+Meldekortet har fire steg:
 
 Her svarer du på om du har hatt fravær i meldeperioden eller ikke. Du skal svare «nei» hvis du har deltatt som avtalt hver tiltaksdag. Du skal svare «ja» hvis det er dager i meldeperioden der du ikke har møtt opp på tiltaket eller ikke har utført avtalt egenaktivitet.
 
@@ -73,50 +59,6 @@ Eksempel 2: Du har fått vedtak om tiltakspenger 4 dager i uken, altså skal du 
 Hvis tiltaket du går på har blitt endret fra 4 til 5 dager i uken, men vedtaket ditt om tiltakspenger ikke er endret fra 4 til 5 dager i uken, vil du få feilmelding i meldekortet. I dette tilfellet må vedtaket om tiltakspenger endres. Det enkleste er å ta kontakt med Nav-veilederen din. Hvis du får nytt vedtak om tiltakspenger 5 dager i uken, vil meldekortet endres slik at du får mulighet til å registrere 10 dager i meldeperioden.
 
 [Kontakt Nav](https://www.nav.no/person/kontakt-oss) hvis du har problemer med å fylle ut og sende meldekortet.
-
-#### Slik fyller du ut meldekortet i gammel løsning
-
-Når du skal fylle ut meldekortet i gammel løsning, må du svare på fire spørsmål:
-
-Hvis du har jobbet i løpet av de 14 dagene meldekortet gjelder for, må du svare «ja» og oppgi alle timene du har arbeidet hver dag.
-
-Hvis du har hatt fravær fra tiltaket fordi du har jobbet, må du også svare «ja» og krysse av for alle dager du har jobbet under «annet fravær» på spørsmål 4.
-
-Hvis du har avtalt med Nav å delta på tiltak, kurs, utdanning eller annen aktivitet, skal du svare «ja» og krysse av for alle dager du har utført avtalt aktivitet.
-
-Hvis du deltar daglig på tiltaket, krysser du av for at du har deltatt hver dag, hele uken (mandag til fredag).
-
-Selv om du har hatt fravær fra tiltaket, skal du krysse av for at du har deltatt hvis fraværet skyldes
-
-- andre aktiviteter du har avtalt med Nav
-- at tiltaket var stengt på offentlige fridager
-- at tiltaket var stengt på grunn av fellesferie hos tiltaksarrangøren
-
-Du skal svare «ja» hvis du har hatt fravær fra tiltaket fordi
-
-- du har vært syk
-- barna dine eller barnepasseren har vært syke
-
-Du må krysse av for dagene du har vært borte. Husk at du må melde fra til den som er ansvarlig for tiltaket på første fraværsdag ved sykdom.
-
-Hvis du ikke har hatt fravær på grunn av sykdom, svarer du «nei».
-
-Du skal svare «ja» og krysse av for alle dager du har hatt fravær fra tiltaket, for eksempel hvis du har
-
-- jobbet
-- hatt egen ferie utenom planlagt ferieperiode for tiltaket
-
-Hvis du har fått lønn mens du deltar på tiltaket, må du også krysse av for fravær de dagene det gjelder.
-
-Husk at du må melde fra om fravær til den som er ansvarlig for tiltaket første fraværsdag.
-
-#### Når skal du ikke føre fravær?
-
-Du skal ikke krysse av for fravær hvis fraværet skyldes
-
-- andre aktiviteter du har avtalt med Nav
-- at tiltaket var stengt på offentlige fridager
-- at tiltaket var stengt på grunn av fellesferie hos tiltaksarrangøren
 
 #### Har du fylt ut meldekortet feil?
 
@@ -230,7 +172,7 @@ Slik klager du:
 
 Her finner du mer informasjon om [klagerettighetene dine](https://www.nav.no/tiltakspenger#klage).
 
-Oppdatert 23.06.2026
+Oppdatert 26.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -271,3 +213,4 @@ Stengt nå, åpner kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: c2b5b61c63dea4c05e8c9d4b2567c153b00e292c2b3548dbb9019a5a2812e4d2 -->
+<!-- innholds-hash: 4e511eae441049f2914c882f9f12725bf3dfcb793b696fb0845a00bddb7a4823 -->
 
 # Endring av fylkestilhørighet for Gran kommune fra Innlandet fylke til Akershus fylke og endringer i valgloven (endringer i valgdistriktene)
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 34 LS (2025-2026), Innst. 229 L (2025-2026), Lovvedtak 40 (2025-2026)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Valg, Fylker, Kommuner
 - **Behandlet i sesjon:** 2025-2026
 - **Hentet fra sesjon:** 2025-2026 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T06:57:15Z
+- **Sist oppdatert i arkivet:** 2026-11-30T13:50:15Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200031
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": "2025-2026",
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 30,
+      "navn": "Valg",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 184,
+      "id": 37,
+      "navn": "Fylker",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 184,
+      "id": 52,
+      "navn": "Kommuner",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 34 LS (2025-2026), Innst. 229 L (2025-2026), Lovvedtak 40 (2025-2026)",
   "id": 200031,
@@ -92,3 +114,4 @@
 - **2026-05-23** Innhold endret (se git-historikk for diff)
 - **2026-05-23** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

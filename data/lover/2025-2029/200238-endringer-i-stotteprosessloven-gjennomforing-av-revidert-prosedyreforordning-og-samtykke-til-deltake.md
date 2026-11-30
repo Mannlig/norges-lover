@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0dcc4a607d20987490a5500b0514f03a99aa863fc8300aad204f43758eb750c8 -->
+<!-- innholds-hash: 130908aee599cc0ce1a6a6e4fc3a22d10a6081e8da72fec8b76f6f17d2a4567a -->
 
 # Endringer i støtteprosessloven (gjennomføring av revidert prosedyreforordning) og samtykke til deltakelse i EØS-komiteens beslutning om innlemmelse i EØS-avtalen av forordning (EU) nr. 734/2013 og forordning (EU) 2015/1589 om revisjon av prosedyreforordningen (statsstøtte) og til inngåelse av avtale om endring av protokoll 3 til Avtale mellom EFTA-statene om opprettelse av et overvåkningsorgan og en domstol (ODA)
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 87 LS (2025-2026), Innst. 341 L (2025-2026), Lovvedtak 57 (2025-2026)
 - **Komité:** Næringskomiteen
-- **Emner:** 
+- **Emner:** Priser og konkurranseforhold, Næringsliv, Eu/eøs
 - **Behandlet i sesjon:** 2025-2026
 - **Hentet fra sesjon:** 2025-2026 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:35Z
+- **Sist oppdatert i arkivet:** 2026-11-30T13:50:15Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200238
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": "2025-2026",
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 83,
+      "navn": "Priser og konkurranseforhold",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 113,
+      "id": 113,
+      "navn": "Næringsliv",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 173,
+      "navn": "Eu/eøs",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 87 LS (2025-2026), Innst. 341 L (2025-2026), Lovvedtak 57 (2025-2026)",
   "id": 200238,
@@ -82,3 +104,4 @@
 - **2026-06-11** Innhold endret (se git-historikk for diff)
 - **2026-06-11** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

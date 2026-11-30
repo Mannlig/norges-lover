@@ -1,4 +1,4 @@
-<!-- innholds-hash: 18f2522b2fac3965afe5c2c2ff5725d1772ac5bf43a4ec0326c4d0270c05cacf -->
+<!-- innholds-hash: 9e66582be400bb886827b13f3bc7195eaca554d33f46e326c19a5b52b52e44a0 -->
 
 # Lov om infrastruktur for alternativt drivstoff og samtykke til deltakelse i en beslutning i EØS-komiteen om innlemmelse i EØS-avtalen av forordning (EU) 2023/1804 om utbygging av infrastruktur for alternativt drivstoff og om oppheving av direktiv 2014/94/EU
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 71 LS (2025-2026), Innst. 350 L (2025-2026), Lovvedtak 56 (2025-2026)
 - **Komité:** Transport- og kommunikasjonskomiteen
-- **Emner:** 
+- **Emner:** Vegtrafikk, Jernbaner, Luftfart, Sjøfart, Eu/eøs
 - **Behandlet i sesjon:** 2025-2026
 - **Hentet fra sesjon:** 2025-2026 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T06:57:15Z
+- **Sist oppdatert i arkivet:** 2026-11-30T13:50:15Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200224
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,43 @@
 {
   "behandlet_sesjon_id": "2025-2026",
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 47,
+      "navn": "Vegtrafikk",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 107,
+      "navn": "Jernbaner",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 109,
+      "navn": "Luftfart",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 143,
+      "navn": "Sjøfart",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 173,
+      "navn": "Eu/eøs",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 71 LS (2025-2026), Innst. 350 L (2025-2026), Lovvedtak 56 (2025-2026)",
   "id": 200224,
@@ -82,3 +118,4 @@
 - **2026-06-11** Innhold endret (se git-historikk for diff)
 - **2026-06-11** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

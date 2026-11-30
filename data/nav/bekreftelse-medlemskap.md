@@ -1,11 +1,11 @@
-<!-- innholds-hash: a6e7b40f3d5693a755f9d69c94564fbe21df28d0d4b98a2c7bbc8d3d75609812 -->
+<!-- innholds-hash: 76c31e05a8a9c6e924a0673f8b2fac7a062c0daec858ed4ffa4ef6b3f991a7e6 -->
 
 # Søk om avklaring av trygdetilhørighet under opphold i EØS eller Sveits - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/bekreftelse-medlemskap
-- **Sist oppdatert i arkivet:** 2026-10-06T23:49:55Z
+- **Sist oppdatert i arkivet:** 2026-11-30T17:12:50Z
 
 ## Innhold
 
@@ -45,39 +45,22 @@ Korte ferieopphold innenfor EØS uten å utføre noe arbeid, trenger normalt ikk
 
 ### Søke, ettersende og klage
 
-#### Søknad om avklaring av trygdetilhørighet under opphold i EØS eller Sveits (attest A1)
+#### Slik søker du
 
-Dette skjemaet bruker du hvis du trenger å avklare om norske trygderegler gjelder for deg, eller hvis du trenger dokumentasjon på norsk trygdetilhørighet (attest A1).
+Dette skjemaet bruker du hvis du trenger å avklare om norske trygderegler gjelder for deg. Dette gjelder hvis du trenger dokumentasjon på norsk trygdetilhørighet eller hvis du som arbeidstaker trenger attest A1.
 
-[Send søknad](https://www.nav.no/fyllut/nav020807)[Ettersend dokumentasjon](https://www.nav.no/fyllut-ettersending/nav020807)
+#### Er du sendt ut av en norsk arbeidsgiver?
 
-#### Søknad om A1 for utsendte arbeidstakere i EØS eller Sveits
+Hvis du er sendt ut av en norsk arbeidsgiver for å arbeide i et annet EØS-land eller Sveits, anbefaler vi at du søker digitalt.
 
-Fra 1. juni 2026 har vi nytt digitalt søknadsskjema.
+Du og arbeidsgiveren din må logge inn og bruke den samme digitale løsningen. Dere fyller ut og sender inn hver deres del, hver for dere.
 
-Du skal bruke dette skjemaet når du blir utsendt av en norsk arbeidsgiver på et midlertidig arbeidsoppdrag til et annet EØS-land eller Sveits, og du trenger å avklare om norske trygderegler fortsatt gjelder for deg.
-
-Skjemaet skal ikke brukes hvis du jobber regelmessig både i Norge og i ett eller flere andre land.
-
-For at vi skal kunne behandle søknaden, må vi ha
+Søknaden består av to deler. For at vi skal kunne behandle søknaden, må vi ha
 
 - søknad fra deg som arbeidstaker
 - [bekreftelse på utsending fra arbeidsgiveren din](https://www.nav.no/arbeidsgiver/medlemskap)
 
-Du og arbeidsgiveren din bruker det samme digitale skjemaet, men må logge inn, fylle ut og sende inn deres del hver for dere.
-
-[Send søknad](https://www.nav.no/medlemskap-lovvalg/soknad)
-
-#### Hvis arbeidsgiveren din ikke kan bruke digital løsning
-
-Hvis arbeidsgiveren din ikke kan bruke det digitale skjemaet, kan dere sende inn [Skjema for arbeidsgiver – bekreftelse på utsending i EØS eller Sveits](https://www.nav.no/fyllut/nav020808)
-
-- som vedlegg til søknaden din, eller
-- per post
-
-Det er en fordel at arbeidsgiveren fyller ut bekreftelsen før du begynner på søknaden. Da kan du laste den opp som vedlegg når du sender inn.
-
-#### Gi arbeidsgiver eller andre fullmakt til å søke for deg
+[Send søknad](https://www.nav.no/start/attest-a1)[Ettersend dokumentasjon](https://www.nav.no/fyllut-ettersending/nav020807/innsendingsvalg)
 
 Hvis du har gitt fullmakt via Navs fullmaktsløsning, kan fullmektigen fylle ut og sende inn søknaden for deg.
 
@@ -88,6 +71,13 @@ Les om [hvordan du registrerer en fullmakt hos Nav](https://www.nav.no/fullmakt)
 Hvis fullmektigen også representerer arbeidsgiveren din, kan han/hun sende inn hele søknaden –både din del som arbeidstaker og arbeidsgiverens del.
 
 Hvis du ikke har gitt fullmakt gjennom den innloggede løsningen på nav.no, må du og arbeidsgiveren din sende inn hver deres del av søknaden hver for dere.
+
+Hvis arbeidsgiveren din ikke kan bruke det digitale skjemaet, kan dere sende inn [Skjema for arbeidsgiver – bekreftelse på utsending i EØS eller Sveits](https://www.nav.no/skjemadetaljer/arbeidsgiver/tjenester/medlemskap/skjema-for-arbeidsgiver-som-sender-en-arbeidstaker-pa-midlertidig-oppdrag-til-et-annet-eos-land-eller-sveits)
+
+- som vedlegg til søknaden din, eller
+- per post
+
+Det er en fordel at arbeidsgiveren fyller ut bekreftelsen før du begynner på søknaden. Da kan du laste den opp som vedlegg når du sender inn.
 
 #### Saksbehandlingstid for søknader
 
@@ -102,16 +92,6 @@ Saksbehandlingstiden er tiden fra vi får søknaden din og til vi har gjort et v
 Nav registrerer unntak fra medlemskap i folketrygden på bakgrunn av dokumentasjon fra trygdemyndigheter i andre land. Når vi får dokumentasjon fra andre EØS-land, blir unntaket registrert automatisk samme dag som vi får meldingen.
 
 Hvis det er feil eller mangler i dokumentasjonen, kan det ta lenger tid før unntaket blir registrert.
-
-#### Generell fullmakt
-
-Hvis du vil ha hjelp i kontakten din med Nav, kan du gi fullmakt til en person du har tillit til.
-
-Fullmakten kan brukes i kontakt med Nav på telefon, ved oppmøte på Nav-kontoret, eller ved skriftlige henvendelser som for eksempel en søknad eller klage.
-
-Du bestemmer selv hva fullmakten skal gjelde, og hvor lenge den varer.
-
-[Lag fullmakt](https://www.nav.no/start/generell-fullmakt)[Ettersend dokumentasjon](https://www.nav.no/fyllut-ettersending/nav951536?sub=paper)
 
 #### Klagerettigheter
 
@@ -147,7 +127,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 | Klage til Nav klageinstans | 3 måneder |
 | Anke til Nav klageinstans | 2 måneder |
 
-Oppdatert 07.08.2026
+Oppdatert 26.11.2026
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/bekreftelse-medlemskap) av norges-lover-bot.*
@@ -158,3 +138,4 @@ Oppdatert 07.08.2026
 - **2026-06-11** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)
