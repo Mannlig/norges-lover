@@ -1,11 +1,11 @@
-<!-- innholds-hash: 196a8beaf73969f6161db8ffaa6aacae42eaa4546abf035e2a5f914c28b1719c -->
+<!-- innholds-hash: c3f9105626ac33ac0f825c1174888f32471bb5e8869d8c0642fa4786eb54dfc4 -->
 
 # Tilpasningskurs - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tilpasningskurs
-- **Sist oppdatert i arkivet:** 2026-11-08T10:13:20Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:14:29Z
 
 ## Innhold
 
@@ -147,15 +147,9 @@ Oppdatert 21.04.2026
 
 Chat med oss
 
+Chat med veileder er stengt mandag 30. november.
+
 Du møter først vår chatbot. På hverdager mellom 09.00 og 15.00 kan du be chatboten om å få chatte med en veileder.
-
-Chatbot:
-
-Alltid åpen
-
-Chat med veileder:
-
-Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/skriv-til-oss)
 
@@ -165,7 +159,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -181,3 +175,4 @@ Stengt nå, åpner kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

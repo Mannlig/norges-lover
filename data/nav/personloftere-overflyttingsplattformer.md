@@ -1,11 +1,11 @@
-<!-- innholds-hash: 777533be32e0b2bf58489801c7e1567cd99c1860e3548137a42fe71a10bfdc0e -->
+<!-- innholds-hash: feb8e820196171d33df35159f06da989d277d13004f54f2178c5675d3beca770 -->
 
 # Personløftere og overflyttingsplattformer - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/personloftere-overflyttingsplattformer
-- **Sist oppdatert i arkivet:** 2026-10-06T14:13:11Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:05:49Z
 
 ## Innhold
 
@@ -331,7 +331,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -347,3 +347,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

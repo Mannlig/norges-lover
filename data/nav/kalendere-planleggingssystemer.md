@@ -1,11 +1,11 @@
-<!-- innholds-hash: 8653c614464e29132ca70955a7372c7c53b8260d4ef76ac70c00b227eeb426a2 -->
+<!-- innholds-hash: ff005783755695e0ffb1e6f7f2426b77df2dbd3da1937fc3b16aa743872ab95d -->
 
 # Kalendere og planleggingssystemer - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/kalendere-planleggingssystemer
-- **Sist oppdatert i arkivet:** 2026-10-16T06:32:26Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:56:17Z
 
 ## Innhold
 
@@ -293,7 +293,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -311,3 +311,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: 787afff90c0b8fa0dd865b39bf24794b6487f7a3b1a0572621a4783026d88f8c -->
+<!-- innholds-hash: 9f90248ac55f5751138c42c2699464191ed280cc319a48d797cd1b4ceb50f149 -->
 
 # Trykksårforebyggende sitteputer - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/sitteputer
-- **Sist oppdatert i arkivet:** 2026-11-08T10:07:37Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:08:39Z
 
 ## Innhold
 
@@ -283,7 +283,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -300,3 +300,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

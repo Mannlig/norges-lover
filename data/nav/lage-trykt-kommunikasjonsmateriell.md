@@ -1,11 +1,11 @@
-<!-- innholds-hash: 89cb1f9c0bdbc0b734545fe16ccf72594b20cb58ccc36883bdfade9ee2ec1473 -->
+<!-- innholds-hash: b985cb65c2bb70b32add79687509587f7ba8dbec154870a60d9821b5e739c25f -->
 
 # Programvare for å lage trykt kommunikasjonsmateriell - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/lage-trykt-kommunikasjonsmateriell
-- **Sist oppdatert i arkivet:** 2026-10-16T06:33:07Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:57:02Z
 
 ## Innhold
 
@@ -272,7 +272,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -290,3 +290,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: b6df0fd6b74610c24d08beada6d35d48fff4498d8042a52896c23ac143250616 -->
+<!-- innholds-hash: 1516550ecbf85020ba55c75bfbbbb580bd549f9e5227caf00e231c8ef6663412 -->
 
 # Ganghjelpemidler - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ganghjelpemidler
-- **Sist oppdatert i arkivet:** 2026-10-16T06:27:32Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:51:23Z
 
 ## Innhold
 
@@ -296,7 +296,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -316,3 +316,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: bce0e4cab8d1849e0daad9841316b109621875e4e4a480f66ad7c204562ce6b6 -->
+<!-- innholds-hash: 86a5f1f47c744c344e04165c56935f26b31070577c909f529a1572b1ef25bf31 -->
 
 # Sykkel - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/sykkel
-- **Sist oppdatert i arkivet:** 2026-11-08T10:10:33Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:11:37Z
 
 ## Innhold
 
@@ -63,7 +63,7 @@ En hjelpemiddelformidler i kommunen du bor i kan hjelpe deg med å finne den syk
 
 For barn som ikke kan sykle på vanlig sykkel, kan det være aktuelt med en spesialutviklet trehjulssykkel. Tandemsykkel med hjelpemotor kan være nyttig for barn som trenger hjelp til å ferdes i trafikken, eller som ikke klarer å sykle selv. Tohjulssykkel med hjelpemotor kan være aktuelt for barn under 18 år. For voksne som av ulike grunner ikke kan sykle på vanlig sykkel kan det være aktuelt med trehjulssykkel eller hånddrevet sykkel.
 
-Ved behov kan du få hoftebelte, vest og andre belter for posisjonering. Hvis det er behov for belte eller sele for å hindre deg i å gå ut av hjelpemiddelet når du ønsker det, må det foreligge [et tvangsvedtak (statsforvalteren.no](https://www.statsforvalteren.no/portal/helse-omsorg-og-sosialtjenester/tvang/))
+Ved behov kan du få hoftebelte, vest og andre belter for posisjonering. Hvis det er behov for belte eller sele for å hindre deg i å gå ut av hjelpemiddelet når du ønsker det, må det foreligge [et tvangsvedtak (statsforvalteren.no](https://www.statsforvalteren.no/))
 
 Du får låne hjelpemidlene av Nav hjelpemiddelsentral.
 
@@ -319,7 +319,7 @@ Dersom du ikke lenger bruker hjelpemiddelet ditt skal du levere det tilbake. Ta 
 
 [Forskrift til stønad om hjelpemidler (lovdata.no)](https://lovdata.no/nav/forskrift/1997-04-15-318/%C2%A72#%C2%A72)
 
-Oppdatert 19.10.2026
+Oppdatert 09.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -341,7 +341,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -358,3 +358,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

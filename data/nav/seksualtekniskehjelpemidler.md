@@ -1,11 +1,11 @@
-<!-- innholds-hash: 66aaf741c9e372459372b9a6f2c0de5f68331e4416eb74043c24de07d1bb2bb1 -->
+<!-- innholds-hash: 72773175ac990627153b7f078bb411de3434f4436b3047b1805d2a0a4a427fe0 -->
 
 # Hjelpemidler for seksuallivet - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/seksualtekniskehjelpemidler
-- **Sist oppdatert i arkivet:** 2026-10-06T14:15:58Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:07:14Z
 
 ## Innhold
 
@@ -81,21 +81,15 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
 Chat med oss
 
+Chat med veileder er stengt mandag 30. november.
+
 Du møter først vår chatbot. På hverdager mellom 09.00 og 15.00 kan du be chatboten om å få chatte med en veileder.
-
-Chatbot:
-
-Alltid åpen
-
-Chat med veileder:
-
-Stengt nå, åpner kl. 9
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/seksualtekniskehjelpemidler) av norges-lover-bot.*
@@ -107,3 +101,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

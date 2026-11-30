@@ -1,11 +1,11 @@
-<!-- innholds-hash: 31dc59e2f4d8b39648b682a26b7be4d42e14a6f8bc670293409fd957ec50a4ac -->
+<!-- innholds-hash: fa563646936549fb53c810158b21afddd7360213088f0c7c9a359bc13a119452 -->
 
 # Spesialbelysning - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/spesialbelysning
-- **Sist oppdatert i arkivet:** 2026-11-08T10:08:21Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:09:25Z
 
 ## Innhold
 
@@ -272,7 +272,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -289,3 +289,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

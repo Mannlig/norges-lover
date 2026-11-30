@@ -1,11 +1,11 @@
-<!-- innholds-hash: 56e8e37c62662a8a595bc4e79b86b160ae7ccc375c01b3a709b530f569ced49b -->
+<!-- innholds-hash: bdbc6168e1091815293d7c9271c3888b543a45414254ed2ad113cda07fa78f62 -->
 
 # Mentor - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/mentor
-- **Sist oppdatert i arkivet:** 2026-10-06T14:09:04Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:01:29Z
 
 ## Innhold
 
@@ -84,7 +84,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 | Saken gjelder | Forventa saksbehandlingstid |
 | --- | --- |
 | Klage til Nav-enhet | 5 måneder |
-| Klage til Nav klageinstans | 5 måneder |
+| Klage til Nav klageinstans | 9 måneder |
 
 ### Hva sier loven?
 
@@ -97,15 +97,9 @@ Oppdatert 26.08.2026
 
 Chat med oss
 
+Chat med veileder er stengt mandag 30. november.
+
 Du møter først vår chatbot. På hverdager mellom 09.00 og 15.00 kan du be chatboten om å få chatte med en veileder.
-
-Chatbot:
-
-Alltid åpen
-
-Chat med veileder:
-
-Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -115,7 +109,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -129,3 +123,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

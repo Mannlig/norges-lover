@@ -1,11 +1,11 @@
-<!-- innholds-hash: 8eb281dd5d8061c2418efa1acfc807513ac5596ef0faa0228566a2c450497f79 -->
+<!-- innholds-hash: 87b87bcef77b6d531a729961eb811da6d3714c43e57f29eae4a0c300f4438187 -->
 
 # Tidsnedtellere, tidtakere, påminnelser og alarmer - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tidtaker-paminnelse-alarm
-- **Sist oppdatert i arkivet:** 2026-10-16T06:48:51Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:13:02Z
 
 ## Innhold
 
@@ -278,7 +278,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -295,3 +295,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: ba83627c787f7eff2059968127ea4b3b23fb68cba56bc2020c1ba24b10f167ee -->
+<!-- innholds-hash: e1d778658d3943fd9dbd12470a7c069371b9e23eef6a71cc5d22f585ec6c09eb -->
 
 # Lyttehjelpemidler til TV og radio  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/lyttehjelpemidler-til-radio-og-tv
-- **Sist oppdatert i arkivet:** 2026-11-08T09:59:06Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:00:02Z
 
 ## Innhold
 
@@ -324,7 +324,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -341,3 +341,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

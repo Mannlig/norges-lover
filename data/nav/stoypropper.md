@@ -1,11 +1,11 @@
-<!-- innholds-hash: ade4cb04901ad679ee379e311c73e34ba3884bd5266f989f0fdd38488e3fa0e1 -->
+<!-- innholds-hash: d4027a6859089648963dff12d2066295ada13605a109e42c8f10116445a98ba5 -->
 
 # Støypropper - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/stoypropper
-- **Sist oppdatert i arkivet:** 2026-10-06T14:20:55Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:10:57Z
 
 ## Innhold
 
@@ -171,7 +171,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -187,3 +187,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

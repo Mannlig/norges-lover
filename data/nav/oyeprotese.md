@@ -1,11 +1,11 @@
-<!-- innholds-hash: 98eeb8285171958b5444c94ea0173b4ac9a4689a0255f60421b7c368c2975c37 -->
+<!-- innholds-hash: 3b47a4e118511cf198009ca6e6452d732a7f1fa16b3e10f7192a6493087ca64b -->
 
 # Øyeprotese - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/oyeprotese
-- **Sist oppdatert i arkivet:** 2026-11-08T10:03:21Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:04:21Z
 
 ## Innhold
 
@@ -118,21 +118,15 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
 Chat med oss
 
+Chat med veileder er stengt mandag 30. november.
+
 Du møter først vår chatbot. På hverdager mellom 09.00 og 15.00 kan du be chatboten om å få chatte med en veileder.
-
-Chatbot:
-
-Alltid åpen
-
-Chat med veileder:
-
-Stengt nå, åpner kl. 9
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/oyeprotese) av norges-lover-bot.*
@@ -145,3 +139,4 @@ Stengt nå, åpner kl. 9
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

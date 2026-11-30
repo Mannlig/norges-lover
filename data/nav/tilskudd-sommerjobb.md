@@ -1,11 +1,11 @@
-<!-- innholds-hash: 2484f89ec699bdb32f8168ab156c6f443d6e3f79058da29f1d2dd103635b82c7 -->
+<!-- innholds-hash: d563625b83c51922171712815ccec4a8e5335a0742d8783851f51ea48da13d4e -->
 
 # Tilskudd til sommerjobb - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tilskudd-sommerjobb
-- **Sist oppdatert i arkivet:** 2026-10-06T14:25:05Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:15:14Z
 
 ## Innhold
 
@@ -83,7 +83,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 | Saken gjelder | Forventa saksbehandlingstid |
 | --- | --- |
 | Klage til Nav-enhet | 5 måneder |
-| Klage til Nav klageinstans | 5 måneder |
+| Klage til Nav klageinstans | 9 måneder |
 
 ### Hva sier loven?
 
@@ -96,15 +96,9 @@ Oppdatert 11.12.2025
 
 Chat med oss
 
+Chat med veileder er stengt mandag 30. november.
+
 Du møter først vår chatbot. På hverdager mellom 09.00 og 15.00 kan du be chatboten om å få chatte med en veileder.
-
-Chatbot:
-
-Alltid åpen
-
-Chat med veileder:
-
-Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -114,7 +108,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -128,3 +122,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

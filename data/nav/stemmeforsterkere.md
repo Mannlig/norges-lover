@@ -1,11 +1,11 @@
-<!-- innholds-hash: 1661000bc449e8a20f9c0cc1dd7af3bc17f46c5950bfad71cb84a941b4163f84 -->
+<!-- innholds-hash: 4530953fba35c61453b72ac3c6d53211c8e5040576a675e993f3df57cf7098a5 -->
 
 # Stemmeforsterkere - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/stemmeforsterkere
-- **Sist oppdatert i arkivet:** 2026-10-16T06:45:59Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:10:11Z
 
 ## Innhold
 
@@ -276,7 +276,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -293,3 +293,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: 8aa270ad7ce88030b22f78b698b4f22c8a389d9a33f70d4643ca8a0fb0d03e32 -->
+<!-- innholds-hash: 69c1b58e533ebfbaece3769fafa0e55fd059fb607de99d964c69da6029d6886d -->
 
 # Tilbehør til høreapparat  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tilbehor-til-horeapparat
-- **Sist oppdatert i arkivet:** 2026-10-06T14:23:44Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:13:46Z
 
 ## Innhold
 
@@ -300,7 +300,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -316,3 +316,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

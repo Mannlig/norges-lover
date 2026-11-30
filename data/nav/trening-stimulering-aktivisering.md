@@ -1,11 +1,11 @@
-<!-- innholds-hash: 5cd8cb49d8822aa11a64d55e6913b6dbd10685fe289f1b2a928d552f811ea6dc -->
+<!-- innholds-hash: 9223a8cc4b96487ade642c70bac31ecfd8513c82ea20f240f8ddcf225fba3d6c -->
 
 # Trening, stimulering og aktivisering - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/trening-stimulering-aktivisering
-- **Sist oppdatert i arkivet:** 2026-10-06T14:26:34Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:15:58Z
 
 ## Innhold
 
@@ -304,7 +304,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -320,3 +320,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

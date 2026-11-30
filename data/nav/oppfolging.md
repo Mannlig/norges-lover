@@ -1,11 +1,11 @@
-<!-- innholds-hash: e2bb359b7f26196a2bf7b22245caf562bf48d3c7071d0871fc154246c2589a08 -->
+<!-- innholds-hash: d4af6ec7056104824743936468657eb949c3c79f21fc6a10aa381eb9cbf446dc -->
 
 # Oppfølging - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/oppfolging
-- **Sist oppdatert i arkivet:** 2026-10-06T14:10:24Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:02:53Z
 
 ## Innhold
 
@@ -91,7 +91,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 | Saken gjelder | Forventa saksbehandlingstid |
 | --- | --- |
 | Klage til Nav-enhet | 5 måneder |
-| Klage til Nav klageinstans | 5 måneder |
+| Klage til Nav klageinstans | 9 måneder |
 
 ### Når du får oppfølging
 
@@ -122,15 +122,9 @@ Oppdatert 08.12.2025
 
 Chat med oss
 
+Chat med veileder er stengt mandag 30. november.
+
 Du møter først vår chatbot. På hverdager mellom 09.00 og 15.00 kan du be chatboten om å få chatte med en veileder.
-
-Chatbot:
-
-Alltid åpen
-
-Chat med veileder:
-
-Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -140,7 +134,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -154,3 +148,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

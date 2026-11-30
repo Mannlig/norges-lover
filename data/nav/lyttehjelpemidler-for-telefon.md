@@ -1,11 +1,11 @@
-<!-- innholds-hash: 0a9bbd2613334c2a2a5d31416051f374e917b049dcb8b449937323ff0a363483 -->
+<!-- innholds-hash: 5810a28e06c5bd192979fd57a73a8bdb1eb681889560c86f657af1d46953c797 -->
 
 # Lyttehjelpemidler for telefon  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/lyttehjelpemidler-for-telefon
-- **Sist oppdatert i arkivet:** 2026-11-08T09:58:23Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:59:16Z
 
 ## Innhold
 
@@ -314,7 +314,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -331,3 +331,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

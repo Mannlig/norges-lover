@@ -1,11 +1,11 @@
-<!-- innholds-hash: 278c82ebc7712ceae02f1869d7f5184663837ec56cdf6ed295d5b789231016f9 -->
+<!-- innholds-hash: 88b57f5f2a70de0c9701fb6869f998fcbf5a53efdec26727e733d7e8df72e46a -->
 
 # Opplæring - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/opplaring
-- **Sist oppdatert i arkivet:** 2026-10-06T14:11:06Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:03:40Z
 
 ## Innhold
 
@@ -114,7 +114,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 | Saken gjelder | Forventa saksbehandlingstid |
 | --- | --- |
 | Klage til Nav-enhet | 5 måneder |
-| Klage til Nav klageinstans | 5 måneder |
+| Klage til Nav klageinstans | 9 måneder |
 
 ### Når du får opplæring
 
@@ -145,15 +145,9 @@ Oppdatert 11.12.2025
 
 Chat med oss
 
+Chat med veileder er stengt mandag 30. november.
+
 Du møter først vår chatbot. På hverdager mellom 09.00 og 15.00 kan du be chatboten om å få chatte med en veileder.
-
-Chatbot:
-
-Alltid åpen
-
-Chat med veileder:
-
-Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -163,7 +157,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -177,3 +171,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

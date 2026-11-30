@@ -1,11 +1,11 @@
-<!-- innholds-hash: 10c70cd9ff1ad50bb9cdc38868ac510eef49b7245d9bc147d8ac1381d20e7297 -->
+<!-- innholds-hash: 8cad0cffeac5c8ff02bcfc670c94b21b1fca89025208697721f631d41d65d5b6 -->
 
 # Teleslynge - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/teleslynge
-- **Sist oppdatert i arkivet:** 2026-10-06T14:22:16Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:12:18Z
 
 ## Innhold
 
@@ -305,7 +305,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -321,3 +321,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

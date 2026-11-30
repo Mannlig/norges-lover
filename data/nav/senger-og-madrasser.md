@@ -1,11 +1,11 @@
-<!-- innholds-hash: 846440633acc5a7355d019ee34a4aed7e8354c8ab8bb2c9ddfb0420666858308 -->
+<!-- innholds-hash: 7226d719d97d2a1877924d6dfb3e84793d9b8b3654f705e437712714c716f959 -->
 
 # Senger, madrasser, tilbehør og forflytning - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/senger-og-madrasser
-- **Sist oppdatert i arkivet:** 2026-11-08T10:06:53Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:07:59Z
 
 ## Innhold
 
@@ -309,7 +309,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -326,3 +326,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

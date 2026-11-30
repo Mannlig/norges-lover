@@ -1,11 +1,11 @@
-<!-- innholds-hash: 58169b1964f94caeca4eb890b6280463d3b77550eea7f8a1d1ba5e9653036eee -->
+<!-- innholds-hash: ccfe9b029e078ca2e1c5907fcd80aba9666a4043e142dd8eb131114faf47efe0 -->
 
 # Hjelpemidler for punktskrift - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/hjelpemidler-punktskrift
-- **Sist oppdatert i arkivet:** 2026-11-08T09:53:19Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:54:09Z
 
 ## Innhold
 
@@ -279,7 +279,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -299,3 +299,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

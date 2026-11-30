@@ -1,11 +1,11 @@
-<!-- innholds-hash: 0065e1bd0ce82abdd9113e0e1dc34acc12dde6d749df2e80abb3ef7413654960 -->
+<!-- innholds-hash: 43bf361f0baa79780d71ab4eb7aa082f427b838f75e0e8201b0f8368172e4a02 -->
 
 # Hjelpemidler for mobilitet og orientering - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/hjelpemidler-mobilitet-orientering
-- **Sist oppdatert i arkivet:** 2026-11-08T09:52:37Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:53:29Z
 
 ## Innhold
 
@@ -274,7 +274,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -294,3 +294,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

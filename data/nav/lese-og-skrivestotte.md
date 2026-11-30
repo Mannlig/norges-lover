@@ -1,11 +1,11 @@
-<!-- innholds-hash: 536782b1bcb2ccbf8526dedef53955f8cb2113b4cd796e531a24ec586e6fe833 -->
+<!-- innholds-hash: ed7cee1e34234544d841f5d212b124aa0d8687ce33bc4cdc611e352046f96c0d -->
 
 # Programvare for lese- og skrivestøtte - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/lese-og-skrivestotte
-- **Sist oppdatert i arkivet:** 2026-10-16T06:33:52Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:57:47Z
 
 ## Innhold
 
@@ -202,7 +202,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -219,3 +219,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

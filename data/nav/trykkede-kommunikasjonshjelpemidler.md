@@ -1,11 +1,11 @@
-<!-- innholds-hash: 0479bda58b8ba1a42ac1cd3b99162ef30cde630092670cb0409ec27db4569491 -->
+<!-- innholds-hash: 90004751b4930fee50481e9c395d276ff52022b7ea0f905ac12b73abcb9133c5 -->
 
 # Trykkede kommunikasjonshjelpemidler - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/trykkede-kommunikasjonshjelpemidler
-- **Sist oppdatert i arkivet:** 2026-10-16T06:52:21Z
+- **Sist oppdatert i arkivet:** 2026-11-30T11:16:44Z
 
 ## Innhold
 
@@ -278,7 +278,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -295,3 +295,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

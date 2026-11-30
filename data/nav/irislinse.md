@@ -1,11 +1,11 @@
-<!-- innholds-hash: 9645209c658388925aa978bc3a8d7ad1bf68a1074a3f421f770f0ae8b8db21db -->
+<!-- innholds-hash: ce30782ac8c46525d2798df9e95c1a382ad33ce59cd0444d8d579b56a586b183 -->
 
 # Irislinser - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/irislinse
-- **Sist oppdatert i arkivet:** 2026-10-06T14:03:00Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:55:34Z
 
 ## Innhold
 
@@ -152,7 +152,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/irislinse) av norges-lover-bot.*
@@ -167,3 +167,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

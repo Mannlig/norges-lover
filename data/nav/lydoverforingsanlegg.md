@@ -1,11 +1,11 @@
-<!-- innholds-hash: d5c28c34e8aa02c8d397c0980e6cbdfd377b34d44cc67cd7d331d7a5ee5f6248 -->
+<!-- innholds-hash: 08f25d8781ed63d06c87619d2d2d74552006e98cd1fc5dda71dab73230db5bf1 -->
 
 # Lydoverføringsanlegg  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/lydoverforingsanlegg
-- **Sist oppdatert i arkivet:** 2026-11-08T09:57:42Z
+- **Sist oppdatert i arkivet:** 2026-11-30T10:58:33Z
 
 ## Innhold
 
@@ -224,11 +224,20 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 
 ### Når du har lydoverføringsanlegg
 
+#### Opplæring og oppfølging
+
+Kommunen har ansvar for at nødvendige brukere får opplæring i bruk av hjelpemiddelet. Dette ansvaret ligger hos elevens bostedskommune, også når eleven går på skole i en annen kommune. Kommunen må sørge for at opplæringen gjennomføres ved behov, for eksempel når nye ansatte skal bruke eller følge opp utstyret. Ved behov kan kommunen be Nav hjelpemiddelsentral om bistand til opplæring. Skolen har ansvar for den daglige oppfølgingen av utstyret. Vi anbefaler at skolen utnevner en kontaktperson eller oppfølgingsansvarlig som kan tilegne seg kompetanse om tilrettelegging for elever med hørselsvansker gjennom opplæring som Nav tilbyr.
+
+Dette kan for eksempel være kontaktlærer, spesialpedagog, IKT-ansvarlig eller en annen ansatt som virksomheten har gitt ansvaret til.
+
+Oppfølgingsansvarlig skal
+
+- sørge for at utstyret brukes som avtalt
+- påse at nødvendige brukere får opplæring
+- være skolens/barnehagens kontaktperson ved spørsmål eller problemer knyttet til anlegget
+- kontakte riktig instans når det er behov for hjelp.
+
 #### Bytte av rom eller skole
-
-Det er viktig med en dedikert opplærings- og oppfølgingsansvarlig i kommunen (eller på barnehagen/skolen). Vedkommende har ansvar både for opplæring og bruk, for vedlikehold og overhaling, og for flytting når eleven bytter rom eller skole.
-
-Kommunen eleven bor i har hovedansvaret selv om eleven går på for eksempel videregående skole i annen kommune. Men ansvaret kan delegeres til ansatt ved skolen.
 
 Når et barn har fått et fastmontert hjelpemiddel til bruk i skole eller barnehage, skal utstyret følge barnet gjennom hele grunnopplæringen (barnehage, grunnskole og videregående skole).
 
@@ -274,7 +283,7 @@ Du trenger ikke forsikre hjelpemidler utlånt av Nav hjelpemiddelsentral, siden 
 
 [Folketrygdloven, kapittel 10 hjelpemidler (lovdata.no)](https://lovdata.no/nav/folketrygdloven/kap10)
 
-Oppdatert 20.10.2026
+Oppdatert 17.11.2026
 
 ### Finner du ikke svaret her? Kontakt oss
 
@@ -294,7 +303,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Finn din hjelpemiddelsentral](https://www.nav.no/no/person/hjelpemidler/hjelpemidler-og-tilrettelegging/kontakt-nav-hjelpemiddelsentral)
 
@@ -307,3 +316,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 
 - **2026-10-06** Første gang hentet
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)
