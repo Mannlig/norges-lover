@@ -1,11 +1,11 @@
-<!-- innholds-hash: c5282dfe3a10615492aa2328978dd94861eb6968483d0ed0c1d1723dac3b8bfd -->
+<!-- innholds-hash: 2165a28fc7b44be3bb2ec0b047cf75eb7cfb542268cd285264c6e2a409a86b82 -->
 
 # Pleiepenger i livets sluttfase - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/pleiepenger-sluttfase
-- **Sist oppdatert i arkivet:** 2026-10-15T23:33:10Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:38:12Z
 
 ## Innhold
 
@@ -233,7 +233,7 @@ Saksbehandlingstiden er tiden fra vi får søknaden din og til vi har gjort et v
 
 | Saken gjelder | Forventet saksbehandlingstid |
 | --- | --- |
-| Søknad | 5 uker |
+| Søknad | 3 uker |
 | Internasjonal søknad | 6 måneder |
 
 #### Klagerettigheter
@@ -276,7 +276,7 @@ Blir søknaden din innvilget før den 15. i måneden, blir pengene utbetalt inne
 
 Hvis søknaden blir innvilget etter den 15. i måneden eller du får innvilget for måneder bakover i tid, vil etterbetalingen vanligvis være på konto innen 5 dager etter du fikk svar på søknaden.
 
-Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
+Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt innen den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
 
 Feriepengene blir utbetalt i mai året etter at feriepengene er opptjent.
 
@@ -328,7 +328,7 @@ Du melder fra ved å skrive en beskjed til til oss. [Skriv til oss](https://www.
 
 [Folketrygdloven kapittel 9](https://lovdata.no/nav/folketrygdloven/kap9)
 
-Oppdatert 10.06.2026
+Oppdatert 18.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -370,3 +370,4 @@ Stengt nå, åpner kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

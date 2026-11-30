@@ -1,11 +1,11 @@
-<!-- innholds-hash: 2080ebfaeb61837135553b73a0d73298b3313ebdbaea0b720b73bb8bcf9d23fe -->
+<!-- innholds-hash: 8f97399585a1fd805d8ca09229f6f2934f5bd208fbb8dd56eb21184675b77cd5 -->
 
 # Arm- og benproteser - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/armogbenproteser
-- **Sist oppdatert i arkivet:** 2026-11-08T03:24:41Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:48:03Z
 
 ## Innhold
 
@@ -142,10 +142,6 @@ Saksbehandlingstiden er tiden fra vi får søknaden din og til vi har gjort et v
 | --- | --- |
 | Søknad om protese | 38 uker |
 
-#### Levering og ventetid
-
-For mer informasjon om leveringstid, ta kontakt med det ortopediske verkstedet.
-
 #### Klagerettigheter
 
 Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enheten som skrev vedtaket. De vil vurdere saken din på nytt. Hvis de ikke er enig i klagen din, sender de den videre til Nav klageinstans.
@@ -177,7 +173,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 - [Rundskriv om ortopediske hjelpemidler (lovdata.no)](https://lovdata.no/nav/rundskriv/r10-07i)
 - [Forskrift om ortopediske hjelpemidler (lovdata.no)](https://lovdata.no/nav/forskrift/1997-04-18-336)
 
-Oppdatert 16.03.2026
+Oppdatert 25.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -220,3 +216,4 @@ Stengt nå, åpner kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: b7b03eb3050bd32cef4c9284f50f7a3190d42d2273f131719ee424834da9f391 -->
+<!-- innholds-hash: c5ee0e21a12a1310aa0638243ca60740aed7c65396a6a4c86a51c15f0479d664 -->
 
 # Arbeidstrening - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidstrening
-- **Sist oppdatert i arkivet:** 2026-10-06T13:48:59Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:47:23Z
 
 ## Innhold
 
@@ -76,7 +76,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 | Saken gjelder | Forventa saksbehandlingstid |
 | --- | --- |
 | Klage til Nav-enhet | 5 måneder |
-| Klage til Nav klageinstans | 5 måneder |
+| Klage til Nav klageinstans | 9 måneder |
 
 ### Når du får arbeidstrening
 
@@ -152,3 +152,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

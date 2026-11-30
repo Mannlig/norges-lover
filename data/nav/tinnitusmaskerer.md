@@ -1,11 +1,11 @@
-<!-- innholds-hash: 330798b16e7ce11e94110795ed3a8eca2efb74e8b97cc38b9d9bb3a113be5265 -->
+<!-- innholds-hash: 80a4b85c77fe837a2b6f30c42afbac593db6d1d58874940491d58735615f1c58 -->
 
 # Tinnitusmaskerer  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/tinnitusmaskerer
-- **Sist oppdatert i arkivet:** 2026-10-15T23:38:20Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:43:09Z
 
 ## Innhold
 
@@ -114,7 +114,7 @@ Leveringstid for hjelpemiddelet kommer i tillegg til saksbehandlingstiden.
 
 | Saken gjelder | Forventet saksbehandlingstid |
 | --- | --- |
-| Søknad | 32 uker |
+| Søknad | 28 uker |
 
 #### Levering og ventetid
 
@@ -240,3 +240,4 @@ Stengt nå, åpner kl. 9
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

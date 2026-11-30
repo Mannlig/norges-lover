@@ -1,4 +1,4 @@
-<!-- innholds-hash: 90610c1064d994bcdcba61eab3c2cc910c100a90b48c172ed7f892093a45bc15 -->
+<!-- innholds-hash: d799418150817e4214cd2fa175c44a1192e2f74005f922d6ae83e3ebf3a36a07 -->
 
 # Fortale
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/fortale/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:24:11Z
+- **Sist oppdatert i arkivet:** 2026-11-30T03:00:44Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/fortale/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/fortale/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/fortale/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/fortale?subtype=chapter&print=true&/#autoprint)
@@ -301,3 +301,4 @@ ut fra følgende betraktninger:
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

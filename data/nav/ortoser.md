@@ -1,11 +1,11 @@
-<!-- innholds-hash: 06d322f9fca280f18640a2272c3f4f26784cc4d2c2ad74aa9378ccd5e07407c2 -->
+<!-- innholds-hash: ee5cfdc296bc339c8c3a0e6731454836cdb1feebee6d3553c250c87f7c8f5ce4 -->
 
 # Ortoser - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ortoser
-- **Sist oppdatert i arkivet:** 2026-11-08T03:12:02Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:35:21Z
 
 ## Innhold
 
@@ -163,10 +163,6 @@ Saksbehandlingstiden er tiden fra vi får søknaden din og til vi har gjort et v
 | --- | --- |
 | Søknad om ortose | 38 uker |
 
-#### Levering og ventetid
-
-For mer informasjon om leveringstid, ta kontakt med det ortopediske verkstedet.
-
 #### Tilpassing og opplæring
 
 Når du skal ha et ortopedisk hjelpemiddel, kan det hende du trenger å møte opp for prøving og tilpassing flere ganger.
@@ -204,7 +200,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 - [Lov om fottøy for ortosebruk (lovdata.no)](https://lovdata.no/nav/rundskriv/v2-10-07i)
 - [Forskrift om dekning av utgifter (lovdata.no)](https://lovdata.no/nav/forskrift/1997-04-18-336)
 
-Oppdatert 09.10.2026
+Oppdatert 25.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -247,3 +243,4 @@ Stengt nå, åpner kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

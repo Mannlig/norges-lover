@@ -1,11 +1,11 @@
-<!-- innholds-hash: 956c71a47a37f2b4fb06cbc4a4c1fb2a6cc3667bac86c481ee36e7d878952aff -->
+<!-- innholds-hash: ce1a26fba921d59b3a021ba055234e54d787747bb5241be118ef02b125da4c61 -->
 
 # Pleiepenger for en utviklingshemmet person over 18 år - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/pleiepenger-over-18
-- **Sist oppdatert i arkivet:** 2026-10-06T13:37:50Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:37:30Z
 
 ## Innhold
 
@@ -308,7 +308,7 @@ Saksbehandlingstiden er tiden fra vi får søknaden din og til vi har gjort et v
 
 | Saken gjelder | Forventet saksbehandlingstid |
 | --- | --- |
-| Søknad | 8 uker |
+| Søknad | 6 uker |
 | Internasjonal søknad | 6 måneder |
 
 #### Klagerettigheter
@@ -343,7 +343,7 @@ Blir søknaden din innvilget før den 15. i måneden, blir pengene utbetalt inne
 
 Hvis søknaden blir innvilget etter den 15. i måneden eller du får innvilget for måneder bakover i tid, vil etterbetalingen vanligvis være på konto innen 5 dager etter du fikk svar på søknaden.
 
-Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
+Hvis søknaden blir innvilget før 6. desember, blir pengene utbetalt innen den 12. desember. Søknader som blir innvilget etter 6. desember, blir utbetalt innen 5 dager.
 
 #### Skatt
 
@@ -453,7 +453,7 @@ Du må også melde fra når
 
 [Folketrygdloven kapittel 9](https://lovdata.no/nav/folketrygdloven/kap9)
 
-Oppdatert 10.06.2026
+Oppdatert 18.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -494,3 +494,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

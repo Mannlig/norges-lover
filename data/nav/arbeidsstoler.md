@@ -1,11 +1,11 @@
-<!-- innholds-hash: e742c56d86753ff457d3c98e80dc0b3e55ab118f5b510771abdea6dbaced3be7 -->
+<!-- innholds-hash: 35c59e1196da3cde9e5b514a12f1b52b4eb967c7a35c2d49140d4d70458c0ede -->
 
 # Stoler og bord - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsstoler
-- **Sist oppdatert i arkivet:** 2026-10-06T13:48:19Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:46:42Z
 
 ## Innhold
 
@@ -41,7 +41,7 @@ Formålet med stolene er å oppnå en godt tilpasset sittestilling. Dette kan fr
 
 Hvis du er urolig i kroppen slik at det begrenser deg for eksempel på jobb eller skole, kan det være aktuelt med en hvilestol som demper uro. Noen stoler kan bidra til at du slipper å bruke energi på selve sittingen, og dermed får økt konsentrasjonsevne.
 
-Ved behov kan du få hoftebelte, vest og andre belter for posisjonering. Hvis det er behov for belte eller sele for å hindre deg i å gå ut av hjelpemiddelet når du ønsker det, må det foreligge [et tvangsvedtak (statsforvalteren.no](https://www.statsforvalteren.no/portal/helse-omsorg-og-sosialtjenester/tvang/))
+Ved behov kan du få hoftebelte, vest og andre belter for posisjonering. Hvis det er behov for belte eller sele for å hindre deg i å gå ut av hjelpemiddelet når du ønsker det, må det foreligge [et tvangsvedtak (statsforvalteren.no](https://www.statsforvalteren.no/))
 
 Arbeidsbordene som lånes ut av Nav hjelpemiddelsentral har funksjoner som gjør at du kan variere mellom sittende og stående posisjon, eller regulere vinkelen på bordplatene. Det finnes også trillebord som du kan ta med deg gjenstander på hvis du har vansker med å bære.
 
@@ -295,7 +295,7 @@ Hvis du overtar et dødsbo med hjelpemidler, skal du ta kontakt med kommunen som
 - [Forskrift om stønad til hjelpemidler (lovdata.no)](https://lovdata.no/nav/forskrift/1997-04-15-318)
 - [Rundskriv til Folketrygdlovens forskrift om stønad til hjelpemidler (lovdata.no)](https://lovdata.no/nav/rundskriv/r10-07acd)
 
-Oppdatert 05.10.2026
+Oppdatert 09.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -326,3 +326,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

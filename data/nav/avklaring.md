@@ -1,11 +1,11 @@
-<!-- innholds-hash: 70996cf2069ba5ea77e7306f2e925a96e658e7e0d44395708df9e95fb3c51b8c -->
+<!-- innholds-hash: f84930a5ca4a8dba49db1c9bcd75aa89bd4eabb5f2e6ab14e535f774d308deaf -->
 
 # Avklaring - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/avklaring
-- **Sist oppdatert i arkivet:** 2026-10-06T13:51:08Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:49:32Z
 
 ## Innhold
 
@@ -96,7 +96,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 | Saken gjelder | Forventa saksbehandlingstid |
 | --- | --- |
 | Klage til Nav-enhet | 5 måneder |
-| Klage til Nav klageinstans | 5 måneder |
+| Klage til Nav klageinstans | 9 måneder |
 
 ### Når du får avklaring
 
@@ -162,3 +162,4 @@ Stengt nå, åpner kl. 9
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-07-12** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

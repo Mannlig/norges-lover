@@ -1,11 +1,11 @@
-<!-- innholds-hash: 285d08b2bf0158b57c9ae3e241716e97723d1f6438ca44036538d2e95cb184ca -->
+<!-- innholds-hash: 1eeb5fe903b2157f1ffda72530e9e2848b39698ec99e95182517f59bee6f7d3f -->
 
 # Ortopediske sko - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ortopediskesko
-- **Sist oppdatert i arkivet:** 2026-11-08T03:11:18Z
+- **Sist oppdatert i arkivet:** 2026-11-30T04:34:38Z
 
 ## Innhold
 
@@ -185,10 +185,6 @@ Saksbehandlingstiden er tiden fra vi får søknaden din og til vi har gjort et v
 | --- | --- |
 | Søknad | 38 uker |
 
-#### Levering og ventetid
-
-For mer informasjon om leveringstid, ta kontakt med det ortopediske verkstedet.
-
 #### Tilpassing og opplæring
 
 Når du skal ha et ortopedisk hjelpemiddel, kan det hende du trenger å møte opp for prøving og tilpassing flere ganger.
@@ -227,7 +223,7 @@ Har du fått et vedtak fra oss som du mener er feil? Da kan du klage til Nav-enh
 - [Rundskriv om ortopediske hjelpemidler (lovdata.no)](https://lovdata.no/nav/rundskriv/r10-07i)
 - [Forskrift om ortopediske hjelpemidler (lovdata.no)](https://lovdata.no/nav/forskrift/1997-04-18-336)
 
-Oppdatert 05.12.2025
+Oppdatert 25.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -270,3 +266,4 @@ Stengt nå, åpner kl. 9
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)
