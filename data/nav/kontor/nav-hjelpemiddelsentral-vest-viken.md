@@ -1,11 +1,11 @@
-<!-- innholds-hash: dee44e1f1e43a9a5e8f20417c7ef4d54438278bee8c4efed7270c16981587012 -->
+<!-- innholds-hash: 9c1fcad8d3088331c2051f8008fdf166216c9655620c7838abed0dabd6d99115 -->
 
 # Nav hjelpemiddelsentral Vest-Viken - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/kontor/nav-hjelpemiddelsentral-vest-viken
-- **Sist oppdatert i arkivet:** 2026-11-09T00:05:55Z
+- **Sist oppdatert i arkivet:** 2026-11-30T23:37:53Z
 
 ## Innhold
 
@@ -17,7 +17,7 @@ Hjelpemiddelsentral
 
 #### Besøksadresse
 
-Buskerudveien 126, 3027 DRAMMEN
+Industrigata 9, 3414 LIERSTRANDA
 
 #### Åpningstider
 
@@ -251,3 +251,4 @@ Pengestøtte og Hjelpemiddel
 - **2026-05-17** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

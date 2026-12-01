@@ -1,6 +1,6 @@
-<!-- innholds-hash: 604692f57e4d7d42f1244fc5457c44bc49996f894e59484549ab9f4ddd95dc3a -->
+<!-- innholds-hash: 1cf400fa05c909f574b11288f4f2ed8654cfaab5f2204b8824068662f35f74a5 -->
 
-# Representantforslag fra stortingsrepresentantene Tone Wilhemsen Trøen, Mahmoud Farahmand og Mari Holm Lønseth om å stoppe internettrelaterte overgrep mot barn
+# Representantforslag fra stortingsrepresentantene Tone Wilhelmsen Trøen, Mahmoud Farahmand og Mari Holm Lønseth om å stoppe internettrelaterte overgrep mot barn
 
 ## Metadata
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-11-30T20:32:51Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200303
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -118,7 +118,7 @@
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
   "status": 2,
-  "tittel": "Representantforslag fra stortingsrepresentantene Tone Wilhemsen Trøen, Mahmoud Farahmand og Mari Holm Lønseth om å stoppe internettrelaterte overgrep mot barn",
+  "tittel": "Representantforslag fra stortingsrepresentantene Tone Wilhelmsen Trøen, Mahmoud Farahmand og Mari Holm Lønseth om å stoppe internettrelaterte overgrep mot barn",
   "type": 2
 }
 ```
@@ -152,3 +152,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

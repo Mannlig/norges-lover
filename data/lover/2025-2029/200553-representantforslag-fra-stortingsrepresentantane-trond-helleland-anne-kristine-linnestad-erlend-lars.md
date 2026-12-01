@@ -1,4 +1,4 @@
-<!-- innholds-hash: aa1b1aff64628e3e8f50c6cc09d834c82c2e6313818a3f900f9740906c066819 -->
+<!-- innholds-hash: 7f1ffbf322d8f30996df84b025676ec55a3e49292b3c10b420a19a21f02a356a -->
 
 # Representantforslag frå stortingsrepresentantane Trond Helleland, Anne Kristine Linnestad, Erlend Larsen, Erlend Svardal Bøe og Tone Wilhelmsen Trøen om å auke taxfreekvotane
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T15:18:29Z
+- **Sist oppdatert i arkivet:** 2026-11-30T20:32:51Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200553
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -133,7 +133,27 @@
   },
   "korttittel": "Representantforslag om å auke taxfreekvotane",
   "sak_fremmet_id": 200553,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Staahle",
+      "foedselsdato": "/Date(94518000000+0100)/",
+      "fornavn": "Tom",
+      "id": "TSTA",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ak",
+        "navn": "Akershus"
+      },
+      "parti": {
+        "id": "FrP",
+        "navn": "Fremskrittspartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795647600000+0100)/",
   "status": 2,
   "tittel": "Representantforslag frå stortingsrepresentantane Trond Helleland, Anne Kristine Linnestad, Erlend Larsen, Erlend Svardal Bøe og Tone Wilhelmsen Trøen om å auke taxfreekvotane",
@@ -147,3 +167,4 @@
 
 - **2026-11-24** Første gang hentet
 - **2026-11-26** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

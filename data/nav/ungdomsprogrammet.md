@@ -1,11 +1,11 @@
-<!-- innholds-hash: 3c1b75e856e2ed31fd3f2c9a1cd5bac8d8e729765384d6d232d806b3bdb06366 -->
+<!-- innholds-hash: 3d7fa159ca13f6e0343dfd707c32c2750e2fced64a743c811d061c5c02fc4253 -->
 
 # Ungdomsprogrammet - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ungdomsprogrammet
-- **Sist oppdatert i arkivet:** 2026-11-08T23:53:43Z
+- **Sist oppdatert i arkivet:** 2026-11-30T23:25:38Z
 
 ## Innhold
 
@@ -51,8 +51,6 @@ Når du deltar i ungdomsprogrammet, kan du søke om å få penger gjennom ungdom
 Du får penger for hver dag du deltar i ungdomsprogrammet, utenom lørdag og søndag. Disse pengene skal det trekkes skatt av.
 
 Hvis du har frikort, er det en grense for hvor mye du kan tjene på et år før du må bestille et skattekort. Hvis du tjener mer enn grensen for frikort, og ikke har skattekort, blir du trukket 50 prosent i skatt. [Grensen for hvor mye du kan tjene med frikort, finner du på Skatteetatens nettsider](https://www.skatteetaten.no/person/skatt/skattekort/frikort/). Dette oppdateres hvert år.
-
-Når du ser at du kommer til å tjene mer enn grensen, må du bestille deg et skattekort. Hvis du tjener mer enn grensen for frikort, og ikke har skattekort, blir du trukket 50 % skatt.
 
 Første utbetaling kommer måneden etter at du ble tatt inn i ungdomsprogrammet. Etter det får du pengene utbetalt én gang i måneden før den 12. hver måned.
 
@@ -108,13 +106,13 @@ Fordi Siri er 23 år, har hun rett på 714 kroner per dag i ungdomsprogramytelse
 
 I februar har Siri en arbeidsinntekt på 7500 kroner (før skatt). I stedet for å regne ut hva 66 prosent av hele inntekten hennes er for februar, bruker vi bare inntekt for seks dager, siden det kun er seks dager hun har rett på ungdomsprogramytelsen.
 
-Slik regner vi ut hva inntekten hennes er for de seks dagene: 7500 kroner / 20 dager = 375 kroner i inntekt per dag 375 kroner X 6 dager = 2250 kroner
+Slik regner vi ut hva inntekten hennes er for de seks dagene: 7500 kroner / 20 dager = 375 kroner i inntekt per dag 375 kroner X 6 dager = 2250 kroner (før skatt)
 
 Så regner vi ut hva 66 prosent av inntekten hennes er for disse seks dagene, og trekker dette fra ungdomsprogramytelsen hennes for februar:
 
-2250 kroner i inntekt X 0,66 = 1485 kroner 4284 kroner i ungdomsprogramytelsen – 1485 kroner = 2799 kroner (før skatt)
+2250 kroner i inntekt X 0,66 = 1485 kroner (før skatt) 4284 kroner i ungdomsprogramytelsen – 1485 kroner = 2799 kroner
 
-For februar vil Siri altså få 2799 kroner i ungdomsprogramytelsen (før skatt).
+For februar vil Siri altså få 2799 kroner i ungdomsprogramytelsen.
 
 På denne måten bruker vi ikke hele inntekten til Siri når vi reduserer ungdomsprogramytelsen hennes siste måned, vi bruker kun inntekt for de dagene hun faktisk er i programmet.
 
@@ -249,7 +247,7 @@ Mer om [skattetrekk på utbetalinger fra Nav](https://www.nav.no/skattetrekk)
 - [Rundskriv til forskrift om forsøk med ungdomsprogram og ungdomsprogramytelse (lovdata.no)](https://lovdata.no/nav/rundskriv/r76-13-04-for?q=Ungdomsprogram)
 - [Tilleggsstønadsforskriften (lovdata.no)](https://lovdata.no/nav/forskrift/2015-07-02-867)
 
-Oppdatert 02.11.2026
+Oppdatert 18.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -292,3 +290,4 @@ Stengt nå, åpner kl. 9
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

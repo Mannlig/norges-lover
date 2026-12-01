@@ -1,11 +1,11 @@
-<!-- innholds-hash: 0468e7c1f7a74c402544f1d6dc5b179d6862553fe821ae68f827262a78a98f98 -->
+<!-- innholds-hash: b61d696c7e67ff54404b0dc22e2e0dbda5b98511df38b302abb1cdf3b963f52a -->
 
 # Informasjon om hjelpemidler og tilrettelegging - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/om-hjelpemidler
-- **Sist oppdatert i arkivet:** 2026-11-09T00:08:46Z
+- **Sist oppdatert i arkivet:** 2026-11-30T23:40:43Z
 
 ## Innhold
 
@@ -333,10 +333,6 @@ Fastmonterte hjelpemidler kan ikke byttes som andre hjelpemidler, men krever ny 
 
 #### Spesielt for hjelpemidler i skolen
 
-Det er viktig med en dedikert opplærings- og oppfølgingsansvarlig i kommunen (eller på barnehagen/skolen). Vedkommende har ansvar både for opplæring og bruk, for vedlikehold og overhaling, og for flytting når eleven bytter rom eller skole.
-
-Kommunen eleven bor i har hovedansvaret selv om eleven går på for eksempel videregående skole i annen kommune. Men ansvaret kan delegeres til ansatt ved skolen.
-
 Når et barn har fått et fastmontert hjelpemiddel til bruk i skole eller barnehage, skal utstyret følge barnet gjennom hele grunnopplæringen (barnehage, grunnskole og videregående skole).
 
 Planleggingen av slike overganger må starte i god tid, slik at utstyret og eventuelt ny oppfølgings- og opplæringsansvarlig er klart når barnet skifter arena.
@@ -347,7 +343,7 @@ Hvis oppfølgingsansvarlig jobber på skolen eller barnehagen, har vedkommende a
 
 Nav hjelpemidler og tilrettelegging samarbeider med brukerorganisasjonene i utviklingen av tjenestene våre. Her kan du lese om [brukerutvalget og hvordan vi jobber med brukerdrevet tjenesteutvikling](https://www.nav.no/samarbeidspartner/brukerutvalg-hjelpemiddelomradet)
 
-Oppdatert 28.10.2026
+Oppdatert 17.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -390,3 +386,4 @@ Finn kontaktinformasjon og les om inn- og utlevering av hjelpemidler.
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: 5e2182006858293e7c86d4f150a09d0a19eacc0eeace1d8055a6e960c241387c -->
+<!-- innholds-hash: 26f2862ef9c3cc0f5b0ec1ab40f97c1fd7fdb1db0fa7e4a8ae9b80e6b298ea44 -->
 
 # Nav hjelpemiddelsentral Oslo - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/kontor/nav-hjelpemiddelsentral-oslo
-- **Sist oppdatert i arkivet:** 2026-11-09T00:02:19Z
+- **Sist oppdatert i arkivet:** 2026-11-30T23:34:20Z
 
 ## Innhold
 
@@ -17,7 +17,7 @@ Hjelpemiddelsentral
 
 #### Besøksadresse
 
-Kabelgata 2, 0580 OSLO
+Kabelgata 2, 0581 OSLO
 
 Scroll ned for å se egne åpningstider for utprøvingssenter og teknisk bistand og reparasjon.
 
@@ -187,8 +187,6 @@ Ta kontakt med din kommune for å melde behov for reparasjon, bytte eller deler 
 
 Kommunal hjelpemiddeltekniker utfører selv enkle reparasjoner og bytter deler. Hjelpemiddelsentralen blir kontaktet i saker som kommunen trenger bistand på.
 
-Om du har mulighet og vet at reparasjon skal utføres av Nav hjelpemiddelsentral, kan du også benytte deg av vår ekspedisjon i Kabelgaten 1.
-
 #### Drop-in for reparasjon av elektriske rullestol og scooter
 
 Vi har drop-in tjeneste på reparasjon av elektriske rullestoler og scootere. Du må beregne god tid siden det kan være mye pågang.
@@ -350,3 +348,4 @@ Du kan lese [mer om brukerpassordningen](https://www.nav.no/brukerpass).
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

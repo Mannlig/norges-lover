@@ -1,4 +1,4 @@
-<!-- innholds-hash: af62a711fa5ed68595b8204d443c4572e00f9e2e0b154082d7c120dc398dec5b -->
+<!-- innholds-hash: de1516c7cdcf3d1a78bb5487d0d33b16fa01aaa9bfb79d97e909363016e22e97 -->
 
 # Finansinnstillingen - nasjonalbudsjettet og statsbudsjettet 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Statsbudsjettet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-19T17:52:52Z
+- **Sist oppdatert i arkivet:** 2026-11-30T20:32:51Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200449
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -37,7 +37,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Meld. St. 1 (2026–2027); Innst. 2 S (2026-2027)",
   "id": 200449,
-  "innstilling_id": -1,
+  "innstilling_id": 17557,
   "innstilling_kode": 0,
   "komite": {
     "id": "FINANS",
@@ -66,7 +66,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1795993200000+0100)/",
   "status": 2,
   "tittel": "Finansinnstillingen - nasjonalbudsjettet og statsbudsjettet 2027",
   "type": 1
@@ -84,3 +84,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-19** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

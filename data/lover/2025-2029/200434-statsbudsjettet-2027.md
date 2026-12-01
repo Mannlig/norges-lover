@@ -1,4 +1,4 @@
-<!-- innholds-hash: ab6642bb3fed69223254771a8cdb58282339b0f8dd9df86697c1baba487f80a5 -->
+<!-- innholds-hash: d7d1871f814a312eb2527184970df621675a618b18e170b4b43d2e60bb9c5df1 -->
 
 # Statsbudsjettet 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-15T11:30:07Z
+- **Sist oppdatert i arkivet:** 2026-11-30T20:32:51Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200434
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -29,7 +29,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 2 S (2026-2027)",
   "id": 200434,
-  "innstilling_id": -1,
+  "innstilling_id": 17557,
   "innstilling_kode": 0,
   "komite": {
     "id": "FINANS",
@@ -58,7 +58,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1795993200000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjettet 2027",
   "type": 1
@@ -74,3 +74,4 @@
 - **2026-10-13** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

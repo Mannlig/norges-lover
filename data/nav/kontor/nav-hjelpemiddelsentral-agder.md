@@ -1,11 +1,11 @@
-<!-- innholds-hash: de0a9bffa41f9fbbf8bc3a2808b020a0160c372d1491e73c680d313283ae87a1 -->
+<!-- innholds-hash: ee85a2e6b6acbefa5bf16fc4d339ec419b39d90d5bb36d57e301cdf75060198e -->
 
 # Nav hjelpemiddelsentral Agder - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/kontor/nav-hjelpemiddelsentral-agder
-- **Sist oppdatert i arkivet:** 2026-11-08T23:58:47Z
+- **Sist oppdatert i arkivet:** 2026-11-30T23:30:45Z
 
 ## Innhold
 
@@ -47,7 +47,6 @@ Telefonen er åpen på hverdager fra 09.00 til 11.15 og fra 12.15 til 14.30.
 - [Teknisk bistand og reparasjon](https://www.nav.no/kontor/nav-hjelpemiddelsentral-agder#teknisk-reparasjon)
 - [Tolketjenesten](https://www.nav.no/kontor/nav-hjelpemiddelsentral-agder#tolketjenesten)
 - [Bil og spesialutstyr](https://www.nav.no/kontor/nav-hjelpemiddelsentral-agder#bil-og-spesialutstyr)
-- [Hørsel på skole og i barnehage](https://www.nav.no/kontor/nav-hjelpemiddelsentral-agder#horsel)
 
 ### Hva er situasjonen din?
 
@@ -263,3 +262,4 @@ Pengestøtte og Hjelpemiddel
 - **2026-06-12** Innhold endret (se git-historikk for diff)
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-11-08** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: fd19941d44d951edc2271193c37d22df5af0e0aff9d02b3dee73801f3d7849d0 -->
+<!-- innholds-hash: a6db8298c7ca48e79f7eb5cbe7b884e4d0314794b9f613509b76bbc5c2f1d3f8 -->
 
 # Nav hjelpemiddelsentral Vestland-Bergen - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/kontor/nav-hjelpemiddelsentral-vestland-bergen
-- **Sist oppdatert i arkivet:** 2026-10-07T00:17:00Z
+- **Sist oppdatert i arkivet:** 2026-11-30T23:39:18Z
 
 ## Innhold
 
@@ -83,25 +83,25 @@ Syns- og audiopedagogisk teneste (SAPT Vestland) gir råd til brukarar som bur i
 
 [Søknad og skjema for samarbeidspartnarar](https://www.nav.no/samarbeidspartner/soknader/nn)
 
-#### Open dag for utprøving av hjelpemiddel
+#### Utprøvingsdagar for hjelpemiddel
 
-Open dag er eit tilbod der brukarar i følgje med ergo- eller fysioterapeut frå kommunen, kan prøve prisforhandla hjelpemiddel. Det er ikkje opne dagar for utprøving i feriar eller på høgtidsdagar.
+Utprøvingsdagar er eit tilbod der brukarar i følgje med ergo- eller fysioterapeut frå kommunen, kan prøve prisforhandla hjelpemiddel. Vi arrangerer ikkje utprøvingsdagar i feriar eller på høgtidsdagar.
 
-Terapeut i kommunen må sende hjelpemiddelsentralen nødvendige opplysningar før enkelte typar open dag. Terapeutane finn rutinar for dette i samhandlingsteamet mellom kommunane og hjelpemiddelsentralen.
+Det er påmelding til alle utprøvingsdagar. Terapeut i kommunen melder på deltakarane ved å sende e-post med info om brukarnummer og kven som deltek frå kommunen. Før enkelte av dagane må terapeut også sende andre nødvendige opplysningar. Terapeutane finn rutinar for dette i samhandlingsteamet mellom kommunane og hjelpemiddelsentralen.
 
-Det er open dag for utprøving av elektriske og manuelle rullestolar og for arbeids- og løftestolar kvar onsdag klokka 10.00–14.00.
+Det er utprøving av elektriske og manuelle rullestolar og arbeids- og løftestolar kvar onsdag klokka 10.00–14.00.
 
-Det er open dag for utprøving av sykkel og ganghjelpemiddel kvar torsdag klokka 11.30–13.30.
+Det er utprøving av sykkel og ganghjelpemiddel kvar torsdag klokka 11.30–13.30.
 
-Det er open dag for utprøving av vogner, arbeidsstolar og bilstolar tysdagar i oddetalsveker kl. 12.00–13.30.
+Det er utprøving av vogner, arbeidsstolar og bilstolar tysdagar i oddetalsveker kl. 12.00–13.30.
 
-Det er utprøving av trappeheis og Assistep den siste torsdagen i månaden klokka 09.00–14.30.
+Det er utprøving av trappeheis og AssiStep den siste torsdagen i månaden klokka 09.00–14.30.
 
 #### Lån utprøvingsrom
 
-Måndag og fredag klokka 10:00–14:00 kan terapeutar låne utprøvingsrom og gjere utprøvingar på eiga hand.
+Måndag og fredag klokka 10.00–14.00 kan terapeutar låne utprøvingsrom og gjennomføre utprøvingar på eiga hand.
 
-Ta kontakt for å avtale tid. Opplys om det på førehand dersom det trengst drosje-rekvisisjon.
+Ta kontakt for å avtale tid. Sei frå på førehand dersom de treng drosjerekvisisjon.
 
 ### Sjekk saka di
 
@@ -269,3 +269,4 @@ Nav hjelpemiddelsentral Vestland har fleire brukarutval. Du finn meir informasjo
 
 - **2026-05-17** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

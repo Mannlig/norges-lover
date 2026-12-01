@@ -2,7 +2,7 @@
 
 Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger. **Dette er saksmetadata, ikke lovtekst.**
 
-**Antall dokumenter:** 1986
+**Antall dokumenter:** 1987
 
 ## Innhold
 
@@ -1757,7 +1757,7 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Endringer i statsbudsjettet 2026 under Landbruks- og matdepartementet (Reindriftsavtalen 2026/2027)](2025-2029/200300-endringer-i-statsbudsjettet-2026-under-landbruks-og-matdepartementet-reindriftsavtalen-20262027.md)
 - [Riksrevisjonen si undersøking av helsetenestenes samhandling om eldre](2025-2029/200301-riksrevisjonen-si-undersoking-av-helsetenestenes-samhandling-om-eldre.md)
 - [Representantforslag fra stortingsrepresentantene Anna Molberg, Henrik Asheim, Amalie Gunnufsen, Mahmoud Farahmand om forskuttering av sykepenger](2025-2029/200302-representantforslag-fra-stortingsrepresentantene-anna-molberg-henrik-asheim-amalie-gunnufsen-mahmoud.md)
-- [Representantforslag fra stortingsrepresentantene Tone Wilhemsen Trøen, Mahmoud Farahmand og Mari Holm Lønseth om å stoppe internettrelaterte overgrep mot barn](2025-2029/200303-representantforslag-fra-stortingsrepresentantene-tone-wilhemsen-troen-mahmoud-farahmand-og-mari-holm.md)
+- [Representantforslag fra stortingsrepresentantene Tone Wilhelmsen Trøen, Mahmoud Farahmand og Mari Holm Lønseth om å stoppe internettrelaterte overgrep mot barn](2025-2029/200303-representantforslag-fra-stortingsrepresentantene-tone-wilhemsen-troen-mahmoud-farahmand-og-mari-holm.md)
 - [Representantforslag fra stortingsrepresentantene Kristian August Eilertsen, Marius Langballe Dalin, Ida Lindtveit Røse og Kjersti Toppe om å stille i bero alle kontraktsinngåelser innen rehabilitering i Helse Sør-Øst RHF og Helse Midt-Norge RHF](2025-2029/200304-representantforslag-fra-stortingsrepresentantene-kristian-august-eilertsen-marius-langballe-dalin-id.md)
 - [Endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden)](2025-2029/200305-endringer-i-folketrygdloven-utvidet-arbeidsulykkesbegrep-og-tydeliggjoring-av-bevisbyrden.md)
 - [Representantforslag fra stortingsrepresentantene Remi Sølvberg, Sofie Marhaug og Geir Jørgensen om å sikre rullestolbrukere likeverdig tilgang til luftfart](2025-2029/200308-representantforslag-fra-stortingsrepresentantene-remi-solvberg-sofie-marhaug-og-geir-jorgensen-om-a-.md)
@@ -1992,6 +1992,7 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Representantforslag fra stortingsrepresentantene Kjersti Toppe og Ida Lindtveit Røse om ei særlov om Vanvikansaka](2025-2029/200557-representantforslag-fra-stortingsrepresentantene-kjersti-toppe-og-ida-lindtveit-rose-om-ei-saerlov-o.md)
 - [Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)](2025-2029/200558-endringer-i-arbeids-og-velferdsforvaltningsloven-behandlingsansvar-i-arbeids-og-velferdsforvaltninge.md)
 - [Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke  til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen  av forordning (EU) 2019/1238](2025-2029/200559-lov-om-felleseuropeisk-individuelt-pensjonsprodukt-pepp-loven-og-samtykke-til-godkjenning-av-eos-kom.md)
+- [Ny saldering av statsbudsjettet 2026](2025-2029/200560-ny-saldering-av-statsbudsjettet-2026.md)
 - [Grunnlovsforslag fra Ingvild Wetrhus Thorsvik, Guri Melby, Grunde Almeland, Ane Breivik, Abid Raja og Alfred Jens Bjørlo om ny § 103 (om rett til frivillig å avbryte eget svangerskap)](2025-2029/93233-grunnlovsforslag-fra-ingvild-wetrhus-thorsvik-guri-melby-grunde-almeland-ane-breivik-abid-raja-og-al.md)
 - [Grunnlovsforslag fra Michael Tetzschner om § 95 nytt tredje ledd (om at staten ikke skal kunne skatte- og avgiftsbelegge rettslig arbeid som utføres i forbindelse med saker som skal behandles av domstolene)](2025-2029/99311-grunnlovsforslag-fra-michael-tetzschner-om-95-nytt-tredje-ledd-om-at-staten-ikke-skal-kunne-skatte-o.md)
 - [Grunnlovsforslag fra Michael Tetzschner og Morten Wold om endring i § 98 (om forbud mot uforholdsmessig inngrep overfor den enkelte)](2025-2029/99312-grunnlovsforslag-fra-michael-tetzschner-og-morten-wold-om-endring-i-98-om-forbud-mot-uforholdsmessig.md)

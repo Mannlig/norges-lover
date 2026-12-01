@@ -1,11 +1,11 @@
-<!-- innholds-hash: 0e345e52efc4f741f9b057536fd12080dc53ae36cafa182e3f04b79d59b08198 -->
+<!-- innholds-hash: 5b2b2b52373e95a7f190b36cfdac0552b8f52d10c57ae6ef6bf9f993f0a64de4 -->
 
 # Analyser fra Nav - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav
-- **Sist oppdatert i arkivet:** 2026-10-07T00:24:44Z
+- **Sist oppdatert i arkivet:** 2026-11-30T23:47:06Z
 
 ## Innhold
 
@@ -59,6 +59,10 @@ Her finner du analyser om overordnede utviklingstrekk på arbeids- og velferdsom
 
 ### Nyheter
 
+[Navs arbeidsgiverundersøkelse 2026: De fleste er fornøyde med Nav, men færre enn i fjor](https://www.nav.no/no/samarbeidspartner/presse/nyheter-og-pressemeldinger/navs-arbeidsgiverundersokelse-2026-de-fleste-er-fornoyde-med-nav-men-faerre-enn-i-fjor)
+
+24. november 2026
+
 [Bedriftsundersøkelsen 2026: Norske virksomheter mangler 34 000 personer](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/nyheter/bedriftsundersokelsen-2026-norske-virksomheter-mangler-34-000-personer)
 
 20. mai 2026
@@ -66,10 +70,6 @@ Her finner du analyser om overordnede utviklingstrekk på arbeids- og velferdsom
 [80 år etter krigen: 653 mottar fortsatt krigspensjon](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/nyheter/80-ar-etter-krigen-653-mottar-fortsatt-krigspensjon)
 
 8. mai 2026
-
-[95 milliarder kroner mer til folketrygden i 2035](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/nyheter/95-milliarder-kroner-mer-til-folketrygden-i-2035)
-
-14. april 2026
 
 [Flere nyheter](https://www.nav.no/sok?ord=&page=0&f=analyser-og-forskning&uf=nyheter&s=1&preferredLanguage=nb)
 
@@ -85,3 +85,4 @@ Her finner du analyser om overordnede utviklingstrekk på arbeids- og velferdsom
 - **2026-05-17** Første gang hentet
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-11-30** Innhold endret (se git-historikk for diff)

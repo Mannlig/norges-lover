@@ -2,7 +2,7 @@
 
 Stønader, ytelser, satser og grunnbeløp fra NAV.
 
-**Antall dokumenter:** 12152
+**Antall dokumenter:** 12153
 
 ## Innhold
 
@@ -12135,6 +12135,7 @@ Stønader, ytelser, satser og grunnbeløp fra NAV.
 - [Refusjon av sykepenger i arbeidsgiverperioden for en arbeidstaker som er kronisk syk - nav.no](start/arbeidsgiver/refusjon-av-sykepenger-i-arbeidsgiverperioden-for-en-arbeidstaker-som-er-kronisk-syk.md)
 - [Søknad om unntak fra arbeidsgiveransvar for sykepenger til en arbeidstaker som har sykefravær på grunn av svangerskap - nav.no](start/arbeidsgiver/soknad-unntak-arbeidsgiveransvar-langvarig-eller-kronisk-sykdom-copy.md)
 - [Søknad om unntak fra arbeidsgiveransvar for sykepenger til en arbeidstaker som lider av en langvarig eller kronisk sykdom - nav.no](start/arbeidsgiver/soknad-unntak-arbeidsgiveransvar-langvarig-eller-kronisk-sykdom.md)
+- [Søknad om avklaring av trygdetilhørighet under opphold i EØS eller Sveits (attest A1) - nav.no](start/attest-a1.md)
 - [Bekreftelse på vedtak om uføretrygd for utstedelse av honnørkort - nav.no](start/bekreftelse-uforetrygd-honnorkort.md)
 - [Endring av alderspensjon - nav.no](start/endring-alderspensjon.md)
 - [Enslig mor eller far som er arbeidssøker - nav.no](start/enslig-mor-eller-far-arbeidssoker.md)
