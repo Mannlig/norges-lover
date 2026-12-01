@@ -1,11 +1,11 @@
-<!-- innholds-hash: 4ee8065552aab7b80ae4133ab57a77eb1a110e7f24e114a63ba5e85b81e93a0e -->
+<!-- innholds-hash: 404c4f899def6bf8f98a2ae5b312f672bee4ff54a557719f73f257897ac647d3 -->
 
 # Pleiepenger for sykt barn - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/pleiepenger-barn
-- **Sist oppdatert i arkivet:** 2026-11-09T15:12:26Z
+- **Sist oppdatert i arkivet:** 2026-12-01T13:57:44Z
 
 ## Innhold
 
@@ -69,10 +69,10 @@ For å ha rett til pleiepenger, må du ha fravær fra jobb på grunn av pleien s
 Det er flere forhold som må være oppfylt:
 
 - Du har en årsinntekt som er minst 68 275 kroner (halvparten av folketrygdens grunnbeløp).
-- Arbeidstiden eller inntekten din er redusert med minst 20%
-- Du er under 70 år
+- Arbeidstiden eller inntekten din er redusert med minst 20 %.
+- Du er under 70 år.
 
-Bor du i Norge er du vanligvis [medlem av folketrygden](https://www.nav.no/no/person/flere-tema/arbeid-og-opphold-i-norge/relatert-informasjon/medlemskap-i-folketrygden).
+Hvis du bor i Norge, er du vanligvis [medlem av folketrygden](https://www.nav.no/no/person/flere-tema/arbeid-og-opphold-i-norge/relatert-informasjon/medlemskap-i-folketrygden).
 
 ### Hva kan man få?
 
@@ -295,7 +295,7 @@ Hvis du sender dokumentasjon på vegne av arbeidsgiver, for eksempel fra en løn
 
 [Folketrygdloven kap. 9](https://lovdata.no/nav/folketrygdloven/kap9)
 
-Oppdatert 15.06.2026
+Oppdatert 19.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -311,7 +311,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -329,3 +329,4 @@ Stengt nå, åpner kl. 9
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

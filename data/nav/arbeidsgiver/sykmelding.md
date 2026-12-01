@@ -1,11 +1,11 @@
-<!-- innholds-hash: 8ea21a090c1490b0c9f05a6467f216eeb7f5bf574720a0407d496d34757ece0b -->
+<!-- innholds-hash: ba5ebd7bbf6dcc69b2ee861a4bd8c61c0b7c201ecdf799980440a2002a26f199 -->
 
 # Sykmelding - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/sykmelding
-- **Sist oppdatert i arkivet:** 2026-11-09T15:13:08Z
+- **Sist oppdatert i arkivet:** 2026-12-01T13:58:26Z
 
 ## Innhold
 
@@ -207,7 +207,7 @@ Hvis du har fått feilmelding om at fødselsnummeret og etternavnet til nærmest
 
 Den som er sykmeldt krysser av for hvilken arbeidsgiver sykmeldingen skal sendes til. Valgmulighetene den ansatte får er hentet fra Aa-registeret.
 
-Den ansatte kan da se og velge alle arbeidsforhold de siste fire månedene. Som arbeidsgiver kan du derfor få sykmelding fra en tidligere ansatt. Ta da kontakt med den tidligere ansatte og fortell at sykmeldingen er sendt feil. Hvis den tidligere ansatte har fått en ny arbeidsgiver, må han/hun be legen om en ny sykmelding.
+Den ansatte kan se og velge tidligere arbeidsforhold ubegrenset tilbake i tid, så lenge sykmeldingene er sammenhengende og sendt inn. Som arbeidsgiver kan du derfor få sykmelding fra en tidligere ansatt. Ta da kontakt med den tidligere ansatte og fortell at sykmeldingen er sendt feil. Hvis den tidligere ansatte har fått en ny arbeidsgiver, må han/hun be legen om en ny sykmelding.
 
 Legen skriver inn navnet på arbeidsgiveren i et fritekstfelt. Av og til hender det at en tidligere arbeidsgiver "henger igjen" og at legen overser dette. Den ansatte kan likevel sende sykmeldingen til riktig arbeidsgiver fra nav.no, fordi det kommer opp en liste med arbeidsgiverne som den ansatte er registrert hos i Aa-registeret.
 
@@ -223,7 +223,7 @@ Da får du melding når
 - den ansatte sender inn en ny søknad om sykepenger
 - nærmeste leder ikke er registrert, og Nav-kontoret sender brev om dialogmøte: innkalling, endring, avlysning og referat
 
-Meldingen kommer som SMS og/eller e-post avhengig hva man har valgt i [varslingsinnstillingene](https://info.altinn.no/hjelp/oversikt-over-varslingsinnstillinger/) i Altinn.
+Meldingen kommer som SMS og/eller e-post avhengig hva man har valgt i [varslingsinnstillingene](https://info.altinn.no/hjelp/varsling-og-kontakt/) i Altinn.
 
 #### Er du nærmeste leder?
 
@@ -236,9 +236,9 @@ Da får du melding når
 - Nav-veilederen sender melding om dialogmøte: innkalling, endring, avlysning og referat
 - Nav-veilederen sender en forespørsel for å få tilsendt en oppfølgingsplan
 
-Nærmeste leder får melding til e-postadressen som er oppgitt på skjemaet "Oppgi næremeste leder for sykmeldt ansatt"
+Nærmeste leder får melding til e-postadressen som er oppgitt på skjemaet "Oppgi næremeste leder for sykmeldt ansatt".
 
-Oppdatert 21.08.2026
+Oppdatert 23.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -246,7 +246,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -277,3 +277,4 @@ Alltid åpen
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

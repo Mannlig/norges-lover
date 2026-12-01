@@ -1,11 +1,11 @@
-<!-- innholds-hash: 7b892103d2438223eff36f218ae7913e3fa932186fe84cf7dd391c78231b0344 -->
+<!-- innholds-hash: d7e4516776d6ff4164df9f9f0c9f69ba3a28fb931b92549853e7fd2598c82d68 -->
 
 # Tilskudd til ekspertbistand - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/ekspertbistand
-- **Sist oppdatert i arkivet:** 2026-11-09T15:14:33Z
+- **Sist oppdatert i arkivet:** 2026-12-01T13:59:49Z
 
 ## Innhold
 
@@ -160,7 +160,7 @@ Ring oss på 55 55 33 36
 
 Åpent hverdager kl. 9–15.
 
-Stengt nå, åpner kl. 9
+Åpent nå
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/arbeidsgiver/kontaktoss)
 
@@ -189,3 +189,4 @@ Alltid åpen
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

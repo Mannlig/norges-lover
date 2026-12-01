@@ -1,6 +1,6 @@
-<!-- innholds-hash: aff2c8fd27abfe8a01db3a478562f7b9620e2b16303cfa827f0b570855edee82 -->
+<!-- innholds-hash: f5ef0bc6ed9f6b0edf36bf577477add4a6f590fe4ad0e379292ee8485eddeb4f -->
 
-# Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til  Det europeiske legemiddelbyrå (EMA))  og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen
+# Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen
 
 ## Metadata
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-16T09:12:42Z
+- **Sist oppdatert i arkivet:** 2026-12-01T10:02:49Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200403
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -60,7 +60,7 @@
   ],
   "sist_oppdatert_dato": "/Date(1790719200000+0200)/",
   "status": 2,
-  "tittel": "Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til  Det europeiske legemiddelbyrå (EMA))  og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen",
+  "tittel": "Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen",
   "type": 2
 }
 ```
@@ -71,3 +71,4 @@
 
 - **2026-10-06** Første gang hentet
 - **2026-10-16** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)
