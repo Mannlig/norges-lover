@@ -1,11 +1,11 @@
-<!-- innholds-hash: f8e5f3fbfa9eb0cfdc566576caa69bd9423ccfd5df4f91efaa543288aabf389b -->
+<!-- innholds-hash: 3756fe3237d0ec8f94ddfc4a4abeb28f821efbb5fd2b7faa1c3defaefc58cca8 -->
 
 # Ventelønn - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/ventelonn
-- **Sist oppdatert i arkivet:** 2026-11-09T08:50:39Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:32:33Z
 
 ## Innhold
 
@@ -263,7 +263,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -273,7 +273,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -292,3 +292,4 @@ Ring oss på 55 55 33 33
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

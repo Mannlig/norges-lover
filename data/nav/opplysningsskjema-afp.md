@@ -1,11 +1,11 @@
-<!-- innholds-hash: 8e183d453d7b3cef80fd9a44a64369b28a711a35f36c801d73c8e4faba17efba -->
+<!-- innholds-hash: 22fe618aac0abbe786fdb9234ae65239a97dab392c2057f78dc3e9dca32f0c71 -->
 
 # Opplysningsskjema for avtalefestet pensjon (AFP) fra Statens pensjonskasse - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/opplysningsskjema-afp
-- **Sist oppdatert i arkivet:** 2026-11-09T08:36:30Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:19:08Z
 
 ## Innhold
 
@@ -247,13 +247,13 @@ Alltid åpen
 
 Chat med veileder:
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -272,3 +272,4 @@ Ring oss på 55 55 33 34
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

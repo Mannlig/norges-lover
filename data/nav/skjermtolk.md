@@ -1,11 +1,11 @@
-<!-- innholds-hash: 82de9896d06c2769299f48cff30e75efd5f05094cd181239c9717d3715ecf229 -->
+<!-- innholds-hash: 00df6bcdd3c04f0214c852eea3006a006d7945587c4b408e1b8cdaacd40e7b8d -->
 
 # Skjermtolk - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/skjermtolk
-- **Sist oppdatert i arkivet:** 2026-11-09T08:37:14Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:19:49Z
 
 ## Innhold
 
@@ -40,6 +40,8 @@ Bildetolktjenesten tilbyr både skrivetolking og tegnspråktolking. Hvis du øns
 #### Om tolketjenesten
 
 Tolketjenesten ved Nav hjelpemiddelsentral har ansvar for å formidle og utføre tolkeoppdrag for døve, døvblinde og hørselshemmede.
+
+Nav hjelpemiddelsentral tilbyr råd og veiledning i hvordan tolketjeneste kan fungere for deg og din livssituasjon.
 
 [Tolking for døve, døvblinde og hørselshemmede](https://www.nav.no/tolking-for-dove-dovblinde-horselshemmede)
 
@@ -142,7 +144,7 @@ Brukerveiledninger for videotolk finner du på [kunnskapsbanken.net](https://www
 - [TM-Touch for iPad](https://doc.tmeeting.se/tm-touch-tera-touch-ipados-brukerveiledning-no)
 - [TM-PC for Windows](https://doc.tmeeting.se/tm-pc-windows-brukerveiledning-no)
 
-Oppdatert 04.05.2026
+Oppdatert 20.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -162,7 +164,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/skjermtolk) av norges-lover-bot.*
@@ -179,3 +181,4 @@ Ring oss på 55 55 11 11
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

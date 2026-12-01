@@ -1,4 +1,4 @@
-<!-- innholds-hash: d933680342a0574df95a761704634b9a90ba4d604d012e3d6c071659cad3117d -->
+<!-- innholds-hash: f857544277e99dadfe2ba0b9fab0fa494e42b4c33ed90546d8a6137ad2c71b48 -->
 
 # Høring –  Endringer i overgangsregler til innkrevingsloven mv.
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Skatteetaten – https://www.skatteetaten.no/rettskilder/type/horinger/horing---endringer-i-overgangsregler-til-innkrevingsloven-mv/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-10T19:10:03Z
+- **Sist oppdatert i arkivet:** 2026-12-01T04:00:02Z
 
 ## Innhold
 
@@ -48,9 +48,24 @@ Vedlegg
 
 [Høringsliste](https://www.skatteetaten.no/contentassets/3086b591ad2b41d38bf2286c6d442a0e/2026-9-horingsliste.pdf)
 
+### Høringssvar
+
+#### Med merknad
+
+[Finans Norge](https://www.skatteetaten.no/contentassets/3086b591ad2b41d38bf2286c6d442a0e/2026-11-finans-norge.pdf)
+
+[Advokatforeningen](https://www.skatteetaten.no/contentassets/3086b591ad2b41d38bf2286c6d442a0e/2026-11-advokatforeningen.pdf)
+
+[Justis- og beredskapsdepartementet](https://www.skatteetaten.no/contentassets/3086b591ad2b41d38bf2286c6d442a0e/2026-11-justis--og-beredskapsdepartementet-.pdf)
+
+#### Uten merknad
+
+Klima- og miljødepartementet
+
 ---
 *Automatisk hentet fra [Skatteetaten](https://www.skatteetaten.no/rettskilder/type/horinger/horing---endringer-i-overgangsregler-til-innkrevingsloven-mv/) av norges-lover-bot.*
 
 ## Endringshistorikk
 
 - **2026-10-10** Første gang hentet
+- **2026-12-01** Innhold endret (se git-historikk for diff)

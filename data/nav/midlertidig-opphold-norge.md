@@ -1,11 +1,11 @@
-<!-- innholds-hash: 51660070ffb751e325024db8920ffc59353c87f3b1d19be1e3888ab70e864eeb -->
+<!-- innholds-hash: b933ee081205f7619505b03d3c37738ed23803a132c0c7ea5df9b3400c7ad146 -->
 
 # Midlertidig opphold i Norge  - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/midlertidig-opphold-norge
-- **Sist oppdatert i arkivet:** 2026-11-09T08:47:08Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:29:36Z
 
 ## Innhold
 
@@ -21,15 +21,13 @@ Medlemskap i folketrygden fungerer som en forsikring som gir deg helse- og pensj
 
 Som medlem må du som regel betale [trygdeavgift](https://www.nav.no/trygdeavgift) av inntekten din.
 
-Hvis du ikke er medlem i folketrygden, har du som regel ikke rett til dekning av utgifter til helsetjenester fra Norge. Du opparbeider deg heller ikke pensjonsrettigheter i Norge.
+Hvis du ikke er medlem i folketrygden, har du som regel ikke rett til dekning av utgifter til helsetjenester fra folketrygden. Du opparbeider deg heller ikke pensjonsrettigheter i Norge.
 
-Når trygdereglene i et annet land gjelder for deg, må du kontakte landets trygdemyndigheter for å finne ut hvilke rettigheter og plikter du har der.
+Hvis trygdereglene i et annet land gjelder for deg, må du kontakte landets trygdemyndigheter for å finne ut hvilke rettigheter og plikter du har der.
 
 #### Pengestøtte fra Nav
 
 For å få [pengestøtte fra Nav](https://www.nav.no/tjenester), må du i de fleste tilfeller være medlem i folketrygden. Flere typer pengestøtte krever også at du har opparbeidet deg retten til dem, blant annet at du har vært medlem i folketrygden i en viss tid.
-
-Hvis du på et senere tidspunkt blir medlem i folketrygden og skal søke om pengestøtte fra Nav, kan du i noen tilfeller få godkjent perioder du har vært tilknyttet trygdeordningen i et land Norge har trygdeavtale med (trygdetid) i Norge.
 
 ### Hvilke regler gjelder?
 
@@ -199,7 +197,7 @@ Du finner mer informasjon om [helserettigheter for utlendinger i Norge på helse
 - [EØS-avtalens trygderegler (lovdata.no)](https://lovdata.no/nav/andre-rettskilder/E%C3%98SAvtalensBestemmelserOmTrygd)
 - [Folketrygdloven kapittel 2 - medlemskap (lovdata.no)](https://lovdata.no/nav/folketrygdloven/kap2)
 
-Oppdatert 09.06.2026
+Oppdatert 30.11.2026
 
 ### Noe du ikke finner svaret på her? Ta kontakt med oss
 
@@ -213,7 +211,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -223,7 +221,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -239,3 +237,4 @@ Ring oss på 55 55 33 33
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

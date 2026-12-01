@@ -1,11 +1,11 @@
-<!-- innholds-hash: 1dc7a7ecff4a1f5edd93e9650a429fb1e0faf7136eeb08edcb2f72f74fa3d21e -->
+<!-- innholds-hash: f8edba6e4bd199fa3c5b4be1a1183954142f5487ab1e2f034da5aa4e70f21d28 -->
 
 # Grønt arbeid - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/gront-arbeid
-- **Sist oppdatert i arkivet:** 2026-11-09T08:33:38Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:16:14Z
 
 ## Innhold
 
@@ -68,7 +68,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -78,7 +78,7 @@ Ring oss på 55 55 33 33
 
 Åpent hverdager kl. 9–15.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -96,3 +96,4 @@ Ring oss på 55 55 33 33
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

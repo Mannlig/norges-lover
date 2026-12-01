@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3291523cd46d24beeca73735634ed5b33eaa974cc6ac8cb7cbcd0c7766feaeaa -->
+<!-- innholds-hash: b644745562409480221ef37c3800919af6d8316876dbe951cc1e27c20db2bc54 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/3/11/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:46:45Z
+- **Sist oppdatert i arkivet:** 2026-12-01T05:54:19Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/3/11/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/3/11/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/3/11/innledning/#autoprint)
 - [Skriv ut Kapittel 11 Krav til utdanning og praksis](https://www.dibk.no/regelverk/sak/3/11/innledning?subtype=chapter&print=true&/#autoprint)
@@ -209,3 +209,4 @@ Ved søknad om sentral godkjenning må foretak synliggjøre sin organisering som
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

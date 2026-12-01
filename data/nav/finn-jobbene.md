@@ -1,11 +1,11 @@
-<!-- innholds-hash: ae5a5171b4231fcecb75e5877b23fc513f988a236b5976856679ff49ac61dfac -->
+<!-- innholds-hash: 429b0c8ab90dab58495aa14d1e861a097d3aa8c68ffebc6eabd95556fb4690ab -->
 
 # Finn jobbene - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/finn-jobbene
-- **Sist oppdatert i arkivet:** 2026-10-07T00:38:20Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:11:55Z
 
 ## Innhold
 
@@ -121,7 +121,7 @@ Logg inn på nav.no og legg til en av aktivitetene som du har lyst til å gjøre
 
 [Kom i gang som jobbsøker](https://www.nav.no/kom-i-gang-som-jobbsoker)[Søknaden og CV-en](https://www.nav.no/soknaden-og-cv)[Intervjuet](https://www.nav.no/intervjuet)[Hverdagen som arbeidssøker](https://www.nav.no/hverdagen-som-arbeidssoker)[Huskeliste når du søker på en stilling](https://www.nav.no/huskeliste)
 
-Oppdatert 16.02.2026
+Oppdatert 09.11.2026
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/finn-jobbene) av norges-lover-bot.*
@@ -130,3 +130,4 @@ Oppdatert 16.02.2026
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

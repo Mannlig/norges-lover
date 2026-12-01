@@ -1,11 +1,11 @@
-<!-- innholds-hash: 24c1543c0b25206c1a1d21410657ab5ff199dc6ee9442cef3243f4b7c6ed6bd6 -->
+<!-- innholds-hash: 5887d355bb2211ba145a4bf7c564b2ed9d70ec6f6a3756583f89b31648a41e16 -->
 
 # Søke pensjon fra land med trygdeavtale utenfor EU/EØS - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/soke-pensjon-avtaleland
-- **Sist oppdatert i arkivet:** 2026-11-09T08:49:16Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:31:12Z
 
 ## Innhold
 
@@ -703,7 +703,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -713,7 +713,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -732,3 +732,4 @@ Ring oss på 55 55 33 34
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

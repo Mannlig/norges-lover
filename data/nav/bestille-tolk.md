@@ -1,11 +1,11 @@
-<!-- innholds-hash: 6ecb40f5073288bf59ce90077249a90ee011274f3dcbb04246a70944662cd648 -->
+<!-- innholds-hash: a2346122e5aadcafd49b56e8af4b5e2f3f0627322951ba96ce98c24595115583 -->
 
 # Bestille tolk - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/bestille-tolk
-- **Sist oppdatert i arkivet:** 2026-10-07T00:40:24Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:14:03Z
 
 ## Innhold
 
@@ -130,7 +130,7 @@ Ved bestilling av tolk er det viktig å få med informasjon om
 - innhold
 - hvem skal delta
 - hvor skal tolken møte
-- om innholdet skal gjøres opptak av eller streames
+- om innholdet skal streames
 
 Dersom du ikke ønsker å bruke digitale løsninger, finner du kontaktinformasjon til landets tolketjenester her.
 
@@ -157,7 +157,7 @@ Det er den enkelte tolketjeneste som kan gi deg tilgang til å logge inn på app
 
 Appen heter Nav Tolkebestilling, og kan lastes ned fra App Store eller Google Play.
 
-Oppdatert 04.09.2026
+Oppdatert 26.11.2026
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/bestille-tolk) av norges-lover-bot.*
@@ -167,3 +167,4 @@ Oppdatert 04.09.2026
 - **2026-05-18** Første gang hentet
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

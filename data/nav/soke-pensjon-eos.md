@@ -1,11 +1,11 @@
-<!-- innholds-hash: 433e02700346e5ceb788a86ce8b9a3a8a499b28e1519574f4f0627b937f02c7d -->
+<!-- innholds-hash: cc1ac301f14c31ebd11942c3284c365e2909849ffe67ea49cdd5f1325db5f4fb -->
 
 # Søke pensjon fra EU/EØS-land, Storbritannia eller Sveits - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/soke-pensjon-eos
-- **Sist oppdatert i arkivet:** 2026-11-09T08:49:58Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:31:53Z
 
 ## Innhold
 
@@ -321,7 +321,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/still-sporsmal)
 
@@ -331,7 +331,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -350,3 +350,4 @@ Ring oss på 55 55 33 34
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

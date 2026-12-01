@@ -1,11 +1,11 @@
-<!-- innholds-hash: 97950049d80bcd2542d3a1f0f22ea839e7178f036954d78d7cc2c9b6597f40d9 -->
+<!-- innholds-hash: 98155202abbc0a4c9cd2852661c406c4898a264fc0ed18b02730a90fdffe6639 -->
 
 # Brukerpass - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/brukerpass
-- **Sist oppdatert i arkivet:** 2026-11-09T08:32:09Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:14:44Z
 
 ## Innhold
 
@@ -105,7 +105,7 @@ Ring oss på 55 55 11 11
 
 Åpent hverdager kl. 9-11.15 og 12.15-14.30.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/brukerpass) av norges-lover-bot.*
@@ -121,3 +121,4 @@ Ring oss på 55 55 11 11
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

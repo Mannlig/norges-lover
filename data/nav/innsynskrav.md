@@ -1,11 +1,11 @@
-<!-- innholds-hash: fded4c8caffba01e98318748a37ec6311adb215ecce180fe956ec55bd06b0fc7 -->
+<!-- innholds-hash: 17d9f636fa94ad35b1ddf983836613e037e9e8d067f56de68975f0290fe6d657 -->
 
 # Innsyn i dokumenter Nav har om deg - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/innsynskrav
-- **Sist oppdatert i arkivet:** 2026-10-07T00:45:19Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:16:59Z
 
 ## Innhold
 
@@ -60,7 +60,7 @@ Hvis du ber om innsyn på vegne av noen andre, må du ha enten samtykke, fullmak
 
 Les mer om [innsyn og hva du kan få innsyn i](https://www.nav.no/personvernerklaering#innsyn) i Navs personvernerklæring.
 
-Oppdatert 31.07.2025
+Oppdatert 24.11.2026
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/innsynskrav) av norges-lover-bot.*
@@ -69,3 +69,4 @@ Oppdatert 31.07.2025
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

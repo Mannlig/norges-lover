@@ -1,11 +1,11 @@
-<!-- innholds-hash: e43d0cf3c2d040a3293579aa681c6a6b2fd2fa33c0feec8f4e3d23aa81b57ae1 -->
+<!-- innholds-hash: ac91925af42288705a26ee6e426b39bf4c9441ce8f4f23c61a48808f27cdf25b -->
 
 # Har bodd eller jobbet i flere land - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/pensjon-utland
-- **Sist oppdatert i arkivet:** 2026-11-09T08:25:10Z
+- **Sist oppdatert i arkivet:** 2026-12-01T07:07:38Z
 
 ## Innhold
 
@@ -130,7 +130,7 @@ Alltid åpen
 
 Chat med veileder:
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Skriv til oss](https://www.nav.no/skriv-til-oss)
 
@@ -140,7 +140,7 @@ Ring oss på 55 55 33 34
 
 Åpent hverdager kl. 9–15.
 
-Åpent nå
+Stengt nå, åpner kl. 9
 
 [Se flere telefonnummer og tastevalg](https://www.nav.no/kontaktoss#ring-oss)
 
@@ -157,3 +157,4 @@ Ring oss på 55 55 33 34
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)
