@@ -1,4 +1,4 @@
-<!-- innholds-hash: b8316728cb7ec5de53461a63954db634cf71d366c69b86863711e0151560c2e5 -->
+<!-- innholds-hash: 9b70a42f241f7c86231ff2fc18721ca3bea43ec521d36f2d383041dd953e98b7 -->
 
 # Riksrevisjonens undersøkelse av forventet mangel på helsepersonell fram mot 2040
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T15:18:29Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200552
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -37,7 +37,27 @@
   },
   "korttittel": "Riksrevisjonens undersøkelse av forventet mangel på helsepersonell fram mot 2040",
   "sak_fremmet_id": 200552,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Stenersen",
+      "foedselsdato": "/Date(431474400000+0200)/",
+      "fornavn": "Aina",
+      "id": "AICS",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Os",
+        "navn": "Oslo"
+      },
+      "parti": {
+        "id": "FrP",
+        "navn": "Fremskrittspartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795647600000+0100)/",
   "status": 2,
   "tittel": "Riksrevisjonens undersøkelse av forventet mangel på helsepersonell fram mot 2040",
@@ -50,3 +70,4 @@
 ## Endringshistorikk
 
 - **2026-11-26** Første gang hentet
+- **2026-12-01** Innhold endret (se git-historikk for diff)

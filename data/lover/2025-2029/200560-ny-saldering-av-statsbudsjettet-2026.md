@@ -1,4 +1,4 @@
-<!-- innholds-hash: 05472c72e693952ad175050cbf3a66a6f574fca391ddd22c39da651fedda9f29 -->
+<!-- innholds-hash: 51449d3eed1ce9abb616c665b7711bcdf454a66392d0cdb1a279bb31df0fc184 -->
 
 # Ny saldering av statsbudsjettet 2026
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200560
 - **Type:** 2
 - **Korttittel:** Ny saldering av statsbudsjettet 2026
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Prop. 28 S (2026–2027)
-- **Komité:** 
+- **Komité:** Finanskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-30T20:32:51Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200560
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -31,12 +31,35 @@
   "id": 200560,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "FINANS",
+    "navn": "Finanskomiteen"
+  },
   "korttittel": "Ny saldering av statsbudsjettet 2026",
   "sak_fremmet_id": 200560,
-  "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795993200000+0100)/",
-  "status": 3,
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Moflag",
+      "foedselsdato": "/Date(290473200000+0100)/",
+      "fornavn": "Tuva",
+      "id": "TUMO",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ak",
+        "navn": "Akershus"
+      },
+      "parti": {
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
+  "status": 2,
   "tittel": "Ny saldering av statsbudsjettet 2026",
   "type": 2
 }
@@ -47,3 +70,4 @@
 ## Endringshistorikk
 
 - **2026-11-30** Første gang hentet
+- **2026-12-01** Innhold endret (se git-historikk for diff)

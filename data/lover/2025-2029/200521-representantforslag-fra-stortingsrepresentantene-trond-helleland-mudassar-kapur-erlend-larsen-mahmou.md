@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4966bfdd8474a39fe2d4b2aba28e06399aab8255256c1c4054769b7e3915357e -->
+<!-- innholds-hash: e5cf29485c0e973fb62c13b46f9a3a830073d239cd6beedf7bb2d542f12a5bc8 -->
 
 # Representantforslag fra stortingsrepresentantene Trond Helleland, Mudassar Kapur, Erlend Larsen, Mahmoud Farahmand og Anne Kristine Linnestad om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-19T17:52:52Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200521
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -133,7 +133,27 @@
   },
   "korttittel": "Representantforslag om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet",
   "sak_fremmet_id": 200521,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Lien",
+      "foedselsdato": "/Date(76024800000+0200)/",
+      "fornavn": "Geir Inge",
+      "id": "GEL",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "MR",
+        "navn": "Møre og Romsdal"
+      },
+      "parti": {
+        "id": "Sp",
+        "navn": "Senterpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795042800000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Trond Helleland, Mudassar Kapur, Erlend Larsen, Mahmoud Farahmand og Anne Kristine Linnestad om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet",
@@ -147,3 +167,4 @@
 
 - **2026-11-17** Første gang hentet
 - **2026-11-19** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

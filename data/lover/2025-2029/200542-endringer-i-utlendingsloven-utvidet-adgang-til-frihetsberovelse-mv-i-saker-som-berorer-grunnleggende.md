@@ -1,4 +1,4 @@
-<!-- innholds-hash: 45c42c63f3798e9ee21fb94cb85ec049a6cded28dc3e69798daa0dd293c1d8a4 -->
+<!-- innholds-hash: 4081920c5021788bdd239351a64949ad12078e1fb4670e08b477f702f10b756b -->
 
 # Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)
 
@@ -14,7 +14,7 @@
 - **Emner:** Innvandrere, Menneskerettigheter, Samfunnssikkerhet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200542
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -59,7 +59,27 @@
   },
   "korttittel": "Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)",
   "sak_fremmet_id": 200542,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Wiborg",
+      "foedselsdato": "/Date(443401200000+0100)/",
+      "fornavn": "Erlend",
+      "id": "EW",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Øs",
+        "navn": "Østfold"
+      },
+      "parti": {
+        "id": "FrP",
+        "navn": "Fremskrittspartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
   "status": 2,
   "tittel": "Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)",
@@ -74,3 +94,4 @@
 - **2026-11-20** Første gang hentet
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

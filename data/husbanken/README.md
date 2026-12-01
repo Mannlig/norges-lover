@@ -42,7 +42,7 @@ Bostøtte, startlån og tilskudd fra Husbanken.
 - [Behandling av personopplysninger](boligsosialt-arbeid/boligsosial-lov/veileder/8-behandling-av-personopplysninger.md)
 - [Innhenting av opplysningar - Tilgang til opplysningar frå Folkeregistret og skattemyndigheitene](boligsosialt-arbeid/boligsosial-lov/veileder/9-innhenting-av-opplysninger.md)
 - [Om rettleiaren for bustadsosiallova](boligsosialt-arbeid/boligsosial-lov/veileder.md)
-- [Lov om kommunenes ansvar på det bolig­sosiale feltet](boligsosialt-arbeid/boligsosial-lov.md)
+- [Bustadsosiallova – kommunen sitt ansvar på det bustadsosiale feltet](boligsosialt-arbeid/boligsosial-lov.md)
 - [Bustad­sosial metodikk](boligsosialt-arbeid/boligsosial-metodikk.md)
 - [Bumiljøet si betydning for livskvalitet](boligsosialt-arbeid/bomiljo.md)
 - [Bustadlaus](boligsosialt-arbeid/bostedslos.md)

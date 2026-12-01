@@ -1,4 +1,4 @@
-<!-- innholds-hash: 03b4b4d0e4a21a2adb9176a91ccf762d077f298773c519b5cc915888728b6e35 -->
+<!-- innholds-hash: af6b889dd7ad78629ed5f04cf8290f222ede6e4ac3ffe0852436af1c9e323716 -->
 
 # Riksrevisjonens årlige rapport om revisjon av statens eierstyring
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200551
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -37,7 +37,27 @@
   },
   "korttittel": "Riksrevisjonens årlige rapport om revisjon av statens eierstyring",
   "sak_fremmet_id": 200551,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Trellevik",
+      "foedselsdato": "/Date(-138247200000+0200)/",
+      "fornavn": "Ove",
+      "id": "OBT",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ho",
+        "navn": "Hordaland"
+      },
+      "parti": {
+        "id": "H",
+        "navn": "Høyre",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
   "status": 2,
   "tittel": "Riksrevisjonens årlige rapport om revisjon av statens eierstyring",
@@ -51,3 +71,4 @@
 
 - **2026-11-24** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

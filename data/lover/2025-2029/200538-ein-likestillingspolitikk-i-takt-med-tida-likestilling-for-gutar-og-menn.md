@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3a6228d845fe968a635f3fe5d3f69f0ff98f0d2a1f58c6dace326dcbe043e0ef -->
+<!-- innholds-hash: aa275fb9e743878a67d01745a790f98193ee0a268ac90384e607c48f893d8152 -->
 
 # Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn
 
@@ -14,7 +14,7 @@
 - **Emner:** Likestilling
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200538
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -45,7 +45,27 @@
   },
   "korttittel": "Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn",
   "sak_fremmet_id": 200538,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Jakobsen",
+      "foedselsdato": "/Date(842133600000+0200)/",
+      "fornavn": "Benjamin",
+      "id": "BENJAK",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ho",
+        "navn": "Hordaland"
+      },
+      "parti": {
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
   "status": 2,
   "tittel": "Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn",
@@ -60,3 +80,4 @@
 - **2026-11-20** Første gang hentet
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

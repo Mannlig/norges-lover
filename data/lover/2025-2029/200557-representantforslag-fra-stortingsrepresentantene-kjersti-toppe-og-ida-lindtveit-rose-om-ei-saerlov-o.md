@@ -1,4 +1,4 @@
-<!-- innholds-hash: 581544c27fb619b1a7031247365f0160a87a239be0ef50171045d71231a968f2 -->
+<!-- innholds-hash: 4185e45acbc1831bd1de62232eed0f78a6bb91c63f4e6c91b6f106fa5f141759 -->
 
 # Representantforslag fra stortingsrepresentantene Kjersti Toppe og Ida Lindtveit Røse om ei særlov om Vanvikansaka
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T15:18:29Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200557
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -76,7 +76,27 @@
   },
   "korttittel": "Representantforslag om ei særlov om Vanvikansaka",
   "sak_fremmet_id": 200557,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Lønseth",
+      "foedselsdato": "/Date(683416800000+0200)/",
+      "fornavn": "Mari Holm",
+      "id": "MHL",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "ST",
+        "navn": "Sør-Trøndelag"
+      },
+      "parti": {
+        "id": "H",
+        "navn": "Høyre",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795647600000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Kjersti Toppe og Ida Lindtveit Røse om ei særlov om Vanvikansaka",
@@ -90,3 +110,4 @@
 
 - **2026-11-25** Første gang hentet
 - **2026-11-26** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

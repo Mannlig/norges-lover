@@ -1,11 +1,11 @@
-<!-- innholds-hash: dfc03cc1aaee65ada23c2421853e2a9dd560e77abd262a25f96f8dbdd0d5a74a -->
+<!-- innholds-hash: ec796ca36d735d14152c16338339c86838a5983d30a54dfd0f0a70b4b6d1556e -->
 
 # Innsyn i Aa-registeret for arbeidsgiver
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/aa-registeret/innsyn
-- **Sist oppdatert i arkivet:** 2026-10-08T04:24:15Z
+- **Sist oppdatert i arkivet:** 2026-12-01T20:03:37Z
 
 ## Innhold
 
@@ -15,7 +15,7 @@ Logg inn for å få oversikt over alle arbeidsforhold du som arbeidsgiver har ra
 
 [Logg inn](https://www.nav.no/arbeidsgiver/aa-registeret/innsyn/oauth2/login?redirect=%2Farbeidsgiver%2Faa-registeret%2Finnsyn)
 
-[Se tjenester som privatperson](https://www.nav.no/person/personopplysninger/nb/#arbeidsforhold)
+[Se tjenester som privatperson](https://www.nav.no/aa-registeret/innsyn)
 
 Gå til innloggede sider
 
@@ -25,3 +25,4 @@ Gå til innloggede sider
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-01** Innhold endret (se git-historikk for diff)

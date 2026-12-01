@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7d8f57757bd5e62a7d468fb77b770996a014877dfa1ad0e123ea9bb37f8a53a1 -->
+<!-- innholds-hash: 6d64c856734b18f4990311ca77d57c55f9fbe85a2ca452d91206840c9795d8fa -->
 
 # Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.
 - **Status:** 2
-- **Henvisning:** Prop. 12 L (2026–2027)
+- **Henvisning:** Prop. 12 L (2026–2027), Innst. 101 L (2026-2027)
 - **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** Arbeidsliv, Arbeidsvilkår, Lønn og inntekt
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-20T17:54:48Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200519
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -49,10 +49,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 12 L (2026–2027)",
+  "henvisning": "Prop. 12 L (2026–2027), Innst. 101 L (2026-2027)",
   "id": 200519,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17637,
+  "innstilling_kode": 2,
   "komite": {
     "id": "ARBSOS",
     "navn": "Arbeids- og sosialkomiteen"
@@ -80,7 +80,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1794870000000+0100)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.",
   "type": 3
@@ -94,3 +94,4 @@
 - **2026-11-13** Første gang hentet
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

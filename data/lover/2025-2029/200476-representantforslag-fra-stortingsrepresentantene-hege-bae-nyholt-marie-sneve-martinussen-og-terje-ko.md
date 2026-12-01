@@ -1,4 +1,4 @@
-<!-- innholds-hash: ba0c31e2665b4b86ed13da8ab1c5316e94cc584d93af28728863f60fc72ddc0b -->
+<!-- innholds-hash: 791edc535e53673a0344f5b2bab5afd932ef9c6b1fc60e0a1280f6cea5ecf8d1 -->
 
 # Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Terje Kollbotn om organisasjonsfrihet og arbeiderrettigheter på statsstøttede private skoler
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om organisasjonsfrihet og arbeiderrettigheter på statsstøttede private skoler
 - **Status:** 2
-- **Henvisning:** Dokument 8:22 S (2026–2027)
+- **Henvisning:** Dokument 8:22 S (2026–2027), Innst. 85 S (2026-2027)
 - **Komité:** Utdannings- og forskningskomiteen
 - **Emner:** Arbeidsliv, Grunnskole
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-06T12:40:11Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200476
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -100,10 +100,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:22 S (2026–2027)",
+  "henvisning": "Dokument 8:22 S (2026–2027), Innst. 85 S (2026-2027)",
   "id": 200476,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17634,
+  "innstilling_kode": 1,
   "komite": {
     "id": "UFO",
     "navn": "Utdannings- og forskningskomiteen"
@@ -131,7 +131,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1792620000000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Terje Kollbotn om organisasjonsfrihet og arbeiderrettigheter på statsstøttede private skoler",
   "type": 2
@@ -146,3 +146,4 @@
 - **2026-10-22** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

@@ -1,11 +1,11 @@
-<!-- innholds-hash: e054e25efb7a03cc2e4b94f9a32a46c12959bcac2a2bf1d5c0e7e2a108ab6a7b -->
+<!-- innholds-hash: 10c31abf25848f50b4bdb3540847fc8137faa879bf0c4afea90dbefe7fb92a05 -->
 
 # Lese- og sekretærhjelp - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/lese-sekretarhjelp
-- **Sist oppdatert i arkivet:** 2026-11-09T21:44:48Z
+- **Sist oppdatert i arkivet:** 2026-12-01T20:11:21Z
 
 ## Innhold
 
@@ -66,14 +66,14 @@ Hvis lese- og sekretærhjelpen er ansatt på arbeidsplassen, må du som arbeidsg
 
 [Send regning](https://www.nav.no/start/samarbeidspartner/regning-lese-og-sekretaerhjelp)[Ettersend dokumentasjon](https://www.nav.no/fyllut-ettersending/nav100709)
 
-Regningen sendes [Nav hjelpemiddelsentral](https://www.nav.no/kontaktoss#finn-hjelpemiddelsentral) senest en måned etter at oppdraget er avsluttet. Ved lengre oppdrag skal regning sendes én gang i måneden.
+Regningen sendes [Nav Hjelpemiddelsentral](https://www.nav.no/kontaktoss#finn-hjelpemiddelsentral) senest en måned etter at oppdraget er avsluttet. Ved lengre oppdrag skal regning sendes én gang i måneden.
 
 Lese- og sekretærhjelpen må fylle ut regningsskjemaet, med vedlegg som viser utregning av timesats og antall timer. Regningsskjemaet må signeres av både lese- og sekretærhjelpen og av den som får hjelpen.
 
 Du som arbeidsgiver må:
 
 - Sende regningsskjemaet, vedlegget og Navs forside til Nav.
-- [Sende EHF-faktura](https://www.nav.no/samarbeidspartner/faktura), med fakturareferanse T109322.
+- [Sende EHF-faktura](https://www.nav.no/samarbeidspartner/faktura), med fakturareferanse N114971.
   - På fakturaen må det stå tydelig, med navn, personnummer eller begge deler, hvem som er brukeren av tjenesten. Altså, hvem som har vedtaket på lese- og sekretærhjelp.
   - E-postadresse til arbeidsgiver må stå på fakturaen.
 
@@ -82,7 +82,7 @@ Du som arbeidsgiver må:
 - [Forskrift om lese- og sekretærhjelp (lovdata.no)](https://lovdata.no/nav/forskrift/1997-04-15-319)
 - [Rundskriv om forskriften (lovdata.no)](https://lovdata.no/nav/rundskriv/r10-07e)
 
-Oppdatert 30.04.2026
+Oppdatert 19.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -117,3 +117,4 @@ Alltid åpen
 - **2026-10-08** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

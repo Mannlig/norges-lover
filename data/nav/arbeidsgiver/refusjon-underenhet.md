@@ -1,11 +1,11 @@
-<!-- innholds-hash: 35c63453b4fb36e9e2ae80128320832ea2c9c05533add69e71242fa978376c13 -->
+<!-- innholds-hash: 359e05e7000f96cfe1b22095d6fd0285fbb9e5322f3e956d67b62718fc0a788f -->
 
 # Refusjoner når en underenhet flyttes eller ansatte bytter underenhet - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/refusjon-underenhet
-- **Sist oppdatert i arkivet:** 2026-11-09T21:51:14Z
+- **Sist oppdatert i arkivet:** 2026-12-01T20:17:16Z
 
 ## Innhold
 
@@ -111,9 +111,7 @@ Du melder selv inn nye kontonummer hvis det er aktuelt. [Slik endrer du kontonum
 
 Flytter du underenheten med alle ansatte, kommer [Oppgjørsrapport arbeidsgiver – refusjoner fra Nav](https://www.nav.no/arbeidsgiver/oppgjorsrapport) som før.
 
-Har du ansatte på en slettet underenhet, vil rapporten feile når Nav overfører den til Altinn.
-
-Oppdatert 09.11.2026
+Oppdatert 10.11.2026
 
 ### Finner du ikke svaret her? Ta kontakt med oss
 
@@ -148,3 +146,4 @@ Alltid åpen
 - **2026-10-08** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

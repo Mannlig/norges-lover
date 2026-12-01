@@ -1,4 +1,4 @@
-<!-- innholds-hash: cb6cab33ac1291a940eb238d5cd68b9ce45c062aab7cb1d59038574740c8c638 -->
+<!-- innholds-hash: 44e9abf3e2b5bc1dd0ec23c1dbf82dd51d25ea61d69f277314cdac83dd18a74a -->
 
 # Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke  til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen  av forordning (EU) 2019/1238
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200559
 - **Type:** 2
 - **Korttittel:** Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke  til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen  av forordning (EU) 2019/1238
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Prop. 31 LS (2026–2027)
-- **Komité:** 
+- **Komité:** Finanskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-27T16:31:54Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200559
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -31,12 +31,35 @@
   "id": 200559,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "FINANS",
+    "navn": "Finanskomiteen"
+  },
   "korttittel": "Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke  til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen  av forordning (EU) 2019/1238",
   "sak_fremmet_id": 200559,
-  "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795776300000+0100)/",
-  "status": 3,
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Asheim",
+      "foedselsdato": "/Date(430264800000+0200)/",
+      "fornavn": "Henrik",
+      "id": "HEA",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ak",
+        "navn": "Akershus"
+      },
+      "parti": {
+        "id": "H",
+        "navn": "Høyre",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
+  "status": 2,
   "tittel": "Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke  til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen  av forordning (EU) 2019/1238",
   "type": 2
 }
@@ -47,3 +70,4 @@
 ## Endringshistorikk
 
 - **2026-11-27** Første gang hentet
+- **2026-12-01** Innhold endret (se git-historikk for diff)

@@ -1,34 +1,46 @@
-<!-- innholds-hash: a5e05f027d3271f97f797930e1388a00378a5be908dc51c48d7224d45aa8c39a -->
+<!-- innholds-hash: 8ddfc2ebbad076520e2d087a2025e9f3d988aa1532eb90263fb338d9f15447e2 -->
 
-# Lov om kommunenes ansvar på det bolig­sosiale feltet
+# Bustadsosiallova – kommunen sitt ansvar på det bustadsosiale feltet
 
 ## Kildeinformasjon
 
 - **Kilde:** Husbanken – https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-15T19:13:21Z
+- **Sist oppdatert i arkivet:** 2026-12-01T21:36:05Z
 
 ## Innhold
 
-## Lov om kommunenes ansvar på det bolig­sosiale feltet
+## Bustadsosiallova – kommunen sitt ansvar på det bustadsosiale feltet
 
-Her kan du få en innføring i loven, som gjelder fra 1. juli 2023. Formålet med loven er å få et klarere og mer samlet regelverk på det boligsosiale feltet, som igjen kan gi høyere måloppnåelse i det boligsosiale arbeidet.
+Personar som er vanskelegstilte på bustadmarknaden, har rett til individuelt tilpassa bistand frå kommunen til å skaffe eller behalde ein eigna bustad. Bustadsosiallova samlar og tydeleggjer kommunane sitt ansvar på det bustadsosiale feltet.
 
-I dette opptaket fra 3. mai 2023 gir Kommunal- og distriktsdepartementet og Husbanken en innføring i loven om kommunenes ansvar på det boligsosiale feltet.
+Kommunen skal også planlegge og samarbeide for å førebygge bustadsosiale utfordringar og møte framtidige bustadbehov.
 
-Et klarere regelverk på det boligsosiale feltet vil kunne bidra til at flere vanskeligstilte får nødvendig hjelp, og at nivået på den boligsosiale bistanden blir mer likeverdig mellom kommuner.
+Lova vidarefører plikter som tidlegare følgde av sosialtenestelova § 15 og helse- og omsorgstenestelova § 3-7, og stiller tydelegare krav til planlegging, saksbehandling og brukarmedverknad.
 
-Loven skal forebygge boligsosiale utfordringer og bidra til at vanskeligstilte på boligmarkedet skal få bistand til å skaffe seg og beholde en egnet bolig.
+### Rettleiar for bustadsosiallova
 
-Loven viderefører og presiserer i hovedsak pliktene kommunene har i dag gjennom medvirkningsansvaret i sosialtjenesteloven § 15 og helse- og omsorgstjenesteloven § 3-7. Samtidig skjerper loven kommunenes ansvar på noen områder.
+I rettleiaren finn du utdjupande informasjon om krava i lova, rettleiing og svar på ofte stilte spørsmål.
 
-De skjerpede kravene gjelder plikten til å ta boligsosiale hensyn i planleggingen og visse krav til saksbehandlingen. Kommunene må ha oversikt over behovet for både ordinære og tilpassede boliger for vanskeligstilte på boligmarkedet. Denne oversikten skal inngå som grunnlag for arbeidet med kommunens planstrategi.
+[Gå til rettleiaren](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/veileder/)
 
-Når det gjelder saksbehandlingen, presiserer loven at kommunen må fatte enkeltvedtak ved avgjørelse om boligsosial bistand til personer som ber om det. Videre stiller loven krav om at hovedinnholdet i bistanden skal angis i vedtaket og høy grad av brukermedvirkning.
+### Lova i korte trekk
 
-[Lov om kommunenes ansvar på det boligsosiale feltet (lovdata.no)](https://lovdata.no/dokument/NL/lov/2022-12-20-121)
+Kommunen skal mellom anna
 
-Sist oppdatert: 12.11.2026
+- sørge for samarbeid på tvers av sektorar og samordne tenestene sine
+- ha oversikt over behovet for ordinære og tilpassa bustader for vanskelegstilte på bustadmarknaden og bruke oversikta som grunnlag for arbeidet med planstrategien
+- fastsette overordna mål og strategiar for det bustadsosiale arbeidet i kommuneplanen
+- gi individuelt tilpassa bistand til vanskelegstilte på bustadmarknaden
+- gjere enkeltvedtak om å gi eller avslå bistand når nokon ber om det, og legge til rette for brukarmedverknad
+
+### Sentrale kjelder og nyttige ressursar
+
+### Videoinnføring
+
+I dette opptaket frå 3. mai 2023 gir Kommunal- og distriktsdepartementet og Husbanken ei innføring i lova om ansvaret til kommunene på det bustadsosiale feltet.
+
+Sist oppdatert: 29.11.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/) av norges-lover-bot.*
@@ -37,3 +49,4 @@ Sist oppdatert: 12.11.2026
 
 - **2026-10-07** Første gang hentet
 - **2026-11-15** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)

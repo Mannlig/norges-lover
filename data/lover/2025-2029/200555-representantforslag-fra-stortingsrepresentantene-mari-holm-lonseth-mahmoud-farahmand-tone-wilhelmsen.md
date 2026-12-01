@@ -1,4 +1,4 @@
-<!-- innholds-hash: 23c13bf7aecbe10f9785dda6417597f2b2ed6f673a1dda424cef2f25f66f38a4 -->
+<!-- innholds-hash: 1c6a793d49aa9376aab7981224e086b2d646ea5cf507e9548f1fc4d738bd1006 -->
 
 # Representantforslag fra stortingsrepresentantene Mari Holm Lønseth, Mahmoud Farahmand, Tone Wilhelmsen Trøen og Margret Hagerup om å beskytte ofrene for vold i nære relasjoner
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T15:18:29Z
+- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200555
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -114,7 +114,27 @@
   },
   "korttittel": "Representantforslag om å beskytte ofrene for vold i nære relasjoner",
   "sak_fremmet_id": 200555,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Storbukås",
+      "foedselsdato": "/Date(265759200000+0200)/",
+      "fornavn": "Stian",
+      "id": "STISTO",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "VA",
+        "navn": "Vest-Agder"
+      },
+      "parti": {
+        "id": "FrP",
+        "navn": "Fremskrittspartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795647600000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Mari Holm Lønseth, Mahmoud Farahmand, Tone Wilhelmsen Trøen og Margret Hagerup om å beskytte ofrene for vold i nære relasjoner",
@@ -128,3 +148,4 @@
 
 - **2026-11-25** Første gang hentet
 - **2026-11-26** Innhold endret (se git-historikk for diff)
+- **2026-12-01** Innhold endret (se git-historikk for diff)
