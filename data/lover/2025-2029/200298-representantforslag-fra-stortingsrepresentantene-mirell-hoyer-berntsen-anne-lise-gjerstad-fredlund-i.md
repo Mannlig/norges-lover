@@ -1,4 +1,4 @@
-<!-- innholds-hash: f8391cef29dee6d1bcb056440e390b2d6b6b4c1c9eca42b5635808f6464479a5 -->
+<!-- innholds-hash: 964f980d7117a2057858419d3364100e40b948b2348b455cacd9650ec0ae09e0 -->
 
 # Representantforslag fra stortingsrepresentantene Mirell Høyer-Berntsen, Anne Lise Gjerstad Fredlund, Ingrid Fiskaa og Sunniva Holmås Eidsvoll om å bekjempe voldelige og ekstremistiske digitale nettverk rettet mot barn og unge
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200298
 - **Type:** 2
 - **Korttittel:** Representantforslag om å bekjempe voldelige og ekstremistiske digitale nettverk rettet mot barn og unge
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:283 S (2025-2026), Innst. 74 S (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200298
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [],
   "forslagstiller_liste": [
@@ -136,7 +136,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Mirell Høyer-Berntsen, Anne Lise Gjerstad Fredlund, Ingrid Fiskaa og Sunniva Holmås Eidsvoll om å bekjempe voldelige og ekstremistiske digitale nettverk rettet mot barn og unge",
   "type": 2
 }
@@ -170,3 +170,4 @@
 - **2026-05-23** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

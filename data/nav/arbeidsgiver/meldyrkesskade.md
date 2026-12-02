@@ -1,11 +1,11 @@
-<!-- innholds-hash: 81a08c0599793d5470d72b735b0232261cf9917131c08cdc60dc34075a66dfb4 -->
+<!-- innholds-hash: 6689eeee3ff71f5f1773fead4623d006507a790b1e6a6d244a6f443d84aa5982 -->
 
 # Meld yrkesskade eller yrkessykdom - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/arbeidsgiver/meldyrkesskade
-- **Sist oppdatert i arkivet:** 2026-11-10T03:52:39Z
+- **Sist oppdatert i arkivet:** 2026-12-02T03:17:45Z
 
 ## Innhold
 
@@ -59,7 +59,7 @@ Du som har meldeplikt for virksomheten din, må bruke [digital skademelding](htt
 
 Hvis virksomheten din fortsatt benytter papirskjemaer og postforsendelse for å melde yrkesskader til Nav, må virksomheten omstille seg og gå over til en av disse løsningene for riktig rapportering innen 01.01.2026:
 
-- Ved å benytte seg av vår digitale skademeldingsdialog på [nav.no](https://www.nav.no/start/melding-om-yrkesskade-eller-yrkessykdom). Til denne må innmelderen ha Bank ID for å logge seg på, og må ha tildelte Altinn rettigheter for å representere virksomheten. Hvis du mangler rettighetene, vil du ikke ha valg for virksomheten din i menyen. [Les mer om Altinn-rettigheter.](https://www.nav.no/arbeidsgiver/meldyrkesskade#altinnrettigheter)
+- Ved å benytte seg av vår digitale skademeldingsdialog på [nav.no](https://www.nav.no/start/melding-om-yrkesskade-eller-yrkessykdom). Til denne må innmelderen ha Bank ID for å logge seg på, og må ha tildelte Altinn rettigheter for å representere virksomheten. Hvis du mangler rettighetene, vil du ikke ha valg for virksomheten din i menyen. [Les mer om Altinn-rettigheter.](https://www.nav.no/arbeidsgiver/meldyrkesskade#altinn-3-rettigheter)
 - Ved å tilpasse internt avvikssystem for system-til-system innmelding av skademeldinger til Nav. Les mer om [API-dokumentasjon for innmelding av yrkessykdom og skade](https://navikt.github.io/yrkesskade/).
 
 Den nye løsningen støtter innmelding for alle persongrupper som arbeidstaker, elev, lærling eller arbeidstaker i sjøfart og petroleum med flere.
@@ -94,7 +94,7 @@ Disse tilgangspakkene inneholder "Skademelding til Nav ved arbeidsulykke eller y
 - Regnskapsfører med signeringsrett
 - Regnskapsfører lønn
 
-Du finner informasjon på Altinn om [fullmakt til enkelttjenester](https://info.altinn.no/hjelp/ny-tilgangsstyring/steg-for-steg-guider/gi-fullmakt-til-enkelttjenester/). Du kan også ringe Altinn brukerservice 75 00 60 00.
+Du finner informasjon på Altinn om [fullmakt til enkelttjenester](https://info.altinn.no/hjelp/tilgang-og-fullmakt/#gi-eller-be-om-fullmakt-til-enkelttjenester). Du kan også ringe Altinn brukerservice 75 00 60 00.
 
 #### Personopplysninger
 
@@ -114,7 +114,7 @@ Når du har sendt skjemaet, kan du laste ned en kopi av skademeldingen. Den kan 
 
 [Meldeplikt (lovdata.no)](https://lovdata.no/nav/folketrygdloven/kap13/%C2%A713-14)
 
-Oppdatert 14.09.2026
+Oppdatert 10.11.2026
 
 Ring oss på 55 55 33 36
 
@@ -141,3 +141,4 @@ Alltid åpen
 - **2026-10-08** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-10** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

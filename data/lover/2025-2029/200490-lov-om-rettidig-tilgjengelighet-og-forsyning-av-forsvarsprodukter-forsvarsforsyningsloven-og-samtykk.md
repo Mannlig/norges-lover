@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3e19fb149e8bda2c65140dd781920147b9a7725b1e273ae2bfe45f679005d9ef -->
+<!-- innholds-hash: 2986b222ea3a276057e7a20188ba63d306fcb240ae82449a96f7142227338494 -->
 
 # Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 229/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2025/2643 om opprettelse av programmet for europeisk forsvarsindustri og en tiltaksramme for å sikre rettidig tilgjengelighet og forsyning av forsvarsprodukter («EDIP-forordningen»)
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Samtykke til godkjenning av EØS-komiteens beslutning nr. 229/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2025/2643 om opprettelse av programmet for europeisk forsvarsindustri og en tiltaksramme for å sikre rettidig tilgjengelighet og forsyni
 - **Status:** 2
-- **Henvisning:** Prop. 6 LS (2026–2027)
+- **Henvisning:** Prop. 6 LS (2026–2027), Innst. 84 S (2026-2027)
 - **Komité:** Utenriks- og forsvarskomiteen
 - **Emner:** Forsvarsmateriell, Eu/eøs
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-16T17:09:40Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200490
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -42,10 +42,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 6 LS (2026–2027)",
+  "henvisning": "Prop. 6 LS (2026–2027), Innst. 84 S (2026-2027)",
   "id": 200490,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17646,
+  "innstilling_kode": 1,
   "komite": {
     "id": "UFK",
     "navn": "Utenriks- og forsvarskomiteen"
@@ -73,7 +73,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1793660400000+0100)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 229/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2025/2643 om opprettelse av programmet for europeisk forsvarsindustri og en tiltaksramme for å sikre rettidig tilgjengelighet og forsyning av forsvarsprodukter («EDIP-forordningen»)",
   "type": 2
@@ -88,3 +88,4 @@
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-09** Innhold endret (se git-historikk for diff)
 - **2026-11-16** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

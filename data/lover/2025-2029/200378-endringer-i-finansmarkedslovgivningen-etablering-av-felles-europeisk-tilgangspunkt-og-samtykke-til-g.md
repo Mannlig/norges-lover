@@ -1,4 +1,4 @@
-<!-- innholds-hash: d5dd4b8785a2cbe8f78f8219b0cf0163d08794249972e28d5bdea24aa3b269cd -->
+<!-- innholds-hash: 767b2288cafb3ec1b8b925d857c5b341701411cb28ff826a945376d148cce542 -->
 
 # Endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 303/2025, 304/2025 og 305/2025
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 303/2025, 304/2025 og 305/2025 (L-delen)
 - **Status:** 2
-- **Henvisning:** Prop. 107 LS (2025–2026)
+- **Henvisning:** Prop. 107 LS (2025–2026), Innst. 81 L (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-13T09:41:55Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200378
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 1,
   "emne_liste": [],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 107 LS (2025–2026)",
+  "henvisning": "Prop. 107 LS (2025–2026), Innst. 81 L (2026-2027)",
   "id": 200378,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17641,
+  "innstilling_kode": 2,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -58,7 +58,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1790719200000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 303/2025, 304/2025 og 305/2025",
   "type": 3
@@ -72,3 +72,4 @@
 - **2026-06-19** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

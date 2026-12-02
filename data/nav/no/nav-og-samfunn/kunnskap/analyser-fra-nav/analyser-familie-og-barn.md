@@ -1,19 +1,23 @@
-<!-- innholds-hash: 189275deea5072cbf7ce40a292e25b0a21d91735b38aaefb7c2c0e9c165777e8 -->
+<!-- innholds-hash: 0e24cdd92b12b003299fca77c2c67b840cd055a4de7962eb84c8e4b89b69a3b8 -->
 
 # Analyser - familie og barn - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/analyser-familie-og-barn
-- **Sist oppdatert i arkivet:** 2026-10-08T12:54:17Z
+- **Sist oppdatert i arkivet:** 2026-12-02T03:39:47Z
 
 ## Innhold
 
-Publisert 22.05.2012 | Oppdatert 05.03.2025
+Publisert 22.05.2012 | Oppdatert 23.11.2026
 
 ## Analyser - familie og barn
 
 Her finner du analyser innenfor temaet familie og barn, for eksempel om foreldrepermisjon, kontantstøtte og barnebidrag.
+
+#### 2026
+
+- [Et spørsmål om tid og penger : Foreldres valg av 80 og 100 prosent uttaksgrad på foreldrepenger](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2026/et-sporsmal-om-tid-og-penger-foreldres-valg-av-80-og-100-prosent-uttaksgrad-pa-foreldrepenger) (Arbeid og velferd nr. 3-2026)
 
 #### 2025
 
@@ -112,3 +116,4 @@ Her finner du analyser innenfor temaet familie og barn, for eksempel om foreldre
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-02** Innhold endret (se git-historikk for diff)

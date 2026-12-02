@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1edaf4741d6b7c405b836160be104239796c1aadeeed97a928041703491eafe5 -->
+<!-- innholds-hash: 937bb5f8c097b75e7885c11a13cf03d738cc930a047dfbeeb4f10faf5c2302fb -->
 
 # Representantforslag fra stortingsrepresentantene Jon Engen-Helgheim, Finn Krokeide, Stian Storbukås, Mats Henriksen og Anette Carnarius Elseth om å forby koranskoler med overnatting og innføre nytt straffebud mot negativ sosial kontroll
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om å forby koranskoler med overnatting og innføre nytt straffebud mot negativ sosial kontroll
 - **Status:** 2
-- **Henvisning:** Dokument 8:7 S (2026–2027)
+- **Henvisning:** Dokument 8:7 S (2026–2027), Innst. 90 S (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** Trossamfunn
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-19T11:00:32Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200425
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -131,10 +131,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:7 S (2026–2027)",
+  "henvisning": "Dokument 8:7 S (2026–2027), Innst. 90 S (2026-2027)",
   "id": 200425,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17639,
+  "innstilling_kode": 1,
   "komite": {
     "id": "JUSTIS",
     "navn": "Justiskomiteen"
@@ -162,7 +162,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791237600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Jon Engen-Helgheim, Finn Krokeide, Stian Storbukås, Mats Henriksen og Anette Carnarius Elseth om å forby koranskoler med overnatting og innføre nytt straffebud mot negativ sosial kontroll",
   "type": 2
@@ -177,3 +177,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-13** Innhold endret (se git-historikk for diff)
 - **2026-10-19** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

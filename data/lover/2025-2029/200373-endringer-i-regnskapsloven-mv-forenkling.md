@@ -1,4 +1,4 @@
-<!-- innholds-hash: 13caadaa322f879965104ddeb7fedd62fbe986601ae61626cd290c1467ec9035 -->
+<!-- innholds-hash: aa55ea85abcaced7f59e661fdaec00e5c99a5828e3c625082f16bde9f484393c -->
 
 # Endringer i regnskapsloven mv. (forenkling)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200373
 - **Type:** 3
 - **Korttittel:** Endringer i regnskapsloven mv. (forenkling)
-- **Status:** 2
+- **Status:** 7
 - **Henvisning:** Prop. 106 L (2025–2026), Innst. 47 L (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Næringsliv, Eu/eøs
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-20T17:54:48Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200373
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -56,7 +56,7 @@
     {
       "doedsdato": null,
       "etternavn": "Grande",
-      "foedselsdato": "/Date(162518400000+0100)/",
+      "foedselsdato": "/Date(162514800000+0100)/",
       "fornavn": "Hilde",
       "id": "HILGRA",
       "kjoenn": 1,
@@ -74,7 +74,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1794870000000+0100)/",
-  "status": 2,
+  "status": 7,
   "tittel": "Endringer i regnskapsloven mv. (forenkling)",
   "type": 3
 }
@@ -89,3 +89,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

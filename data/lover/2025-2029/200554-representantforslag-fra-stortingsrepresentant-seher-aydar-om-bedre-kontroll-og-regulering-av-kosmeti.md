@@ -1,4 +1,4 @@
-<!-- innholds-hash: 245cd5ef39bfcf542c512a14670b28eff9aeca584e817fb9274976ab5bb7a730 -->
+<!-- innholds-hash: 31e9b6c4bf5cad6069824c1a89c92f1d9166d994d63508a76dc99c7d61f3d7f7 -->
 
 # Representantforslag fra stortingsrepresentant Seher Aydar om bedre kontroll og regulering av kosmetiske klinikker
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T15:18:29Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200554
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -57,7 +57,27 @@
   },
   "korttittel": "Representantforslag om bedre kontroll og regulering av kosmetiske klinikker",
   "sak_fremmet_id": 200554,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Eikeland",
+      "foedselsdato": "/Date(965772000000+0200)/",
+      "fornavn": "Julia",
+      "id": "JULEIK",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ro",
+        "navn": "Rogaland"
+      },
+      "parti": {
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1795647600000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentant Seher Aydar om bedre kontroll og regulering av kosmetiske klinikker",
@@ -71,3 +91,4 @@
 
 - **2026-11-24** Første gang hentet
 - **2026-11-26** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

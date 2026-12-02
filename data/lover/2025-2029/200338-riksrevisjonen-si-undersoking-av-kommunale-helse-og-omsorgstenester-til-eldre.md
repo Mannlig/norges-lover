@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9dd99f09df658b207d1d9cb52318b47a198831337a65ca2dfcdb7ce805051d14 -->
+<!-- innholds-hash: 8bbc63de88d44f2203229345af058e0964a2a3063dcdae5de424c89e35e540c1 -->
 
 # Riksrevisjonen si undersøking av kommunale helse- og omsorgstenester til eldre
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200338
 - **Type:** 2
 - **Korttittel:** Riksrevisjonen si undersøking av kommunale helse- og omsorgstenester til eldre
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 3:16 (2025-2026), Innst. 54 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T21:46:25Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200338
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -59,7 +59,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1794870000000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Riksrevisjonen si undersøking av kommunale helse- og omsorgstenester til eldre",
   "type": 2
 }
@@ -107,3 +107,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

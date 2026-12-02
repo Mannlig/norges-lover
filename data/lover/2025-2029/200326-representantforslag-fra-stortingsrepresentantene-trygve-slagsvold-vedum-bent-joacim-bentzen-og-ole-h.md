@@ -1,4 +1,4 @@
-<!-- innholds-hash: c9476bcc85aceb1569a191257dc5db6ee48f82f8e04cea76430a2dc7e6342d17 -->
+<!-- innholds-hash: 5fb13a6b485b0170aa1a307fbe19e377dc632c9553e66c0abf1eb5aa196b2191 -->
 
 # Representantforslag fra stortingsrepresentantene Trygve Slagsvold Vedum, Bent-Joacim Bentzen og Ole Herman Sveian om å sikre videre drift av gasskraftverket i Hammerfest
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200326
 - **Type:** 2
 - **Korttittel:** Representantforslag om å sikre videre drift av gasskraftverket i Hammerfest
-- **Status:** 2
+- **Status:** 7
 - **Henvisning:** Dokument 8:296 S (2025-2026), Innst. 71 S (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200326
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [],
   "forslagstiller_liste": [
@@ -117,7 +117,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 7,
   "tittel": "Representantforslag fra stortingsrepresentantene Trygve Slagsvold Vedum, Bent-Joacim Bentzen og Ole Herman Sveian om å sikre videre drift av gasskraftverket i Hammerfest",
   "type": 2
 }
@@ -138,3 +138,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 20378f8e4b3bf5cb11fb3c7e44f823c8d78b630ba7474017c4306b9cdc4e91e9 -->
+<!-- innholds-hash: 19f3f87840b7396f6799a55c81a560445db732ce547ca23ab60862d98ff5eeb0 -->
 
 # Endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket) og samtykke til deltakelse i en beslutning i EØS-komiteen om innlemmelse i EØS-avtalen av forordning (EU) 2024/2809
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket) og samtykke til deltakelse i en beslutning i EØS-komiteen om innlemmelse i EØS-avtalen av forordning (EU) 2024/2809 (L-delen)
 - **Status:** 2
-- **Henvisning:** Prop. 104 LS (2025–2026)
+- **Henvisning:** Prop. 104 LS (2025–2026), Innst. 79 L (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:08:37Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200376
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 1,
   "emne_liste": [],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 104 LS (2025–2026)",
+  "henvisning": "Prop. 104 LS (2025–2026), Innst. 79 L (2026-2027)",
   "id": 200376,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17650,
+  "innstilling_kode": 2,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -58,7 +58,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1790719200000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket) og samtykke til deltakelse i en beslutning i EØS-komiteen om innlemmelse i EØS-avtalen av forordning (EU) 2024/2809",
   "type": 3
@@ -72,3 +72,4 @@
 - **2026-06-19** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

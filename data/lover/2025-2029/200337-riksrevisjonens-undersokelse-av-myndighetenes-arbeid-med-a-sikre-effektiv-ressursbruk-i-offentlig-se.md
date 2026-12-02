@@ -1,4 +1,4 @@
-<!-- innholds-hash: 55baf431e2ea99ecf77f836cf5f237ce45e981058ef9be376dade3d283d916e2 -->
+<!-- innholds-hash: c3ac0990659e60c1f33f8c836068fc5541288fad3ee071a736c4ae252853be52 -->
 
 # Riksrevisjonens undersøkelse av myndighetenes arbeid med å sikre effektiv ressursbruk i offentlig sektor
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200337
 - **Type:** 2
 - **Korttittel:** Riksrevisjonens undersøkelse av myndighetenes arbeid med å sikre effektiv ressursbruk i offentlig sektor
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 3:15 (2025-2026), Innst. 53 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T21:46:25Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200337
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -59,7 +59,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1794870000000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Riksrevisjonens undersøkelse av myndighetenes arbeid med å sikre effektiv ressursbruk i offentlig sektor",
   "type": 2
 }
@@ -259,3 +259,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

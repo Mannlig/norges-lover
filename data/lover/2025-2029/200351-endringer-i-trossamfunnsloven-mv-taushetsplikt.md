@@ -1,4 +1,4 @@
-<!-- innholds-hash: d9dcf60b5bde6cd77997ca9269fb79be282f2e1678303a73c619396a1fd65093 -->
+<!-- innholds-hash: d7a7ffa47774808e4af5adb5872397db9d49747b53ef2282d99c48822413a6b5 -->
 
 # Endringer i trossamfunnsloven mv. (taushetsplikt)
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringer i trossamfunnsloven mv. (taushetsplikt)
 - **Status:** 2
-- **Henvisning:** Prop. 102 L (2025–2026)
+- **Henvisning:** Prop. 102 L (2025–2026), Innst. 96 L (2026-2027)
 - **Komité:** Familie- og kulturkomiteen
 - **Emner:** Den norske kirke, Trossamfunn
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-20T17:54:48Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200351
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -42,10 +42,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 102 L (2025–2026)",
+  "henvisning": "Prop. 102 L (2025–2026), Innst. 96 L (2026-2027)",
   "id": 200351,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17653,
+  "innstilling_kode": 2,
   "komite": {
     "id": "FAMKULT",
     "navn": "Familie- og kulturkomiteen"
@@ -73,7 +73,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1781474400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Endringer i trossamfunnsloven mv. (taushetsplikt)",
   "type": 3
@@ -261,3 +261,4 @@
 - **2026-08-02** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

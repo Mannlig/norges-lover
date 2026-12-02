@@ -1,4 +1,4 @@
-<!-- innholds-hash: ea5752d31e967b96a6439475a78d72b89c39142806a8eaa440110fa21c6435b2 -->
+<!-- innholds-hash: 3363952efb0432c2ac859da48dc40d290777325910855ade07510ec9abc9f74c -->
 
 # Representantforslag fra stortingsrepresentantene Erlend Wiborg, Helge André Njåstad, Rune Midtun, Bjørn Larsen og Liv Gustavsen om tiltak for å motarbeide tvangsekteskap og kjønnslemlestelser
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200454
 - **Type:** 2
 - **Korttittel:** Representantforslag om tiltak for å motarbeide tvangsekteskap og kjønnslemlestelser
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:14 S (2026–2027), Innst. 72 S (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** Barn, Ungdommer, Menneskerettigheter
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-25T09:27:40Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200454
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -177,7 +177,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Erlend Wiborg, Helge André Njåstad, Rune Midtun, Bjørn Larsen og Liv Gustavsen om tiltak for å motarbeide tvangsekteskap og kjønnslemlestelser",
   "type": 2
 }
@@ -192,3 +192,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
 - **2026-11-25** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

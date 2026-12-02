@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9986d687ab9f542decc29dbf90473dd1c1974ba423066352862c3fdb2df98508 -->
+<!-- innholds-hash: a4c61b8d89cd0153011b3195009721adbe5c6a7b75785a0f2265383e9ce04074 -->
 
 # Petroleumsskattelovgivningen – teknisk revisjon
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Petroleumsskattelovgivningen – teknisk revisjon (L-delen)
 - **Status:** 2
-- **Henvisning:** Prop. 3 LS (2026–2027)
+- **Henvisning:** Prop. 3 LS (2026–2027), Innst. 86 L (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-20T17:35:40Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200473
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 1,
   "emne_liste": [],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 3 LS (2026–2027)",
+  "henvisning": "Prop. 3 LS (2026–2027), Innst. 86 L (2026-2027)",
   "id": 200473,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17651,
+  "innstilling_kode": 2,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -58,7 +58,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1792447200000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Petroleumsskattelovgivningen – teknisk revisjon",
   "type": 3
@@ -72,3 +72,4 @@
 - **2026-10-16** Første gang hentet
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

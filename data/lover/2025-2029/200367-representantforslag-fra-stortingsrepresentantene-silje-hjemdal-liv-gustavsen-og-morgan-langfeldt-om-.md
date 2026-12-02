@@ -1,4 +1,4 @@
-<!-- innholds-hash: a040ae37fb358ca4a5e791b56adfe21990fef390fa368932fc07a9c9423c25f1 -->
+<!-- innholds-hash: b3c3d6fce390cfc4919c59468ee4dc565dfda53c7a4847092669eb057f833a6d -->
 
 # Representantforslag fra stortingsrepresentantene Silje Hjemdal, Liv Gustavsen og Morgan Langfeldt om å tillate digitale lotterier for frivillige organisasjoner og idrettslag
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om å tillate digitale lotterier for frivillige organisasjoner og idrettslag
 - **Status:** 2
-- **Henvisning:** Dokument 8:316 S (2025–2026)
+- **Henvisning:** Dokument 8:316 S (2025–2026), Innst. 94 S (2026-2027)
 - **Komité:** Familie- og kulturkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:08:37Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200367
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -85,10 +85,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:316 S (2025–2026)",
+  "henvisning": "Dokument 8:316 S (2025–2026), Innst. 94 S (2026-2027)",
   "id": 200367,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17643,
+  "innstilling_kode": 1,
   "komite": {
     "id": "FAMKULT",
     "navn": "Familie- og kulturkomiteen"
@@ -116,7 +116,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1790719200000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Silje Hjemdal, Liv Gustavsen og Morgan Langfeldt om å tillate digitale lotterier for frivillige organisasjoner og idrettslag",
   "type": 2
@@ -130,3 +130,4 @@
 - **2026-06-19** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

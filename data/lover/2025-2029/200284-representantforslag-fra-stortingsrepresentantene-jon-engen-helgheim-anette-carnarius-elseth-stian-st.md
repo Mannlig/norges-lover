@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3ba6f1bbf96c060ad9623c65eba65f01e78daf936525e910a9cddf0fa3663328 -->
+<!-- innholds-hash: eade317ad08e83c9e1ebdfaee66277a1a78082f86bb1d7b162fc90d329eb8050 -->
 
 # Representantforslag fra stortingsrepresentantene Jon Engen-Helgheim, Anette Carnarius Elseth, Stian Storbukås og Finn Krokeide om hastetiltak for å sette politiet bedre i stand til å trygge samfunnet i en usikker tid
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200284
 - **Type:** 2
 - **Korttittel:** Representantforslag om hastetiltak for å sette politiet bedre i stand til å trygge samfunnet i en usikker tid
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:278 S (2025-2026), Innst. 75 S (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200284
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [],
   "forslagstiller_liste": [
@@ -136,7 +136,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Jon Engen-Helgheim, Anette Carnarius Elseth, Stian Storbukås og Finn Krokeide om hastetiltak for å sette politiet bedre i stand til å trygge samfunnet i en usikker tid",
   "type": 2
 }
@@ -149,3 +149,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

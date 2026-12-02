@@ -1,15 +1,15 @@
-<!-- innholds-hash: 4002a86ecf515578a37e7bbb200af05baa9b9f7bb807888bf2ea44e99a77699a -->
+<!-- innholds-hash: b09b4b46221391c52eaf3fd6de25feb972242e6e8f46d2b252aa51b401c9f768 -->
 
 # Analyser - andre temaer - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/analyser-andre-temaer
-- **Sist oppdatert i arkivet:** 2026-11-10T04:13:04Z
+- **Sist oppdatert i arkivet:** 2026-12-02T03:38:21Z
 
 ## Innhold
 
-Publisert 20.01.2019 | Oppdatert 13.04.2026
+Publisert 20.01.2019 | Oppdatert 01.12.2026
 
 ## Analyser - andre temaer
 
@@ -60,10 +60,12 @@ Her finner du analyser om overordnede utviklingstrekk på arbeids- og velferdsom
 
 #### Brukerundersøkelser
 
-- [Nav personbrukerundersøkelse 2025 (pdf)](https://www.nav.no/_/attachment/download/55af0b22-5fea-46a9-b7db-dd43fc2d2b98:532fac825599b23699c046510502bde37c676eca/Navs%20personbrukerunders%C3%B8kelsen%202025%20korr.pdf)[(nettversjon)](https://data.nav.no/fortelling/personbrukerundersokelsen2025/)
+- [Navs personbrukerundersøkelse 2026 (pdf](https://www.nav.no/_/attachment/inline/b3bedb4a-9ff5-44fd-933d-c12749664258:b72ea3dda37643cb6901b850a2751ac9ed193d09/Navs%20personbrukerunders%C3%B8kelse%202026.pdf)) [(nettversjon)](https://data.nav.no/fortelling/personbrukerundersokelsen2026/)
+- [Navs arbeidsgiverundersøkelse 2026 (pdf)](https://www.nav.no/_/attachment/inline/1dd92a8e-5a41-4b63-81b6-1f1be217f1a2:6aeadd11dc063f414a320f85ae52e025f72ce853/Nav%20Arbeidsgiverunders%C3%B8kelsen%202026%20web.pdf)[(nettversjon)](https://data.nav.no/fortelling/arbeidsgiverundersokelsen2026/)
+- [Navs personbrukerundersøkelse 2025 (pdf)](https://www.nav.no/_/attachment/download/55af0b22-5fea-46a9-b7db-dd43fc2d2b98:532fac825599b23699c046510502bde37c676eca/Navs%20personbrukerunders%C3%B8kelsen%202025%20korr.pdf)[(nettversjon)](https://data.nav.no/fortelling/personbrukerundersokelsen2025/)
 - [Navs arbeidsgiverundersøkelse 2025](https://www.nav.no/_/attachment/download/9b02cdd1-a398-4b40-a83f-bedb82bf62b9:c1c6ad5050570b84159d6bcf9e88d97d45b7c8c0/Arbeidsgiverunders%C3%B8kelsen%202025.pdf)
 - [Navs personbrukerundersøkelse 2024](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/relatert-informasjon/personbrukerundersokelsen-2024)
-- [Navs arbeidsgiverundersøkelse 2024](https://www.nav.no/_/error/404?message=Not+Found.+1q2rohiksk983qrkkl39j6vtdd)
+- [Navs arbeidsgiverundersøkelse 2024](https://www.nav.no/_/error/404?message=Not+Found.+7jdr99ccm59d09revqbkkeprjr)
 - [NAVs personbrukerundersøkelse 2023 (pptx)](https://www.nav.no/_/attachment/download/b209f15d-8f67-42e5-b028-73591649cbdb:7e2876e8c26728cb053ab028b920068e46c66435/NAVs%20personbrukerunders%C3%B8kelse%202023.pptx)
 - [Navs arbeidsgiverundersøkelse 2023 (pdf)](https://www.nav.no/_/attachment/download/e345588e-dde6-4284-9f36-353cb9fc3a0d:e39ae7598c674bdec120bf8c4a9884107c4ddf78/arbeidsgiverunders%C3%B8kelsen_2023.pdf)
 - [NAVs personbrukerundersøkelse 2022 (pdf)](https://www.nav.no/_/attachment/download/29802e58-8fb2-46f1-a59c-d3a782cb9595:6f49cf5877b6c45ed70a8ea88c1e3a57271fd1cf/NAV%20Personbrukerunders%C3%B8kelsen%202022.pdf)
@@ -144,3 +146,4 @@ Her finner du analyser om overordnede utviklingstrekk på arbeids- og velferdsom
 - **2026-10-08** Innhold endret (se git-historikk for diff)
 - **2026-10-17** Innhold endret (se git-historikk for diff)
 - **2026-11-10** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

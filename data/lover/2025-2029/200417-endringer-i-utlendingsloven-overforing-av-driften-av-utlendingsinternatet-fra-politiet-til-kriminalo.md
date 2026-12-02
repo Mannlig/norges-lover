@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2c49269af64bf5ff984ef137eebab6962e9d5f4a7db4592a21df4ce1a59f39cc -->
+<!-- innholds-hash: fe592cc7a385c60f1482559aac3dc54db78accc9735fa984a2ddca2ccd9de15d -->
 
 # Endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)
 - **Status:** 2
-- **Henvisning:** Prop. 2 L (2026–2027)
+- **Henvisning:** Prop. 2 L (2026–2027), Innst. 88 L (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** Kriminalomsorg, Innvandrere, Politi og påtalemyndighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-20T12:13:16Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200417
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -49,10 +49,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 2 L (2026–2027)",
+  "henvisning": "Prop. 2 L (2026–2027), Innst. 88 L (2026-2027)",
   "id": 200417,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17652,
+  "innstilling_kode": 2,
   "komite": {
     "id": "JUSTIS",
     "navn": "Justiskomiteen"
@@ -80,7 +80,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791237600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)",
   "type": 3
@@ -96,3 +96,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-21** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5b742d537a533bd501789769d3a27352abbb733692f7fcfe576dc347893f4b13 -->
+<!-- innholds-hash: ceff2aede5da60239d0677d7ec9a34a34922d34368a35d4d4ab858c4e47c1f9e -->
 
 # Forelegg for Stortinget av overenskomster inngått med fremmede stater eller internasjonale organisasjoner i 2023
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Forelegg for Stortinget av overenskomster inngått med fremmede stater eller internasjonale organisasjoner i 2023
 - **Status:** 2
-- **Henvisning:** None
+- **Henvisning:** Innst. 87 S (2026-2027)
 - **Komité:** Utenriks- og forsvarskomiteen
 - **Emner:** Internasjonalt samarbeid, Traktater
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-16T17:09:40Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200459
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -24,7 +24,7 @@
 ```json
 {
   "behandlet_sesjon_id": null,
-  "dokumentgruppe": 0,
+  "dokumentgruppe": 7,
   "emne_liste": [
     {
       "er_hovedemne": false,
@@ -42,10 +42,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": null,
+  "henvisning": "Innst. 87 S (2026-2027)",
   "id": 200459,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17645,
+  "innstilling_kode": 1,
   "komite": {
     "id": "UFK",
     "navn": "Utenriks- og forsvarskomiteen"
@@ -73,7 +73,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Forelegg for Stortinget av overenskomster inngått med fremmede stater eller internasjonale organisasjoner i 2023",
   "type": 2
@@ -87,3 +87,4 @@
 - **2026-10-09** Første gang hentet
 - **2026-11-11** Innhold endret (se git-historikk for diff)
 - **2026-11-16** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

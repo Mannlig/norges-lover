@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1cf400fa05c909f574b11288f4f2ed8654cfaab5f2204b8824068662f35f74a5 -->
+<!-- innholds-hash: 8e163075b113454ed2f39afb5b59aa475c19194c285bb4ddc0f3795426c32e07 -->
 
 # Representantforslag fra stortingsrepresentantene Tone Wilhelmsen Trøen, Mahmoud Farahmand og Mari Holm Lønseth om å stoppe internettrelaterte overgrep mot barn
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200303
 - **Type:** 2
 - **Korttittel:** Representantforslag om å stoppe internettrelaterte overgrep mot barn
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:286 S (2025-2026), Innst. 73 S (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-30T20:32:51Z
+- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200303
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [],
   "forslagstiller_liste": [
@@ -117,7 +117,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Tone Wilhelmsen Trøen, Mahmoud Farahmand og Mari Holm Lønseth om å stoppe internettrelaterte overgrep mot barn",
   "type": 2
 }
@@ -153,3 +153,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-11-30** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

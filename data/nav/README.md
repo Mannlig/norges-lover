@@ -2,7 +2,7 @@
 
 Stønader, ytelser, satser og grunnbeløp fra NAV.
 
-**Antall dokumenter:** 12153
+**Antall dokumenter:** 12154
 
 ## Innhold
 
@@ -381,6 +381,7 @@ Stønader, ytelser, satser og grunnbeløp fra NAV.
 ### Aa Registeret
 
 - [Se dine arbeidsforhold i Aa-registeret - nav.no](aa-registeret/arbeidsforhold.md)
+- [Innsyn i Aa-registeret for arbeidstaker](aa-registeret/innsyn.md)
 
 ### Aap
 
