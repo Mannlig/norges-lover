@@ -1,0 +1,31 @@
+<!-- innholds-hash: 5200d89c3b3a774175ae9cad8647e5ac06192a7a41cd8b10de70330f5748b38e -->
+
+# Sykmeldte med psykiske symptomer og plager : Hvor stor er risikoen for varig frafall fra arbeidslivet? - nav.no
+
+## Kildeinformasjon
+
+- **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2026/sykmeldte-med-psykiske-symptomer-og-plager-hvor-stor-er-risikoen-for-varig-frafall-fra-arbeidslivet
+- **Sist oppdatert i arkivet:** 2026-12-02T15:18:36Z
+
+## Innhold
+
+Publisert 23.11.2026
+
+## Sykmeldte med psykiske symptomer og plager : Hvor stor er risikoen for varig frafall fra arbeidslivet?
+
+Arbeid og velferd nr.2026-3
+
+Av Jon Petter Nossen
+
+Halvparten av økningen i legemeldt sykefravær fra 2019 til 2025 kan tilskrives økt sykefravær med psykiske diagnoser, og særlig to diagnoser under psykiske symptomer og plager. For å belyse denne typen sykefravær, tar artikkelen utgangspunkt i personer som i 2016 var sykmeldt i mer enn 14 dager med en psykisk diagnose. Disse følges fram til utgangen av 2025. Senere utfall som undersøkes er arbeidsdeltakelse, mottak av AAP og uføretrygd, samt død. Vi finner at median varighet av sykefraværet er mer enn dobbelt så lang ved diagnoser innen psykiske sykdomsdiagnoser som ved psykiske symptomer og plager. To år etter start av sykefraværet har 86 prosent av de sykmeldte med psykiske symptomer og plager fortsatt et arbeidsforhold uten å motta AAP eller uføretrygd. Tilsvarende andel for psykiske sykdomsdiagnoser er 72 prosent. Andelen fortsetter å synke etter dette, uten at forskjellene mellom diagnosene endres i særlig grad. Andelen som mottar AAP to år etter start på sykefraværet er nesten tre ganger så høy blant sykmeldte med psykiske sykdomsdiagnoser som blant dem med psykiske symptomer og plager. Ni år etter start på sykefraværet mottar 18 prosent av sykmeldte med psykiske sykdomsdiagnoser uføretrygd, mot 9 prosent blant dem med psykiske symptomer og plager. Andelen døde etter ni år er også gjennomgående høyere blant sykmeldte med psykiske sykdomsdiagnoser enn blant dem med psykiske symptomer og plager. En regresjonsanalyse med kontroll for viktige kjennetegn bekrefter i hovedsak disse funnene. Sykmeldte med psykiske symptomer og plager har relativt lav overgang til AAP og uføretrygd. Risikoen for slik overgang er på nivå med, eller litt lavere enn, blant sykmeldte med ikke-psykiske diagnoser samlet, og klart lavere enn blant sykmeldte med psykiske sykdomsdiagnoser. Overgangen til AAP og uføretrygd er imidlertid 2–3 ganger høyere blant sykmeldte med psykiske symptomer og plager enn blant arbeidstakere uten sykefravær over 14 dager. Det konkluderes med at dersom resultatene for 2016-kohorten kan legges til grunn, vil ikke økningen i antall sykmeldte med psykiske diagnoser siden 2019 medføre en like sterk økning i antall personer som begynner å motta AAP og uføretrygd.
+
+([Nettversjon](https://arbeidogvelferd.nav.no/article/2026/11/Sykmeldte-med-psykiske-symptomer-og-plager-Hvor-stor-er-risikoen-for-varig-frafall-fra-arbeidslivet-)) ([DOI](https://doi.org/10.60847/NAV.6743))
+
+Half of the increase in medically certified sickness absence from 2019 to 2025 can be attributed to mental health diagnoses—specifically, two diagnoses categorized under mental symptoms and complaints. To shed light on this type of sickness absence, the article focuses on individuals who, in 2016, were on medically certified sick leave for more than 14 days due to a mental health diagnosis. These individuals are tracked through the end of 2025. Subsequent outcomes examined include labour market participation, receipt of the work assessment allowance (AAP) and disability benefits, as well as death. We find that the median duration of sick leave is more than twice as long for cases involving diagnosed mental disorders compared to those involving mental symptoms and complaints. Two years after the start of the sick leave, 86 percent of those on sick leave due to mental symptoms and complaints remain in employment without receiving AAP or disability benefits. The corresponding figure for diagnosed mental disorders is 72 percent. The proportion continues to decline thereafter, with the differences between the diagnostic categories remaining largely unchanged. The proportion receiving AAP two years after the onset of sick leave is nearly three times higher among individuals with diagnosed mental disorders than among those with mental symptoms and complaints. Nine years after the onset of sick leave, 18 percent of those with diagnosed mental disorders are receiving disability benefits, compared to 9 percent of those with mental symptoms and complaints. The proportion of individuals who have died after nine years is also consistently higher among those with diagnosed mental disorders than among those with mental symptoms and complaints. A regression analysis, controlling for key characteristics, largely confirms these findings. Among individuals on sick leave due to mental symptoms and complaints, the risk of transition to the AAP or disability benefits is relatively low. The risk is comparable to—or slightly lower than—the average risk among individuals on sick leave for non-mental health diagnoses, and it is significantly lower than among those on sick leave for diagnosed mental disorders. However, the transition rate to AAP or disability benefits is 2–3 times higher for those on sick leave due to mental symptoms and complaints than it is for employees who did not experience a period of sick leave exceeding 14 days. It is concluded that, if the results for the 2016 cohort can be used as a basis, the increase in the number of individuals on sick leave with mental health diagnoses since 2019 will not lead to an equally sharp rise in the number of people who begin receiving AAP or disability benefits.
+
+---
+*Automatisk hentet fra [NAV](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2026/sykmeldte-med-psykiske-symptomer-og-plager-hvor-stor-er-risikoen-for-varig-frafall-fra-arbeidslivet) av norges-lover-bot.*
+
+## Endringshistorikk
+
+- **2026-12-02** Første gang hentet

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8527f41ef51c49dfc018398f63e4d715b9635438b0db7629e88120571853b350 -->
+<!-- innholds-hash: 95fc04aa1986eb40929009f6d353f074bb39ee67b7abc4d6530ab851ddd5ffdf -->
 
 # Statsbudsjett 2027
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 10 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Riksrevisjonen, Forsvar, Politi og påtalemyndighet, Sivilombudet, Menneskerettigheter, Utviklingssamarbeid, Samfunnssikkerhet, Statsbudsjettet, Stortinget
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-14T10:32:48Z
+- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200441
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,71 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 29,
+      "navn": "Riksrevisjonen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 59,
+      "id": 59,
+      "navn": "Forsvar",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 11,
+      "id": 141,
+      "navn": "Politi og påtalemyndighet",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 153,
+      "navn": "Sivilombudet",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 167,
+      "id": 167,
+      "navn": "Menneskerettigheter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 174,
+      "navn": "Utviklingssamarbeid",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 181,
+      "id": 181,
+      "navn": "Samfunnssikkerhet",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 185,
+      "navn": "Statsbudsjettet",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 203,
+      "navn": "Stortinget",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 10 S (2026-2027)",
   "id": 200441,
@@ -71,3 +135,4 @@
 
 - **2026-10-07** Første gang hentet
 - **2026-10-14** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

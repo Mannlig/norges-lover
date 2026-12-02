@@ -2,7 +2,7 @@
 
 Stønader, ytelser, satser og grunnbeløp fra NAV.
 
-**Antall dokumenter:** 12154
+**Antall dokumenter:** 12157
 
 ## Innhold
 
@@ -555,6 +555,7 @@ Stønader, ytelser, satser og grunnbeløp fra NAV.
 - [Tabell 1. Arbeidsindikator for personer registrert hos Nav desember 2025. - nav.no](nav.no-ressurser/filer/statistikk-og-analyse/arbeidsmarked/arbeidsindikator/tabell-1.arbeidsindikator-for-personer-registrert-hos-nav-desember-2025.md)
 - [Tabell 1. Arbeidsindikator for personer registrert hos Nav september 2025. Andel i jobb tre måneder senere, desember 2025 - nav.no](nav.no-ressurser/filer/statistikk-og-analyse/arbeidsmarked/arbeidsindikator/tabell-1.arbeidsindikator-for-personer-registrert-hos-nav-september-2025.andel-i-jobb-tre-maneder-senere-desember-2025.md)
 - [Om statistikken - Ledige stillinger - nav.no](nav.no-ressurser/filer/statistikk-og-analyse/arbeidsmarked/arbeidssokere/om-statistikken-ledige-stillinger.md)
+- [Tabell 1. Antall personer og andel av arbeidsstyrken registrert som helt ledige og summen av helt ledige og arbeidssøkere på tiltak. November 2026 - nav.no](nav.no-ressurser/filer/statistikk-og-analyse/arbeidsmarked/hovedtall/tabell-1.antall-personer-og-andel-av-arbeidsstyrken-registrert-som-helt-ledige-og-summen-av-helt-ledige-og-arbeidssokere-pa-tiltak.november-2026.md)
 - [Tabell 1. Antall personer og andel av arbeidsstyrken registrert som helt ledige og summen av helt ledige og arbeidssøkere på tiltak. Oktober 2026 - nav.no](nav.no-ressurser/filer/statistikk-og-analyse/arbeidsmarked/hovedtall/tabell-1.antall-personer-og-andel-av-arbeidsstyrken-registrert-som-helt-ledige-og-summen-av-helt-ledige-og-arbeidssokere-pa-tiltak.oktober-2026.md)
 - [Tabell 1. Antall personer og andel av arbeidsstyrken registrert som helt ledige og summen av helt ledige og arbeidssøkere på tiltak. September 2026 - nav.no](nav.no-ressurser/filer/statistikk-og-analyse/arbeidsmarked/hovedtall/tabell-1.antall-personer-og-andel-av-arbeidsstyrken-registrert-som-helt-ledige-og-summen-av-helt-ledige-og-arbeidssokere-pa-tiltak.september-2026.md)
 - [2020_1kv Antall mottakere av supplerende stønad. Alder og kjønn. Mars 2010 - 2020 - nav.no](nav.no-ressurser/filer/statistikk-og-analyse/pensjon/2020-1kv-antall-mottakere-av-supplerende-stonad.alder-og-kjonn.mars-2010-2020.md)
@@ -855,6 +856,7 @@ Stønader, ytelser, satser og grunnbeløp fra NAV.
 - [Arbeid og velferd nr.3-2025 - nav.no](no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2025.md)
 - [Egenetablering med dagpenger - nav.no](no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2026/egenetablering-med-dagpenger.md)
 - [Sykefravær og dødelighet - nav.no](no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2026/sykefravaer-og-dodelighet.md)
+- [Sykmeldte med psykiske symptomer og plager : Hvor stor er risikoen for varig frafall fra arbeidslivet? - nav.no](no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2026/sykmeldte-med-psykiske-symptomer-og-plager-hvor-stor-er-risikoen-for-varig-frafall-fra-arbeidslivet.md)
 - [Arbeid og velferd nr.3-2026 - nav.no](no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2026.md)
 - [Arbeid og velferd nr. 4-2007 - nav.no](no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.4-2007.md)
 - [Arbeid og velferd nr. 4-2008 - nav.no](no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.4-2008.md)
@@ -3924,6 +3926,7 @@ Stønader, ytelser, satser og grunnbeløp fra NAV.
 - [Om statistikken - uføretrygd - nav.no](no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/uforetrygd/uforetrygd-manedsstatistikk/om-statistikken-uforetrygd.md)
 - [Uføretrygd - Kvartalsstatistikk - nav.no](no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/uforetrygd/uforetrygd-manedsstatistikk/uforetrygd-kvartalsstatistikk.md)
 - [Uføretrygd - Månedsstatistikk - nav.no](no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/uforetrygd/uforetrygd-manedsstatistikk.md)
+- [Uføretrygd - Månedsstatistikk - nav.no](no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/uforetrygd/uforetrygd-manedsstatistikk_kap.md)
 - [Uføretrygd - Statistikknotater - nav.no](no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/uforetrygd/uforetrygd-statistikknotater.md)
 - [Uføretrygd - Statistikknotater - nav.no](no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/uforetrygd/uforetrygd-statistikknotater_kap.md)
 - [Uføretrygd - Kvartalsstatistikk - nav.no](no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/uforetrygd.md)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9c956725bdf411de4051d83d41f72455245841d096b95ec9814ffb20cc5158ca -->
+<!-- innholds-hash: ef808618acdb4d22935595dd1ea90408f8478c7a0f5f5b59564a8b5dc2ec48fc -->
 
 # Statsbudsjett 2027
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 17 S (2026-2027)
 - **Komité:** Utenriks- og forsvarskomiteen
-- **Emner:** 
+- **Emner:** Skatter, Svalbard, Statsbudsjettet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-14T10:32:48Z
+- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200453
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 58,
+      "navn": "Skatter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 175,
+      "id": 176,
+      "navn": "Svalbard",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 185,
+      "navn": "Statsbudsjettet",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 17 S (2026-2027)",
   "id": 200453,
@@ -51,3 +73,4 @@
 
 - **2026-10-07** Første gang hentet
 - **2026-10-14** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

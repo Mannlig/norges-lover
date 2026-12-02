@@ -1,4 +1,4 @@
-<!-- innholds-hash: b1be38c2f1b9d807d800ceb27ffd2b6e66f5f4dfddf930f6c160652948ee058a -->
+<!-- innholds-hash: 10072103d441229e5e9456d8f6fb1cc07c8e9ada9b59cedae86e46a8cb5731e9 -->
 
 # Myndighetenes håndtering av Utvik Seniors forliset
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Myndighetenes håndtering av Utvik Seniors forliset
 - **Status:** 2
-- **Henvisning:** None
+- **Henvisning:** Innst. 97 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200324
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 7,
   "emne_liste": [],
   "forslagstiller_liste": [],
-  "henvisning": null,
+  "henvisning": "Innst. 97 S (2026-2027)",
   "id": 200324,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17655,
+  "innstilling_kode": 1,
   "komite": {
     "id": "KONTROLL",
     "navn": "Kontroll- og konstitusjonskomiteen"
@@ -58,7 +58,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1779141600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Myndighetenes håndtering av Utvik Seniors forliset",
   "type": 2
@@ -84,3 +84,4 @@
 - **2026-06-02** Innhold endret (se git-historikk for diff)
 - **2026-06-03** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

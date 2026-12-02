@@ -1,48 +1,48 @@
-<!-- innholds-hash: d5508691d5688ece85d2e4413c51a4bec64bca94d13bf72fc3d88828cfda8737 -->
+<!-- innholds-hash: 645a16f7300656f8b6a9abd1b24f08e83f5533a81a98f183600bdc683ab5e0e3 -->
 
 # Ytelser til gjenlevende - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/ytelser-til-gjenlevende
-- **Sist oppdatert i arkivet:** 2026-10-08T13:29:13Z
+- **Sist oppdatert i arkivet:** 2026-12-02T16:57:15Z
 
 ## Innhold
 
-Publisert 01.12.2019 | Oppdatert 20.08.2026
+Publisert 01.12.2019 | Oppdatert 12.11.2026
 
 ## Ytelser til gjenlevende
 
-Statistikk pr. 30. juni 2026
+Statistikk pr. 30. september 2026
 
-Tabeller
+#### Tabeller
 
 Gjenlevende ektefelle:
 
-- [Antall mottakere av gjenlevendepensjon/overgangsstønad. Alder, kjønn og fylke. Juni 2016 - 2026 (Excel)](https://www.nav.no/_/attachment/download/78a99255-40e5-4860-9005-bac6375aeba1:812fafb82d7341d2158d10ac3304b195b49c1492/2kv_2026_PST321%20Ytelser%20til%20gjenlevende.%20Antall.%20Alder,%20kj%C3%B8nn%20og%20fylke.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/eb024999-3aba-4ce3-93f5-56d9975535ec:94e55e4d6e7c6e99faa17437b50dd17be43dedfd/2kv_2026_PST321%20Ytelser%20til%20gjenlevende.%20Antall.%20Alder,%20kj%C3%B8nn%20og%20fylke.%20Tidsserie.pdf)
-- [Antall mottakere av omstillingsstønad. Kjønn, alder og fylke. Juni 2024 - 2026 (Excel)](https://www.nav.no/_/attachment/download/d12c7f4c-2428-4f9c-a970-12dd061de78e:fe1527f5674ffe705489e2bdac96d55a4a538499/2kv_2026_PST354%20Omstillingsst%C3%B8nad.%20Antall.%20Alder,%20kj%C3%B8nn%20og%20fylke.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/0b08c355-cabd-43d2-a6e5-3d21a4f6c296:476721b7a1fef3cfebfebafd53a464a655f425d6/2kv_2026_PST354%20Omstillingsst%C3%B8nad.%20Antall.%20Alder,%20kj%C3%B8nn%20og%20fylke.%20Tidsserie.pdf)
-- [Redusert ytelser. Alder. Antall og andel. Juni 2016 - 2026 (Excel)](https://www.nav.no/_/attachment/download/b306751c-b85b-4e73-8a43-49bd6ea691c9:87e2d343a844f749bfe9214038bcba4507d1dbc3/2kv_2026_PST320%20Ytelser%20til%20gjenlevende.%20Antall%20og%20andel%20med%20redusert%20ytelse.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/397ceca9-35ea-42be-8757-14d098eef417:a6c30a4e1b8d454fd43732449f10ca2eeb9dbcda/2kv_2026_PST320%20Ytelser%20til%20gjenlevende.%20Antall%20og%20andel%20med%20redusert%20ytelse.%20Tidsserie.pdf)
+- [Antall mottakere av gjenlevendepensjon/overgangsstønad. Alder, kjønn og fylke. September 2016 - 2026 (Excel)](https://www.nav.no/_/attachment/download/0d5ffad5-72a2-4aff-b209-6f65212aa337:4b318f2ca5fa7eb9e6ab0c20d5147abb43003fec/3kv_2026_PST321%20Ytelser%20til%20gjenlevende.%20Antall.%20Alder,%20kjonn%20og%20fylke.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/c0228e8a-59c3-4da8-ae87-3fd79d867e75:ab22dbefe90784aa35a5c60819af893d8e10c2dd/3kv_2026_PST321%20Ytelser%20til%20gjenlevende.%20Antall.%20Alder,%20kjonn%20og%20fylke.%20Tidsserie.pdf)
+- [Antall mottakere av omstillingsstønad. Kjønn, alder og fylke. September 2024 - 2026 (Excel)](https://www.nav.no/_/attachment/download/a83565a3-e4a1-4ef4-bb64-8c5eabb6eb52:9b1da7bb00a14ef8af3d80ebe4cefdf97f8f4008/3kv_2026_PST354%20Omstillingsstonad.%20Antall.%20Alder,%20kjonn%20og%20fylke.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/9cb558d7-8035-4970-8f37-8dd62a33d4f8:7d83a76bca78c8fe33971a34fd568770cb9cf03f/3kv_2026_PST354%20Omstillingsstonad.%20Antall.%20Alder,%20kjonn%20og%20fylke.%20Tidsserie.pdf)
+- [Redusert ytelser. Alder. Antall og andel. September 2016 - 2026 (Excel)](https://www.nav.no/_/attachment/download/39d56850-fa0d-45b5-891f-5605210ccabd:5960b49faa9acaf064da2cb03d0864acd5a62698/3kv_2026_PST320%20Ytelser%20til%20gjenlevende.%20Antall%20og%20andel%20med%20redusert%20ytelse.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/f316c1ba-2c58-4804-b6d9-3a7372200709:15922fc80dd13199f7dfcfa602eccfbd589924e0/3kv_2026_PST320%20Ytelser%20til%20gjenlevende.%20Antall%20og%20andel%20med%20redusert%20ytelse.%20Tidsserie.pdf)
 - [Utbetalt gjenlevendepensjon. Årlig beløp (kalenderår). 2015-2025 (Excel)](https://www.nav.no/_/attachment/download/2ce445f4-5369-453e-97e3-238450848511:4bbaaa93ef77b22ae3bd6c04575badf90e71a43d/2025_4kv_PST324%20Utbetalt%20pensjon%20til%20gjenlevende%20ektefelle.%20Alder,%20kjonn%20og%20fylke.%20Aarlig.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/d930e9bd-800a-4d38-b5fe-e38dda256d1a:9654d360cd1fcc8eb0a870e64b69739233ff391e/2025_4kv_PST324%20Utbetalt%20pensjon%20til%20gjenlevende%20ektefelle.%20Alder,%20kjonn%20og%20fylke.%20Aarlig.%20Tidsserie.pdf)
 
 Barnepensjonister:
 
-- [Antall mottakere. Kjønn, alder og fylke. Juni 2016 - 2026 (Excel)](https://www.nav.no/_/attachment/download/867dca90-a401-46fe-9a8e-ebec37e1784b:5b4dab50d12334bd31cc0b9c20d23ea0ff96cecf/2kv_2026_PST351%20Barnepensjonister.%20Antall.%20Alder,%20kj%C3%B8nn%20og%20fylke.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/a854d884-a2a4-4a0d-8029-c5ac697225cc:3f81c82a87f6f562dfe9082244872654f09dfc28/2kv_2026_PST351%20Barnepensjonister.%20Antall.%20Alder,%20kj%C3%B8nn%20og%20fylke.%20Tidsserie.pdf)
-- [Type barnepensjonist (én eller begge foreldre døde). Alder og kjønn. Juni 2016 - 2026 (Excel)](https://www.nav.no/_/attachment/download/0d336ec2-9ed6-43b7-b043-3099d8f1857b:132e9f83d9f86f98940158700dba40ad66a34a07/2kv_2026_PST352%20Barnepensjonister.%20Type%20barnepensjonist,%20alder%20og%20kj%C3%B8nn.%20Tidsserie.xlsx) ​​​​​​​- [(PDF)](https://www.nav.no/_/attachment/download/0af5c940-e022-4b1e-b3e6-1acda8c0bb0c:6c564d04cbd15b73f084cfbcb998c75aa57469de/2kv_2026_PST352%20Barnepensjonister.%20Type%20barnepensjonist,%20alder%20og%20kj%C3%B8nn.%20Tidsserie.pdf)
+- [Antall mottakere. Kjønn, alder og fylke. September 2016 - 2026 (Excel)](https://www.nav.no/_/attachment/download/7fadb310-76d3-4ef7-9b5e-146dad868616:2bdd3e94d431474e90c9725c71a6f84ad6b8119e/3kv_2026_PST351%20Barnepensjonister.%20Antall.%20Alder,%20kjonn%20og%20fylke.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/01a6f595-8cb3-4e32-9349-38e65f634698:56ab12994f0b821b6d757818879e90b41f96d52e/3kv_2026_PST351%20Barnepensjonister.%20Antall.%20Alder,%20kjonn%20og%20fylke.%20Tidsserie.pdf)
+- [Type barnepensjonist (én eller begge foreldre døde). Alder og kjønn. September 2016 - 2026 (Excel)](https://www.nav.no/_/attachment/download/68436b6d-11f3-485c-9daf-1ea47ca4c876:0a041d9b35ab0e1caa3f5a4584ce0f8e1a0f6e1c/3kv_2026_PST352%20Barnepensjonister.%20Type%20barnepensjonist,%20alder%20og%20kjonn.%20Tidsserie.xlsx) - [(PDF)](https://www.nav.no/_/attachment/download/38d59366-6ede-457b-a956-7a54cc518506:f13358e36825b8b92f46f1624bddb12e51a1e00d/3kv_2026_PST352%20Barnepensjonister.%20Type%20barnepensjonist,%20alder%20og%20kjonn.%20Tidsserie.pdf)
 - [Utbetalt barnepensjon. Årlig beløp (kalenderår). 2015-2025 (Excel)](https://www.nav.no/_/attachment/download/cb8e9fc0-f707-42f0-a144-b25dfe9942c4:7daebf7979f0dcade85aeb5914789da9428837e3/2025_4kv_PST353%20Utbetalt%20barnepensjon.%20Kjonn%20og%20alder.%20Aarlig.%20Tidsserie.xlsx) ​​​​​​​- [(PDF)](https://www.nav.no/_/attachment/download/5197e725-0f0a-44ef-94d1-0d728acaf829:3f528942253960b9ba11090c625a27266a9b8ada/2025_4kv_PST353%20Utbetalt%20barnepensjon.%20Kjonn%20og%20alder.%20Aarlig.%20Tidsserie.pdf)
 
-Gjenlevendepensjon, overgangsstønad og omstillingsstønad
+#### Gjenlevendepensjon, overgangsstønad og omstillingsstønad
 
-I juni 2026 var det 10 100 personer som mottok gjenlevendepensjon eller overgangsstønad til gjenlevende. Det er en nedgang på 11 prosent sammenlignet med juni 2025. Nedgangen var størst for de yngste aldersgruppene. Endringen må sees i sammenheng med omleggingen av ytelsen de senere årene og innføringen av omstillingsstønad.
+Ved utgangen av september 2026 mottok 9 800 personer gjenlevendepensjon eller overgangsstønad til gjenlevende. Det er en nedgang på 12 prosent sammenlignet med september 2025. Nedgangen må sees i sammenheng med omleggingen av ytelsen de senere årene og innføringen av omstillingsstønad.
 
-Fra og med 1.1.2024 innvilges det ikke lenger gjenlevendepensjon eller overgangsstønad. Personer som mister sin ektefelle/samboer/partner kan etter denne datoen i stedet ha rett på omstillingsstønad. I juni 2026 mottok 2 600 personer omstillingsstønad. Det er en økning på 1 000 personer sammenlignet med juni 2026, og tilsvarer en vekst på 64 prosent.
+Fra og med 1. januar 2024 innvilges det ikke lenger gjenlevendepensjon eller overgangsstønad til gjenlevende. Personer som mister sin ektefelle/samboer/partner kan etter denne datoen i stedet ha rett til omstillingsstønad. I september 2026 mottok 2 800 personer omstillingsstønad. Det er en økning på 48 prosent sammenlignet med september 2025.
 
-Kvinner utgjorde 90 prosent av mottakerne av gjenlevendepensjon/overgangsstønad og 84 prosent av mottakerne av omstillingsstønad. Aldersgruppen 60 år til 64 år var den største for begge ytelsene. For gjenlevendepensjon/overgangsstønad var 31 prosent av mottakerne i denne aldersgruppen, mens tilsvarende tall var 26 prosent for omstillingsstønad.
+Det er flere kvinner enn menn som mottar gjenlevendepensjon/overgangsstønad og omstillingsstønad. Av de som mottok gjenlevendepensjon/overgangsstønad i september 2026 var 90 prosent kvinner, mens det tilsvarende tallet for omstillingsstønad var 85 prosent.
 
-En høy andel av mottakerne får ytelsen redusert på grunn av arbeidsinntekt eller en fastsatt forventet arbeidsinntekt. I juni fikk 87 prosent av mottakerne av gjenlevendepensjon/overgangsstønad redusert sin ytelse, mens det samme gjaldt 83 prosent av mottakerne av omstillingsstønad.
+Mange mottakere får ytelsen redusert på grunn av arbeidsinntekt eller en fastsatt forventet arbeidsinntekt. Blant de som mottok gjenlevendepensjon/overgangsstønad fikk 87 prosent redusert sin ytelse, mens det tilsvarende tallet for omstillingsstønad var 83 prosent.
 
-Barnepensjon
+#### Barnepensjon
 
-Barnepensjon gis til barn som har mistet en eller begge foreldrene. I juni 2026 var det 14 300 barn og unge som mottok slik pensjon. Det er på nivå med samme periode i 2025. 49 prosent av mottakerne var jenter/kvinner og 51 prosent gutter/menn. 98 prosent av barnepensjonistene hadde mistet én forelder, og to prosent hadde mistet begge.
+Barnepensjon gis til barn som har mistet én av eller begge foreldrene. I september 2026 var det 14 200 barn og unge som mottok barnepensjon. Antallet har ligget stabilt på dette nivået de siste tre årene. Barnepensjon er jevnt fordelt mellom kjønnene. 49 prosent av mottakerne var jenter/kvinner og 51 prosent var gutter/menn. 98 prosent av barnepensjonistene hadde mistet én forelder, og to prosent hadde mistet begge.
 
 ### Fakta
 
@@ -68,3 +68,4 @@ Ytelse til gjenlevende ektefelle er en egen ytelse til personer under 67 år. Fo
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-02** Innhold endret (se git-historikk for diff)

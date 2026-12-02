@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3cf6c05475790a7323fc25fd5770aae733ceac801c8f4dfe48c44e7043f6e479 -->
+<!-- innholds-hash: 604a952de1b6362d61e62b280e3748c109a2b83c07fa678e3a7e4cfd7d2391de -->
 
 # Petroleumsskattelovgivningen – teknisk revisjon
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Stortingets åpne API – https://data.stortinget.no
 - **Sak-ID:** 200472
-- **Type:** 2
+- **Type:** 1
 - **Korttittel:** Petroleumsskattelovgivningen – teknisk revisjon (S-delen)
 - **Status:** 2
 - **Henvisning:** Prop. 3 LS (2026–2027)
@@ -14,7 +14,7 @@
 - **Emner:** Skatter, Olje og gass
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-03T20:34:28Z
+- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200472
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -76,7 +76,7 @@
   "sist_oppdatert_dato": "/Date(1792447200000+0200)/",
   "status": 2,
   "tittel": "Petroleumsskattelovgivningen – teknisk revisjon",
-  "type": 2
+  "type": 1
 }
 ```
 
@@ -88,3 +88,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

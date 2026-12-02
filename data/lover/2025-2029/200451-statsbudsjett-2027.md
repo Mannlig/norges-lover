@@ -1,4 +1,4 @@
-<!-- innholds-hash: d4551b3036800b5906157cf2b99d9c0c50db132a8dec55fb7614debcace27043 -->
+<!-- innholds-hash: 5012439052a658fbf55ada485b924a541f8500bd2b7c51a55779c6ffd186cfd0 -->
 
 # Statsbudsjett 2027
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Prop. 1 LS (2026–2027); Innst. 5 S (2026-2027)
 - **Komité:** Finanskomiteen
-- **Emner:** 
+- **Emner:** Havbruk, Kommunikasjonsteknologi, Statsbudsjettet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-20T12:13:16Z
+- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200451
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 8,
+      "id": 92,
+      "navn": "Havbruk",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 179,
+      "navn": "Kommunikasjonsteknologi",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 185,
+      "navn": "Statsbudsjettet",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 LS (2026–2027); Innst. 5 S (2026-2027)",
   "id": 200451,
@@ -73,3 +95,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

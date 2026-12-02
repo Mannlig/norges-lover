@@ -1,4 +1,4 @@
-<!-- innholds-hash: 764e7c1ea2fbdd05646dc1028f3031300f0584b46a6e21c67e265313c2601a6a -->
+<!-- innholds-hash: 9bce4528709d5e034d61d42c9327f4d8f388d8eda376f707efa8fb87bb0bc2fd -->
 
 # Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen, Seher Aydar og Mímir Kristjánsson om å avskaffe urimelige representantytelser
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om å avskaffe urimelige representantytelser
 - **Status:** 2
-- **Henvisning:** Dokument 8:20 S (2026–2027)
+- **Henvisning:** Dokument 8:20 S (2026–2027), Innst. 106 S (2026-2027)
 - **Komité:** Stortingets presidentskap
 - **Emner:** Stortingsrepresentanter
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-20T17:35:40Z
+- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200468
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -112,10 +112,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:20 S (2026–2027)",
+  "henvisning": "Dokument 8:20 S (2026–2027), Innst. 106 S (2026-2027)",
   "id": 200468,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17656,
+  "innstilling_kode": 1,
   "komite": {
     "id": "PRES",
     "navn": "Stortingets presidentskap"
@@ -123,7 +123,7 @@
   "korttittel": "Representantforslag om å avskaffe urimelige representantytelser",
   "sak_fremmet_id": 200468,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1792447200000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796166000000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen, Seher Aydar og Mímir Kristjánsson om å avskaffe urimelige representantytelser",
   "type": 2
@@ -137,3 +137,4 @@
 - **2026-10-15** Første gang hentet
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
+- **2026-12-02** Innhold endret (se git-historikk for diff)

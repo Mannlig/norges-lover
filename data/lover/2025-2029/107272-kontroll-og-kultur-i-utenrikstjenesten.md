@@ -1,4 +1,4 @@
-<!-- innholds-hash: 73fa5b9a32c2e7cdc0c8cbbe1619adc7cda130bba7affeb343ffebfe0460f9dd -->
+<!-- innholds-hash: e0a155f3d207fbcae0e15c203d666097e6f134eed6c22525d29ffa74f8f76994 -->
 
 # Kontroll og kultur i utenrikstjenesten
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Kontroll og kultur i utenrikstjenesten
 - **Status:** 2
-- **Henvisning:** None
+- **Henvisning:** Innst. 107 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=107272
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 7,
   "emne_liste": [],
   "forslagstiller_liste": [],
-  "henvisning": null,
+  "henvisning": "Innst. 107 S (2026-2027)",
   "id": 107272,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17654,
+  "innstilling_kode": 1,
   "komite": {
     "id": "KONTROLL",
     "navn": "Kontroll- og konstitusjonskomiteen"
@@ -58,7 +58,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1772060400000+0100)/",
+  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Kontroll og kultur i utenrikstjenesten",
   "type": 2
@@ -70,3 +70,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-02** Innhold endret (se git-historikk for diff)

@@ -1,44 +1,44 @@
-<!-- innholds-hash: f7eeb08b11de74ef7a43711347e77cf87a68ec60108e9100902b7cc0284f34d6 -->
+<!-- innholds-hash: bcc2755276bfd374fa36f49404a576757ba27ca7da999247b575ac9ab821d309 -->
 
 # Sykefraværsstatistikk - Kvartalstatistikk - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-- **Sist oppdatert i arkivet:** 2026-10-08T13:29:53Z
+- **Sist oppdatert i arkivet:** 2026-12-02T16:57:57Z
 
 ## Innhold
 
-Publisert 02.03.2022 | Oppdatert 04.09.2026
+Publisert 02.03.2022 | Oppdatert 26.11.2026
 
 ## Sykefraværsstatistikk - Kvartalstatistikk
 
-Per 2. kvartal 2026
+Per 3. kvartal 2026
 
-Neste publisering: 26.11.2026
+Neste publisering: 25.02.2027
 
 #### Pressemelding
 
-- [Økt sykefravær i første halvår](https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/nyheter/okt-sykefravaer-i-forste-halvar)
+- [Stabilt høyt sykefravær](https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/nyheter/stabilt-hoyt-sykefravaer)
 
 #### Tabeller
 
 Tabellene viser legemeldt sykefravær og er ikke sesongjustert. Kvartalstallene sammenliknes med samme kvartal årene før. SSB og Nav samarbeider om å lage sykefraværsstatistikk. SSB publiserer egenmeldt sykefravær og sesongjusterte kvartalstall ([Sykefravær – SSB](https://www.ssb.no/arbeid-og-lonn/arbeidsmiljo-sykefravaer-og-arbeidskonflikter/statistikk/sykefravaer)).
 
-- [Legemeldt sykefravær. Tidsserie. Alle kvartal fra 2002 (xlsx)](https://www.nav.no/_/attachment/download/7976c988-60da-4f1b-8e5b-504b4bb327bd:0081e1e4b54bf8bc93d95f9e45501fb635b25a06/SYFRA%202002%20Legemeldt%20sykefrav%C3%A6r%20per%20kvartal.%20Tidsserie_202602.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/f9c06614-d6ae-4c3e-8602-776f0f1dd0ce:48a24a972bc499139ed83ced5c1efe87a02a270b/SYFRA%202002%20Legemeldt%20sykefrav%C3%A6r%20per%20kvartal.%20Tidsserie_202602.pdf)
-- [Legemeldt sykefravær etter alder - 2. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/4b1fbe87-33cf-4e0c-a32a-47431b9fdb3f:4aae28d71ca5f3c5734080c0174b395341dc307a/SYFRA%20550%20Legemeldt%20sykefrav%C3%A6r%20etter%20alder.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter bosted - 2. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/402755f8-7f1b-4457-8856-d4dd85e5858f:0d5a2cfaf9273f4d9e2d5b1d9fc2cefe22a7f0ac/SYFRA%20510%20Legemeldt%20sykefrav%C3%A6r%20etter%20bosted.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter næring - 2. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/79a83646-72f2-4600-9c12-0156e89d5aaf:0590a196ce7283253bef36122a60dc9c4ca420bd/SYFRA520%20Legemeldt%20sykefrav%C3%A6r%20etter%20n%C3%A6ring.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter yrke - 2. kvartal 2014-2026 (xlsx)](https://www.nav.no/_/attachment/download/9d8042e9-ffac-4d2a-93f2-3aad9ca2f496:1b057f75e70ef133d0679756cf704901eca1c583/SYFRA540%20Legemeldt%20sykefrav%C3%A6r%20etter%20yrke.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter sektor - 2. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/66c548f1-e71f-4b2d-9094-225c45f78572:162f26459dd24f62ae5fdeda61bc64b5688dc696/SYFRA530%20Legemeldt%20sykefrav%C3%A6r%20etter%20sektor.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter diagnoser. Hovedgrupper - 2. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/30a27232-ceac-4ca1-8441-518e411899df:a5b21bac91f7b5a626b95231bd4a6dbb14d20bbd/SYFRA2400%20Legemeldt%20sykefrav%C3%A6r%20etter%20diagnose.%20Hovedgrupper.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter diagnoser. Undergrupper - 2. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/5c3b97cb-0991-4b55-b6cf-f145c18c38df:b924cf8f69bda31da38d032ea53b0eb1a33cfb19/SYFRA%202402%20Legemeldt%20sykefrav%C3%A6r%20etter%20diagnose.%20Undergrupper.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter enkeltdiagnoser - 2. kvartal 2015-2026 (xlsx)](https://www.nav.no/_/attachment/download/990d39eb-e1c1-4984-97c6-a61698a93603:b9f606b011cc7fa13e95a02e81842ba065a64546/SYFRA2401%20Legemeldt%20sykefrav%C3%A6r%20etter%20enkeltdiagnoser.%20Kvartal_202602.xlsx)
-- [Gradert legemeldt sykefravær etter diagnosegrupper - 2. kvartal 2002-2026 (xlsx)](https://www.nav.no/_/attachment/download/c1edf136-a16a-418b-be7b-4e40a01b4908:71338ec76bb1ec7c924cd986a968caa5dd3c7d6c/SYFRA%202501%20Gradert%20legemeldt%20sykefrav%C3%A6r%20etter%20diagnosegrupper.%20Kvartal_202602.xlsx)
-- [Gjennomsnittlig varighet for sykefraværstilfeller avsluttet i 2. kvartal 2011-2026. Etter bosted og diagnose (xlsx)](https://www.nav.no/_/attachment/download/f3e6917b-97fc-48dc-9dbf-ea9eebca425d:0b82d1607cf89a287e20280afcac6c2b29af6ffe/Gjennomsnittlig%20varighet%20for%20avsluttede%20sykefrav%C3%A6rstilfeller.%20Etter%20fylke%20og%20diagnosegrupper.%20Kvartal_202602.xlsx)
-- [Varighet for sykefraværstilfeller avsluttet i 2. kvartal 2002-2026. Etter varighetsgrupper. Antall og andel (xlsx)](https://www.nav.no/_/attachment/download/d152f286-537d-4665-a9cc-98ef9d54fafe:0053872b44ba88e20ba1b109160ef3499058f767/Varighet%20for%20avsluttede%20sykefrav%C3%A6r.%20Varighetsgruppe.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter innvandrerstatus - 2. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/f9baf840-4835-4311-9203-51ec5c9ef4c9:978821f7960d732f5802b4189754590118040d38/Legemeldt%20sykefrav%C3%A6r%20etter%20innvandrerstatus.%20Kvartal_202602.xlsx)
-- [Legemeldt sykefravær etter fødeland - 2. kvartal 2010 - 2026 (xlsx)](https://www.nav.no/_/attachment/download/707589cb-0999-4053-a640-fda3d06d2297:0457097fd368dafe9b6232b078fe7f330838d8fa/Legemeldt%20sykefrav%C3%A6r%20etter%20f%C3%B8deland.%20Kvartal_202602.xlsx)
+- [Legemeldt sykefravær. Tidsserie. Alle kvartal fra 2002 (xlsx)](https://www.nav.no/_/attachment/download/ce70815d-7d98-47ad-a317-aae2b28045cc:422bbffdada095f92fbe1dd869028bd3c697fb04/SYFRA%202002%20Legemeldt%20sykefrav%C3%A6r%20per%20kvartal.%20Tidsserie_202603.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/332eee4a-9c8c-4764-8fd9-e47957f95cb8:9109bfe6141de14a1c9ffc77d16e440563782a79/SYFRA%202002%20Legemeldt%20sykefrav%C3%A6r%20per%20kvartal.%20Tidsserie_202603.pdf)
+- [Legemeldt sykefravær etter alder - 3. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/e61fe3d1-7285-4fcc-a7de-8c96905e7dac:b3999afde269d90b97790c71f97fd62045e6a277/SYFRA%20550%20Legemeldt%20sykefrav%C3%A6r%20etter%20alder.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter bosted - 3. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/11b1e3f2-3483-425d-93ec-4cf3ae8824d2:674fc30e40b769d0ddda1d5e75137dad8ccd591c/SYFRA%20510%20Legemeldt%20sykefrav%C3%A6r%20etter%20bosted.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter næring - 3. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/9155f03d-36cc-4e9b-9b5a-cb9eee3d00ee:e52d928e1c8f87f9b02e9f245b7fe08193cf7e5d/SYFRA520%20Legemeldt%20sykefrav%C3%A6r%20etter%20n%C3%A6ring.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter yrke - 3. kvartal 2014-2026 (xlsx)](https://www.nav.no/_/attachment/download/c26f7692-b0cc-4d68-b0ef-25a661609ec3:ca5108ac097825343a043175d6edcb4483363d96/SYFRA540%20Legemeldt%20sykefrav%C3%A6r%20etter%20yrke.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter sektor - 3. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/ab946059-07a7-4edf-8490-96d2182b382c:93408b3a4ec1006d9e164edeab982c0e0cbd33d0/SYFRA530%20Legemeldt%20sykefrav%C3%A6r%20etter%20sektor.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter diagnoser. Hovedgrupper - 3. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/cd646250-e406-4a61-92f3-ebfb8eda68a9:8d4e41ef350209a38ca272aa4fba768f90945966/SYFRA2400%20Legemeldt%20sykefrav%C3%A6r%20etter%20diagnose.%20Hovedgrupper.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter diagnoser. Undergrupper - 3. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/0e36079b-7d83-45b7-8f48-10c8e101680e:4e2a2bcbf8de6f35d0cc5bb03f960f7a336954ae/SYFRA%202402%20Legemeldt%20sykefrav%C3%A6r%20etter%20diagnose.%20Undergrupper.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter enkeltdiagnoser - 3. kvartal 2015-2026 (xlsx)](https://www.nav.no/_/attachment/download/420e5402-9be2-40f5-9eff-66a6edbcd92c:9b886e8c389e6ee6b9fbb42d3af955f7534984ed/SYFRA2401%20Legemeldt%20sykefrav%C3%A6r%20etter%20enkeltdiagnoser.%20Kvartal_202603.xlsx)
+- [Gradert legemeldt sykefravær etter diagnosegrupper - 3. kvartal 2002-2026 (xlsx)](https://www.nav.no/_/attachment/download/311994b6-fbdb-4bae-b8d6-fcc0f29fc0c2:59798c8f789f1d950cb0f53a8b4185e9c88d5c4b/SYFRA%202501%20Gradert%20legemeldt%20sykefrav%C3%A6r%20etter%20diagnosegrupper.%20Kvartal_202603.xlsx)
+- [Gjennomsnittlig varighet for sykefraværstilfeller avsluttet i 3. kvartal 2011-2026. Etter bosted og diagnose (xlsx)](https://www.nav.no/_/attachment/download/89168b0a-2d0f-4245-829f-acae62f4eb69:78705dfe683ac5728fb235511ccdffa6498925a8/Gjennomsnittlig%20varighet%20for%20avsluttede%20sykefrav%C3%A6rstilfeller.%20Etter%20fylke%20og%20diagnosegrupper.%20Kvartal_202603.xlsx)
+- [Varighet for sykefraværstilfeller avsluttet i 3. kvartal 2002-2026. Etter varighetsgrupper. Antall og andel (xlsx)](https://www.nav.no/_/attachment/download/f4abb79b-c52f-43c8-ad09-8607ba266d0b:5b239896cdd657042650c404561ca74316611052/Varighet%20for%20avsluttede%20sykefrav%C3%A6r.%20Varighetsgruppe.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter innvandrerstatus - 3. kvartal 2010-2026 (xlsx)](https://www.nav.no/_/attachment/download/115c16ec-f544-49a8-ad8e-26d75e5fc13f:924ddeda918232e80638724e1255e7671e3f03d3/Legemeldt%20sykefrav%C3%A6r%20etter%20innvandrerstatus.%20Kvartal_202603.xlsx)
+- [Legemeldt sykefravær etter fødeland - 3. kvartal 2010 - 2026 (xlsx)](https://www.nav.no/_/attachment/download/c72c4b18-ded6-4523-9d12-9b792c8b883a:8671a9f481d2fc1a57baaadfb0435c6b0e2a40c3/Legemeldt%20sykefrav%C3%A6r%20etter%20f%C3%B8deland.%20Kvartal_202603.xlsx)
 
 #### Kontakt
 
@@ -84,3 +84,4 @@ Kontaktinfo statistikk: nav.statistikk@nav.no
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-02** Innhold endret (se git-historikk for diff)

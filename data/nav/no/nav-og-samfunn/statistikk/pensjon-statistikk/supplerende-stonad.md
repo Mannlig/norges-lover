@@ -1,29 +1,29 @@
-<!-- innholds-hash: 5888444999b5d6da8f9deef2235fbd1f79cbb70bf9d61057c188f4b34e802025 -->
+<!-- innholds-hash: 9fa5e65fcf0cd24fb8643ee0430f0d5b90b62c3eff15c0316297c27ff9790370 -->
 
 # Supplerende stønad - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/supplerende-stonad
-- **Sist oppdatert i arkivet:** 2026-10-08T13:28:29Z
+- **Sist oppdatert i arkivet:** 2026-12-02T16:56:32Z
 
 ## Innhold
 
-Publisert 03.09.2020 | Oppdatert 20.08.2026
+Publisert 03.09.2020 | Oppdatert 12.11.2026
 
 ## Supplerende stønad
 
-Statistikk pr 30. juni 2026
+Statistikk pr 30. september 2026
 
 #### Tabeller
 
-- [Personer med supplerende stønad (67 år og eldre) etter kjønn, alder og fylke. Antall. Juni 2025-2026 (xlsx)](https://www.nav.no/_/attachment/download/eb685e62-0735-4280-9c7b-d9ef754881b7:0d1987773f6884b013dc91aeed442cd1747c05e2/2kv_2026_PST510%20Supplerende%20st%C3%B8nad%20alderspensjon.%20Alder%20og%20kj%C3%B8nn.%20Tidsserie..xlsx) - [(pdf)](https://www.nav.no/_/attachment/download/25591b7f-dd4a-4db5-b77d-82604161ae8e:c758f50d41809b5dbe401e92a3d14fce5f03e948/2kv_2026_PST510%20Supplerende%20st%C3%B8nad%20alderspensjon.%20Alder%20og%20kj%C3%B8nn.%20Tidsserie..pdf)
+- [Personer med supplerende stønad (67 år og eldre) etter kjønn, alder og fylke. Antall. September 2025-2026 (xlsx)](https://www.nav.no/_/attachment/download/d8bf5809-9297-49c4-b0c4-67d4df782f71:ac5837e584024548e565c90e4632d4c38e8b99af/3kv_2026_PST510%20Supplerende%20stonad%20alderspensjon.%20Alder%20og%20kjonn.%20Tidsserie.xlsx) - [(pdf)](https://www.nav.no/_/attachment/download/ddcdbebc-f6d4-4310-81f0-db9a1858737f:cd0c1a0112169243782e151b25cf382e2e1ea35e/3kv_2026_PST510%20Supplerende%20stonad%20alderspensjon.%20Alder%20og%20kjonn.%20Tidsserie.pdf)
 
-#### Stabilt antall mottakere av supplerende stønad
+#### 3 400 mottakere av supplerende stønad
 
-Ved utgangen av juni 2026 var det 3 300 personer som mottok supplerende stønad for personer over 67 år med kort botid i Norge. Det er på nivå med antallet mottakere i juni 2025. Flest mottakere var det i aldersgruppen 70 – 74 år. 61 prosent av mottakerne var kvinner.
+Ved utgangen av september 2026 mottok 3 400 personer supplerende stønad for personer over 67 år med kort botid i Norge. Det er 9 prosent flere enn i september 2025. Den største aldersgruppen blant mottakerne var 70 – 74 år, etterfulgt av 75 – 79 år og 67 – 69 år. Kvinner utgjorde 6 av 10 mottakere.
 
-Oslo, Akershus og Østfold hadde flest mottakere, med andeler på henholdsvis 25, 15 og 10 prosent av mottakerne. 46 prosent av mottakerne var født i et land i Asia, og 34 prosent i et land i Europa.
+Det var flest mottakere i Oslo, Akershus og Østfold, mens Møre og Romsdal, Troms og Finnmark hadde færrest mottakere. Nær halvparten av mottakerne var født i et land i Asia.
 
 ### Fakta
 
@@ -45,3 +45,4 @@ Fra og med januar 2021 er det innført supplerende stønad til uføre flyktninge
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-02** Innhold endret (se git-historikk for diff)

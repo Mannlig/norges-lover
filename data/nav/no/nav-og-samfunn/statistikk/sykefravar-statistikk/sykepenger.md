@@ -1,47 +1,45 @@
-<!-- innholds-hash: 1f6da8a4addf7d48da05328c92e90deb9b30b5ae1c6e2cb95a274054ec865db5 -->
+<!-- innholds-hash: 4c011993c5b0b133bd2abe48a80fc4b6a44eb25049a315e6254b538b6770141b -->
 
 # Sykepengestatistikk - Kvartalsstatistikk - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykepenger
-- **Sist oppdatert i arkivet:** 2026-10-08T13:30:34Z
+- **Sist oppdatert i arkivet:** 2026-12-02T16:58:39Z
 
 ## Innhold
 
-Publisert 02.06.2023 | Oppdatert 03.09.2026
+Publisert 02.06.2023 | Oppdatert 26.11.2026
 
 ## Sykepengestatistikk - Kvartalsstatistikk
 
-Per 2. kvartal 2026
+Per 3. kvartal 2026
 
-Neste publisering: 26.11.2026
+Neste publisering: 25.02.2027
 
 #### Tabeller
 
-- [Antall sykepengedager og -tilfeller etter alder. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/90d8a292-e18f-440b-a127-0a3b97a94d79:f0029bc18fe1eb5717a4a48e4aa485b04b8baf94/SYKP550%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20alder.%20Kvartal%20202602.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/1c277866-fd25-4a40-9437-7390bc220996:b2e6760392471c4748d0b4ca73e1149fc33e2b55/SYKP550%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20alder.%20Kvartal%20202602.pdf)
-- [Antall sykepengedager og -tilfeller etter bosted. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/c24efdb7-0dd3-41e5-9f30-0f028ce7256e:8cb66191b4a1f90a9aa1af7e5a7b6d8c3e1aca21/SYKP510%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20bosted.%20Kvartal%20202602.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/f08163e1-fc47-420a-ba78-f9ea5c221372:e71715d66c248b9f9705fbb45814b7b7aea2ab25/SYKP510%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20bosted.%20Kvartal%20202602.pdf)
-- [Antall sykepengedager og -tilfeller etter næring. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/997134c3-8842-4b89-8ef0-dbdbd738af43:1b44df05f16a9161554636890349b77fc5596c7c/SYKP520%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20n%C3%A6ring.%20Kvartal%20202602.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/86a62c02-461c-48c2-964b-8566b07c767d:f1156f11c649ab3d93a765a251861cec516e0004/SYKP520%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20n%C3%A6ring.%20Kvartal%20202602.pdf)
-- [Antall sykepengedager og -tilfeller etter diagnose. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/8d887174-7d20-4c47-bc19-b1fb34af9fc5:50c050bbacefd9ad5fe77eaa4c717fd73d23ea6c/SYKP560%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20diagnose.%20Kvartal%20202602.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/424f368a-0fef-40f8-8064-813a2ef3a869:0830d5bcdfc8759f27d0f957dc18f1115ac99123/SYKP560%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20diagnose.%20Kvartal%20202602.pdf)
-- [Antall sykepengetilfeller med oppbrukt sykepengerett. Fylke, Diagnose og alder. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/e4e5cfe8-d8e1-438d-a5b1-0e85e8390f37:eed0b4bc0fe8ea1e1f64126f64b09b35be58ab7c/SYKP570%20Antall%20sykepengetilfeller%20med%20oppbrukt%20sykepengerett.%20Kvartal%20202602.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/ada825df-ac51-44b3-bc86-7f1f1f22c380:d1ac35bfa44b050e537226c5353ef02559816df3/SYKP570%20Antall%20sykepengetilfeller%20med%20oppbrukt%20sykepengerett.%20Kvartal%20202602.pdf)
+- [Antall sykepengedager og -tilfeller etter alder. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/014a6ab4-53b7-47b1-9907-90880cf88d66:118c0a800b43ea4aadf69c59906dc6f686149003/SYKP550%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20alder.%20Kvartal%20202603.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/b738ea53-eefc-4061-8036-4c1be353eac1:ad91ca2a3b0a2a3172fd18a4f5ea23eb3a2a550d/SYKP550%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20alder.%20Kvartal%20202603.pdf)
+- [Antall sykepengedager og -tilfeller etter bosted. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/1a0fc197-6a89-4099-a84c-7c0512764c1b:4d6501c219f8b5a37a1ba1d01c2abef0a779b814/SYKP510%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20bosted.%20Kvartal%20202603.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/0feade29-08d6-426f-9690-868e16cfeada:101c944ef5d00261214423a6b3975a5c2460ef01/SYKP510%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20bosted.%20Kvartal%20202603.pdf)
+- [Antall sykepengedager og -tilfeller etter næring. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/40a2d721-5429-4391-af45-3400ba23ba67:87d591fb1044d721f8d34c1107ac84d080703306/SYKP520%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20n%C3%A6ring.%20Kvartal%20202603.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/cac3511b-4bfb-451e-82c0-f91346d3fb44:f58efe01bc32b9e1fd80be3891e8365620fa4bc5/SYKP520%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20n%C3%A6ring.%20Kvartal%20202603.pdf)
+- [Antall sykepengedager og -tilfeller etter diagnose. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/4ddd92d5-c0a1-48cc-99b8-b2f44d0a0fe3:1c133ef9397f2dca9e4dca1464c97d8e70ba688a/SYKP560%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20diagnose.%20Kvartal%20202603.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/360a43f6-3d3f-48b3-894c-603c0f2ae358:bd7ca20765c34564d807a9e463f192a4f06df1de/SYKP560%20Antall%20sykepengedager%20og%20-tilfeller%20etter%20diagnose.%20Kvartal%20202603.pdf)
+- [Antall sykepengetilfeller med oppbrukt sykepengerett. Fylke, Diagnose og alder. Kvartal (xlsx)](https://www.nav.no/_/attachment/inline/9c6e6f04-bd13-4ea8-8dd0-1aa2cdde894e:a0244498299702593b25e47fb46096b538c1ff7a/SYKP570%20Antall%20sykepengetilfeller%20med%20oppbrukt%20sykepengerett.%20Kvartal%20202603.xlsx)[(tabell i pdf)](https://www.nav.no/_/attachment/inline/12fba960-8b7d-43ad-9505-f957ba739eb3:3da035311cceb72ecc34353a19647ac12eee5844/SYKP570%20Antall%20sykepengetilfeller%20med%20oppbrukt%20sykepengerett.%20Kvartal%20202603.pdf)
 
-#### Utviklingen i sykepenger 2. kvartal 2026
+#### Utviklingen i sykepenger 3. kvartal 2026
 
-Det ble utbetalt sykepenger for 10,3 millioner dager i 2. kvartal 2026. Dette er nesten uendret (+ 2,4 %) fra 2. kvartal i 2025. Antall sykepengetilfeller er litt over 290 000 i 2.kvartal 2026, og er nesten uendret siden samme periode i 2025 (- 1,5 %). Det ble utbetalt litt over 17,5 milliarder kroner til 279 000 personer i 2. kvartal 2026.
+Det ble utbetalt sykepenger for 8,2 millioner dager i 3. kvartal 2026. Dette er nesten uendret (+ 3 %) fra 3. kvartal i 2025. Antall sykepengetilfeller er litt over 260 000 i 3.kvartal 2026, og er uendret siden samme periode i 2025. Det ble utbetalt nesten 15 milliarder kroner i 3. kvartal 2026.
 
 Kvinner står for rundt 60 prosent av både sykepengedagene og -tilfellene. Denne fordelingen har bestått over lengre tid.
 
-Et sykepengetilfelle er ethvert tilfelle av utbetalte sykepenger. En person kan ha flere sykepengetilfeller innenfor samme kvartal. Sykepengedager er alle dager som er erstattet av folketrygden og tar ikke hensyn til gradering, i motsetning til tapte dagsverk. Sykepengetallene påvirkes generelt noe av saksbehandlingstid på sykepengeområdet i Nav. Tallene viser utbetaling av sykepenger i 2. kvartal 2026. Sykefraværet det utbetales sykepenger for, kan ha vært i samme kvartal eller tidligere.
+Et sykepengetilfelle er ethvert tilfelle av utbetalte sykepenger. En person kan ha flere sykepengetilfeller innenfor samme kvartal. Sykepengedager er alle dager som er erstattet av folketrygden og tar ikke hensyn til gradering, i motsetning til tapte dagsverk. Sykepengetallene påvirkes generelt noe av saksbehandlingstid på sykepengeområdet i Nav. Tallene viser utbetaling av sykepenger i 3. kvartal 2026. Sykefraværet det utbetales sykepenger for, kan ha vært i samme kvartal eller tidligere.
 
-De fleste næringer har endret seg lite i sykepengetilfeller og -dager siden samme periode i fjor. Helse- og sosialtjenester er fortsatt den næringen som står for den største andelen av både antall sykepengetilfeller (28,7 %) og -dager (28,7 %). For kvinner utgjør helse- og sosialtjenester over 40 prosent av alle sykepengetilfeller og -dager.
+De ulike næringene har endret seg lite i sykepengetilfeller og -dager siden samme periode i fjor. Helse- og sosialtjenester er fortsatt den næringen som står for den største andelen av både antall sykepengetilfeller (28,2 %) og -dager (26,6 %). For kvinner utgjør helse- og sosialtjenester ca. 40 prosent av alle sykepengetilfeller og -dager.
 
-De fleste diagnosegruppene er uendret siden samme kvartal i 2025. Sykdommer i luftveiene har derimot hatt en stor nedgang i både antall tilfeller (- 26,8 %), dager (- 21,4 %) og antall personer (- 26,6 %). Muskel- og skjelettlidelser utgjør den største andelen av både sykepengetilfeller (33 %) og -dager (33,9 %).
+De fleste diagnosegruppene er uendret siden samme kvartal i 2025. Sykdommer i luftveiene har hatt en nedgang både i antall sykepengetilfeller (- 14,1 %), -dager (- 4,5 %) og antall personer (- 13,8 %). Muskel- og skjelettlidelser utgjør den største andelen av både sykepengetilfeller (33,6 %), -dager (34,7 %) og antall personer (34,7 %).
 
-I 4,3 prosent av alle sykepengetilfellene i 2.kvartal 2026, er sykepengeretten brukt opp, hvorav 58,2 prosent er kvinner. Antall sykepengetilfeller med oppbrukt sykepengerett har gått noe ned (- 2,9 %). Av alle tilfeller med oppbrukt sykepengerett skyldes 35,6 prosent muskel- og skjelettlidelser. Sammen med psykiske lidelser utgjør disse 65,6 prosent av alle tilfeller som når sin maksdato for sykepenger dette kvartalet.
+I 4,3 prosent av alle sykepengetilfellene i 3.kvartal 2026, er sykepengeretten brukt opp, hvorav 56,2 prosent av disse er kvinner. Antall sykepengetilfeller med oppbrukt sykepengerett har gått noe opp (+ 1,9 %). Av alle tilfeller med oppbrukt sykepengerett skyldes 35,6 prosent muskel- og skjelettlidelser. Sammen med psykiske lidelser utgjør disse 65,4 prosent av alle tilfeller som når sin maksdato for sykepenger dette kvartalet.
 
-Kreft har hatt størst økning i antall tilfeller som har gått til maksdato (+ 17,7 %), men de utgjør bare 6,4 prosent av alle tilfellene med oppbrukt sykepengerett.
-
-En ytterligere omtale av diagnosekoder er å finne i [Sykefraværsstatistikken](https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar).
+Sykdom i fordøyelsesorganene har hatt størst økning i antall tilfeller som har gått til maksdato (+ 19,1 %), men de utgjør bare 3 prosent av alle tilfellene med oppbrukt sykepengerett. Kreft utgjør 6,5 prosent, og har også hatt en stor økning dette kvartalet (+ 18,3 %). En ytterligere omtale av diagnosekoder er å finne i [Sykefraværsstatistikken](https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar).
 
 ### Fakta
 
@@ -63,3 +61,4 @@ Kontaktinfo statistikk: nav.statistikk@nav.no
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-02** Innhold endret (se git-historikk for diff)
