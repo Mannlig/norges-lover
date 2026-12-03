@@ -2,7 +2,7 @@
 
 Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger. **Dette er saksmetadata, ikke lovtekst.**
 
-**Antall dokumenter:** 1991
+**Antall dokumenter:** 1993
 
 ## Innhold
 
@@ -1997,6 +1997,8 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Representantforslag frå stortingsrepresentantane Anne Kristine Linnestad, Anna Molberg, Erlend Larsen, Tage Pettersen og Trond Helleland om å gjenreise tilliten til jernbanen](2025-2029/200562-representantforslag-fra-stortingsrepresentantane-anne-kristine-linnestad-anna-molberg-erlend-larsen-.md)
 - [Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke  til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen  av forordning (EU) 2019/1238](2025-2029/200563-lov-om-felleseuropeisk-individuelt-pensjonsprodukt-pepp-loven-og-samtykke-til-godkjenning-av-eos-kom.md)
 - [Representantforslag fra stortingsrepresentantene Erlend Wiborg, Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet](2025-2029/200564-representantforslag-fra-stortingsrepresentantene-erlend-wiborg-bard-hoksrud-frank-edvard-sve-may-hel.md)
+- [Oppnevning av vikar for Sivilombudet](2025-2029/200565-oppnevning-av-vikar-for-sivilombudet.md)
+- [Oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030](2025-2029/200566-oppnevning-av-riksvalgstyre-for-perioden-1-januar-2027-til-31-desember-2030.md)
 - [Grunnlovsforslag fra Ingvild Wetrhus Thorsvik, Guri Melby, Grunde Almeland, Ane Breivik, Abid Raja og Alfred Jens Bjørlo om ny § 103 (om rett til frivillig å avbryte eget svangerskap)](2025-2029/93233-grunnlovsforslag-fra-ingvild-wetrhus-thorsvik-guri-melby-grunde-almeland-ane-breivik-abid-raja-og-al.md)
 - [Grunnlovsforslag fra Michael Tetzschner om § 95 nytt tredje ledd (om at staten ikke skal kunne skatte- og avgiftsbelegge rettslig arbeid som utføres i forbindelse med saker som skal behandles av domstolene)](2025-2029/99311-grunnlovsforslag-fra-michael-tetzschner-om-95-nytt-tredje-ledd-om-at-staten-ikke-skal-kunne-skatte-o.md)
 - [Grunnlovsforslag fra Michael Tetzschner og Morten Wold om endring i § 98 (om forbud mot uforholdsmessig inngrep overfor den enkelte)](2025-2029/99312-grunnlovsforslag-fra-michael-tetzschner-og-morten-wold-om-endring-i-98-om-forbud-mot-uforholdsmessig.md)
