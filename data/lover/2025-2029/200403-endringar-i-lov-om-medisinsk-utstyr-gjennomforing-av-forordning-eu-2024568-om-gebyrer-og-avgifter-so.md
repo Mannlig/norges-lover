@@ -1,4 +1,4 @@
-<!-- innholds-hash: f5ef0bc6ed9f6b0edf36bf577477add4a6f590fe4ad0e379292ee8485eddeb4f -->
+<!-- innholds-hash: 08e873472814116d34e20b7cc1b992d27c4c58ef829cdc1fbcab24f989bfbcdb -->
 
 # Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen (S-delen)
 - **Status:** 2
-- **Henvisning:** Prop. 111 LS (2025–2026)
+- **Henvisning:** Prop. 111 LS (2025–2026), Innst. 103 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T10:02:49Z
+- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200403
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 1,
   "emne_liste": [],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 111 LS (2025–2026)",
+  "henvisning": "Prop. 111 LS (2025–2026), Innst. 103 S (2026-2027)",
   "id": 200403,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17660,
+  "innstilling_kode": 1,
   "komite": {
     "id": "HELSEOMS",
     "navn": "Helse- og omsorgskomiteen"
@@ -58,7 +58,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1790719200000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 2,
   "tittel": "Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen",
   "type": 2
@@ -72,3 +72,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-12-01** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

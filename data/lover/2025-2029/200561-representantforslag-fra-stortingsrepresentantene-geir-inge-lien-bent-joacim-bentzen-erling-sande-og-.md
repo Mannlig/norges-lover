@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4e4bab1aeeecc7338b5efe474f8b8e4d18b0cbcd30c3c98d9ae9f51c257d1beb -->
+<!-- innholds-hash: 7f7728f38f60365ea866dbd9669dec9326b9f12c67a0a839d8147a8d26c13b97 -->
 
 # Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bent-Joacim Bentzen, Erling Sande og Geir Pollestad om å sikre fremtiden til Kystruten
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200561
 - **Type:** 2
 - **Korttittel:** Representantforslag om å sikre fremtiden til Kystruten
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:64 S (2026–2027)
-- **Komité:** 
+- **Komité:** Samferdselskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
+- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200561
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -108,12 +108,35 @@
   "id": 200561,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "SAM",
+    "navn": "Samferdselskomiteen"
+  },
   "korttittel": "Representantforslag om å sikre fremtiden til Kystruten",
   "sak_fremmet_id": 200561,
-  "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 3,
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Karlsen",
+      "foedselsdato": "/Date(369352800000+0200)/",
+      "fornavn": "Tom Einar",
+      "id": "TOMKAR",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Tr",
+        "navn": "Troms"
+      },
+      "parti": {
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bent-Joacim Bentzen, Erling Sande og Geir Pollestad om å sikre fremtiden til Kystruten",
   "type": 2
 }
@@ -124,3 +147,4 @@
 ## Endringshistorikk
 
 - **2026-12-01** Første gang hentet
+- **2026-12-03** Innhold endret (se git-historikk for diff)

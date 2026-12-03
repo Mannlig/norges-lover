@@ -1,15 +1,15 @@
-<!-- innholds-hash: b2e53af580f5e91e196adc55cab75de96ec7ff89206d3f274acf6df08d708cce -->
+<!-- innholds-hash: c133b0f8b4a22dc82d58c162f10c4dbdff0a96f421469ccbaa28e49804260c7c -->
 
 # «Jeg er ikke her for å stanse penger»  Nav-veilederes bruk av sanksjonsregelverket for dagpenger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2024/jeg-er-ikke-her-for-a-stanse-penger-nav-veilederes-bruk-av-sanksjonsregelverket-for-dagpenger
-- **Sist oppdatert i arkivet:** 2026-10-08T22:24:13Z
+- **Sist oppdatert i arkivet:** 2026-12-03T18:29:43Z
 
 ## Innhold
 
-Publisert 27.11.2024 | Oppdatert 27.11.2024
+Publisert 27.11.2024 | Oppdatert 02.12.2026
 
 ## «Jeg er ikke her for å stanse penger» Nav-veilederes bruk av sanksjonsregelverket for dagpenger
 
@@ -25,7 +25,7 @@ Samtidig er veilederne opptatt av at det er viktig å kunne sanksjonere dagpenge
 
 Veilederne oppgir flere grunner til at de lar være å sanksjonere, selv om dagpengemottakeren ifølge regelverket skulle vært ilagt en sanksjon. Sanksjonering skaper merarbeid både for Nav-kontoret og andre deler av organisasjonen, og veilederne vil derfor helst unngå det. I tillegg fremhever veilederne at trekk ved arbeidssøkerne kan virke formildende. De nevner blant annet lav digital kompetanse, lav språkkompetanse, helseutfordringer, eller hensynet til personens familie og særlig barn.
 
-([nettversjon](https://arbeidogvelferd.nav.no/journal/2024/3/m-2490/%C2%ABJeg_er_ikke_her_for_%C3%A5_stanse_penger%C2%BB_Nav-veilederes_bruk_av_sanksjonsregelverket_for_dagpenger)) ([DOI](https://doi.org/10.60847/NAV.5222))
+([nettversjon](https://arbeidogvelferd.nav.no/article/2024/12/%C2%ABJeg-er-ikke-her-for-%C3%A5-stanse-penger%C2%BB-)) ([DOI](https://doi.org/10.60847/NAV.5222))
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2024/jeg-er-ikke-her-for-a-stanse-penger-nav-veilederes-bruk-av-sanksjonsregelverket-for-dagpenger) av norges-lover-bot.*
@@ -33,3 +33,4 @@ Veilederne oppgir flere grunner til at de lar være å sanksjonere, selv om dagp
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-03** Innhold endret (se git-historikk for diff)

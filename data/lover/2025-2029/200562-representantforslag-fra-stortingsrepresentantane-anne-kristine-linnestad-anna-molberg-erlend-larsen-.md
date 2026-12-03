@@ -1,4 +1,4 @@
-<!-- innholds-hash: 63ad9665b0a6a3b0141b0874830ba1d94efd0628f0db6ff3df77698dadf5003b -->
+<!-- innholds-hash: d4ed26616e10639d62d476298cf774d34d9ca5a576a09c7c1f0e733cc97c889b -->
 
 # Representantforslag frå stortingsrepresentantane Anne Kristine Linnestad, Anna Molberg, Erlend Larsen, Tage Pettersen og Trond Helleland om å gjenreise tilliten til jernbanen
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200562
 - **Type:** 2
 - **Korttittel:** Representantforslag om å gjenreise tilliten til jernbanen
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:65 S (2026–2027)
-- **Komité:** 
+- **Komité:** Samferdselskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
+- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200562
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -127,12 +127,35 @@
   "id": 200562,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "SAM",
+    "navn": "Samferdselskomiteen"
+  },
   "korttittel": "Representantforslag om å gjenreise tilliten til jernbanen",
   "sak_fremmet_id": 200562,
-  "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 3,
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Sølvberg",
+      "foedselsdato": "/Date(208044000000+0200)/",
+      "fornavn": "Remi",
+      "id": "REMSLV",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Øs",
+        "navn": "Østfold"
+      },
+      "parti": {
+        "id": "R",
+        "navn": "Rødt",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag frå stortingsrepresentantane Anne Kristine Linnestad, Anna Molberg, Erlend Larsen, Tage Pettersen og Trond Helleland om å gjenreise tilliten til jernbanen",
   "type": 2
 }
@@ -143,3 +166,4 @@
 ## Endringshistorikk
 
 - **2026-12-01** Første gang hentet
+- **2026-12-03** Innhold endret (se git-historikk for diff)

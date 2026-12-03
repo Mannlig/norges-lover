@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8abff1336a8235ec36ff88a637c1f6904d6cdacf297b964018ab9c37c73275de -->
+<!-- innholds-hash: 003dfa7c4bbcd351e32df24355e8f0db2cdc9cc9348c7c277443e3f3fe2894bf -->
 
 # Representantforslag fra stortingsrepresentantene Erlend Wiborg, Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200564
 - **Type:** 2
 - **Korttittel:** Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:66 S (2026–2027)
-- **Komité:** 
+- **Komité:** Samferdselskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -146,12 +146,15 @@
   "id": 200564,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "SAM",
+    "navn": "Samferdselskomiteen"
+  },
   "korttittel": "Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
   "sak_fremmet_id": 200564,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796166000000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Erlend Wiborg, Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
   "type": 2
 }
@@ -162,3 +165,4 @@
 ## Endringshistorikk
 
 - **2026-12-02** Første gang hentet
+- **2026-12-03** Innhold endret (se git-historikk for diff)

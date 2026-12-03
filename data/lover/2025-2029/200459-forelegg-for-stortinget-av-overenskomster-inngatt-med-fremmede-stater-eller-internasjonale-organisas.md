@@ -1,4 +1,4 @@
-<!-- innholds-hash: ceff2aede5da60239d0677d7ec9a34a34922d34368a35d4d4ab858c4e47c1f9e -->
+<!-- innholds-hash: ba7d60597412f8049b28273eb702e496641820815ae0205a1fd2f1dae556ff1b -->
 
 # Forelegg for Stortinget av overenskomster inngått med fremmede stater eller internasjonale organisasjoner i 2023
 
@@ -10,11 +10,11 @@
 - **Korttittel:** Forelegg for Stortinget av overenskomster inngått med fremmede stater eller internasjonale organisasjoner i 2023
 - **Status:** 2
 - **Henvisning:** Innst. 87 S (2026-2027)
-- **Komité:** Utenriks- og forsvarskomiteen
+- **Komité:** Kommunal- og forvaltningskomiteen
 - **Emner:** Internasjonalt samarbeid, Traktater
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
+- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200459
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -47,32 +47,12 @@
   "innstilling_id": 17645,
   "innstilling_kode": 1,
   "komite": {
-    "id": "UFK",
-    "navn": "Utenriks- og forsvarskomiteen"
+    "id": "KOMMFORV",
+    "navn": "Kommunal- og forvaltningskomiteen"
   },
   "korttittel": "Forelegg for Stortinget av overenskomster inngått med fremmede stater eller internasjonale organisasjoner i 2023",
   "sak_fremmet_id": 200459,
-  "saksordfoerer_liste": [
-    {
-      "doedsdato": null,
-      "etternavn": "Sayed",
-      "foedselsdato": "/Date(877125600000+0200)/",
-      "fornavn": "Jonas Andersen",
-      "id": "JONSAY",
-      "kjoenn": 2,
-      "fylke": {
-        "historisk_fylke": false,
-        "id": "Ro",
-        "navn": "Rogaland"
-      },
-      "parti": {
-        "id": "KrF",
-        "navn": "Kristelig Folkeparti",
-        "representert_parti": true
-      },
-      "vara_representant": false
-    }
-  ],
+  "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
   "tittel": "Forelegg for Stortinget av overenskomster inngått med fremmede stater eller internasjonale organisasjoner i 2023",
@@ -88,3 +68,4 @@
 - **2026-11-11** Innhold endret (se git-historikk for diff)
 - **2026-11-16** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

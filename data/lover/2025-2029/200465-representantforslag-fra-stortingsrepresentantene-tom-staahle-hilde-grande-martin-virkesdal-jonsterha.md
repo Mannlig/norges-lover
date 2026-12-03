@@ -1,20 +1,20 @@
-<!-- innholds-hash: 6b111d18ddf94d40b5963247485c61da8476e18fb630a46657d0f0660a6d1e8d -->
+<!-- innholds-hash: ce6ea1e9099869c7d460e53d38dfcafd6c5adefcd8591274e305eb843e15c422 -->
 
-# Representantforslag fra stortingsrepresentantene Tom Staahle, Hilde Grande, Martin Virkesdal Jonsterhaug og Hans Andreas Limi om å styrke den finansielle robustheten til Statens pensjonsfond utland, gjennom å vurdere økt diversifisering og alternative reserveaktiva
+# Representantforslag fra stortingsrepresentantene Tom Staahle, Hilde Grande, Martin Virkesdal Jonsterhaug og Hans Andreas Limi om å styrke den finansielle robustheten til Statens pensjonsfond utland gjennom å vurdere økt diversifisering og alternative reserveaktiva
 
 ## Metadata
 
 - **Kilde:** Stortingets åpne API – https://data.stortinget.no
 - **Sak-ID:** 200465
 - **Type:** 2
-- **Korttittel:** Representantforslag om å styrke den finansielle robustheten til Statens pensjonsfond utland, gjennom å vurdere økt diversifisering og alternative reserveaktiva
+- **Korttittel:** Representantforslag om å styrke den finansielle robustheten til Statens pensjonsfond utland gjennom å vurdere økt diversifisering og alternative reserveaktiva
 - **Status:** 2
 - **Henvisning:** Dokument 8:18 S (2026–2027), Innst. 76 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Norges bank, Statens pensjonsfond
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200465
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -127,7 +127,7 @@
     "id": "FINANS",
     "navn": "Finanskomiteen"
   },
-  "korttittel": "Representantforslag om å styrke den finansielle robustheten til Statens pensjonsfond utland, gjennom å vurdere økt diversifisering og alternative reserveaktiva",
+  "korttittel": "Representantforslag om å styrke den finansielle robustheten til Statens pensjonsfond utland gjennom å vurdere økt diversifisering og alternative reserveaktiva",
   "sak_fremmet_id": 200465,
   "saksordfoerer_liste": [
     {
@@ -152,7 +152,7 @@
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
   "status": 2,
-  "tittel": "Representantforslag fra stortingsrepresentantene Tom Staahle, Hilde Grande, Martin Virkesdal Jonsterhaug og Hans Andreas Limi om å styrke den finansielle robustheten til Statens pensjonsfond utland, gjennom å vurdere økt diversifisering og alternative reserveaktiva",
+  "tittel": "Representantforslag fra stortingsrepresentantene Tom Staahle, Hilde Grande, Martin Virkesdal Jonsterhaug og Hans Andreas Limi om å styrke den finansielle robustheten til Statens pensjonsfond utland gjennom å vurdere økt diversifisering og alternative reserveaktiva",
   "type": 2
 }
 ```
@@ -166,3 +166,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

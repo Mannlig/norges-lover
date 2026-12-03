@@ -1,4 +1,4 @@
-<!-- innholds-hash: 77411d730ad1d6ab7fa131386eaf3b277c5e4a0cf30ef24c6c2ffe7e0129b5ba -->
+<!-- innholds-hash: 063c9a160c99b1dcea5ef410fdfd49a0e6f6c01caeadadc2a9b9295b98bf6cde -->
 
 # Representantforslag frå stortingsrepresentantane Kjersti Toppe og Ole Herman Sveian om rekruttering av bioingeniørar til norsk helseteneste
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om rekruttering av bioingeniørar til norsk helseteneste
 - **Status:** 2
-- **Henvisning:** Dokument 8:208 S (2025-2026)
+- **Henvisning:** Dokument 8:208 S (2025-2026), Innst. 100 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200142
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -66,10 +66,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:208 S (2025-2026)",
+  "henvisning": "Dokument 8:208 S (2025-2026), Innst. 100 S (2026-2027)",
   "id": 200142,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17661,
+  "innstilling_kode": 1,
   "komite": {
     "id": "HELSEOMS",
     "navn": "Helse- og omsorgskomiteen"
@@ -97,7 +97,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1774393200000+0100)/",
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag frå stortingsrepresentantane Kjersti Toppe og Ole Herman Sveian om rekruttering av bioingeniørar til norsk helseteneste",
   "type": 2
@@ -109,3 +109,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-03** Innhold endret (se git-historikk for diff)

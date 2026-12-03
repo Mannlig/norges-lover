@@ -1,15 +1,15 @@
-<!-- innholds-hash: f15172133e93335a8d11309e30578848aa070a01eae42676c422e7016a805ed7 -->
+<!-- innholds-hash: b3a5bf39c4409584e2d6d488b67324145e5fead68cfc465f417e01f925d0eb54 -->
 
 # Midlertidig lønnstilskudd: I hvilken grad oppnås en stabil arbeidstilknytning? - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2024/midlertidig-lonnstilskudd-i-hvilken-grad-oppnas-en-stabil-arbeidstilknytning
-- **Sist oppdatert i arkivet:** 2026-10-08T22:25:34Z
+- **Sist oppdatert i arkivet:** 2026-12-03T18:31:06Z
 
 ## Innhold
 
-Publisert 02.12.2024 | Oppdatert 02.12.2024
+Publisert 02.12.2024 | Oppdatert 02.12.2026
 
 ## Midlertidig lønnstilskudd: I hvilken grad oppnås en stabil arbeidstilknytning?
 
@@ -25,7 +25,7 @@ Sannsynligheten for at ordinære arbeidssøkere på midlertidig lønnstilskudd o
 
 Når det gjelder deltakere med nedsatt arbeidsevne, er betydningen av ulike kjennetegn mer usikker. Men i denne gruppen oppnår menn en stabil arbeidstilknytning i større grad enn kvinner. I begge hovedgruppene er sannsynligheten for å oppnå en stabil arbeidstilknytning lavere blant dem som året før deltok på andre tiltak. Dette kan skyldes at de som har behov for andre tiltak før lønnstilskudd har mindre gode forutsetninger for å komme i ordinært arbeid, sammenlignet med dem som ikke har dette behovet.
 
-([nettversjon](https://arbeidogvelferd.nav.no/journal/2024/3/m-2853/Midlertidig_l%C3%B8nnstilskudd:_I_hvilken_grad_oppn%C3%A5s_en_stabil_arbeidstilknytning)) ([DOI](https://doi.org/10.60847/NAV.5211))
+([nettversjon](https://arbeidogvelferd.nav.no/article/2024/12/Midlertidig-l%C3%B8nnstilskudd-I-hvilken-grad-oppn%C3%A5s-en-stabil-arbeidstilknytning)) ([DOI](https://doi.org/10.60847/NAV.5211))
 
 Abstract
 
@@ -43,3 +43,4 @@ When it comes to participants with reduced work capacity, the significance of in
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-03** Innhold endret (se git-historikk for diff)

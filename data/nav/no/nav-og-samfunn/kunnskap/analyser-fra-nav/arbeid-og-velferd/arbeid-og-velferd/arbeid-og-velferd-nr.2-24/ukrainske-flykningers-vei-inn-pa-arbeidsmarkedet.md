@@ -1,15 +1,15 @@
-<!-- innholds-hash: 34de75a1fdc7fff4ab0c3710906ff7b348c4d553caf83b477042219c350df821 -->
+<!-- innholds-hash: f44b447290e2d326aac51d21c03bd062c47875e2879bf23e547eaabb3274a5e8 -->
 
 # Ukrainske flykningers vei inn på arbeidsmarkedet - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.2-24/ukrainske-flykningers-vei-inn-pa-arbeidsmarkedet
-- **Sist oppdatert i arkivet:** 2026-10-08T22:20:03Z
+- **Sist oppdatert i arkivet:** 2026-12-03T18:25:35Z
 
 ## Innhold
 
-Publisert 13.06.2024 | Oppdatert 13.06.2024
+Publisert 13.06.2024 | Oppdatert 02.12.2026
 
 ## Ukrainske flykningers vei inn på arbeidsmarkedet
 
@@ -27,7 +27,7 @@ Om lag 70 prosent av ukrainerne har deltatt i introduksjonsprogrammet, og i gjen
 
 Ukrainerne har en midlertidig beskyttelse. Det er likevel grunn til å tro at mange av dem vil bli værende her over tid. Det oppstår dermed et dilemma i arbeidsmarkedspolitikken – midlertidigheten tilsier at de bør raskt ut i arbeid, men det kan være hensiktsmessig å prioritere en langvarig tilknytning til arbeidsmarkedet, dersom oppholdet blir permanent.
 
-Ukrainske flykningers vei inn på arbeidsmarkedet ([Nettversjon](https://arbeidogvelferd.nav.no/journal/2024/2/m-454/Ukrainske_flyktningers_vei_inn_p%C3%A5_arbeidsmarkedet)) ([DOI](https://doi.org/10.60847/NAV.4794))
+Ukrainske flykningers vei inn på arbeidsmarkedet ([Nettversjon](https://arbeidogvelferd.nav.no/article/2024/06/Ukrainske-flyktningers-vei-inn-p%C3%A5-arbeidsmarkedet)) ([DOI](https://doi.org/10.60847/NAV.4794))
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.2-24/ukrainske-flykningers-vei-inn-pa-arbeidsmarkedet) av norges-lover-bot.*
@@ -35,3 +35,4 @@ Ukrainske flykningers vei inn på arbeidsmarkedet ([Nettversjon](https://arbeido
 ## Endringshistorikk
 
 - **2026-10-08** Første gang hentet
+- **2026-12-03** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 421f1af0f6d403053e745ebaf2a7ab60b75a3737270c470a51bc917fed3dd86e -->
+<!-- innholds-hash: 296040422200e4df8682a2301111904d026e7471a3bd506dc98a3c7231d841db -->
 
 # Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))
 - **Status:** 2
-- **Henvisning:** Prop. 111 LS (2025–2026)
+- **Henvisning:** Prop. 111 LS (2025–2026), Innst. 102 L (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T10:02:49Z
+- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200404
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 1,
   "emne_liste": [],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 111 LS (2025–2026)",
+  "henvisning": "Prop. 111 LS (2025–2026), Innst. 102 L (2026-2027)",
   "id": 200404,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17659,
+  "innstilling_kode": 2,
   "komite": {
     "id": "HELSEOMS",
     "navn": "Helse- og omsorgskomiteen"
@@ -58,7 +58,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1790719200000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 2,
   "tittel": "Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen",
   "type": 3
@@ -72,3 +72,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-12-01** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)
