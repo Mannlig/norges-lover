@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0b567cc0363221ea074c26a89208d648ce8af1426487209bcbdfcebdaaa5c40a -->
+<!-- innholds-hash: fd633cf30bde1dc68b79192c3a2681b2fdcb74feee33c1dde3afbd23dc348289 -->
 
 # Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Bjørnar Moxnes, Geir Jørgensen og Terje Kollbotn om stans i datasenterutbygging og kontroll over kraft- og industripolitikken
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om stans i datasenterutbygging og kontroll over kraft- og industripolitikken
 - **Status:** 2
-- **Henvisning:** Dokument 8:6 S (2026–2027)
+- **Henvisning:** Dokument 8:6 S (2026–2027), Innst. 99 L (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** Elektrisitet, Næringsliv, Kommunikasjonsteknologi, Samfunnssikkerhet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-03T20:34:28Z
+- **Sist oppdatert i arkivet:** 2026-12-04T05:03:06Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200424
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -133,10 +133,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:6 S (2026–2027)",
+  "henvisning": "Dokument 8:6 S (2026–2027), Innst. 99 L (2026-2027)",
   "id": 200424,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17663,
+  "innstilling_kode": 2,
   "komite": {
     "id": "ENERGI",
     "navn": "Energi- og miljøkomiteen"
@@ -164,7 +164,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791237600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Bjørnar Moxnes, Geir Jørgensen og Terje Kollbotn om stans i datasenterutbygging og kontroll over kraft- og industripolitikken",
   "type": 2
@@ -180,3 +180,4 @@
 - **2026-10-13** Innhold endret (se git-historikk for diff)
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

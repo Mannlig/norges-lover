@@ -1,4 +1,4 @@
-<!-- innholds-hash: 03367d57289a53fff6bb84ed599414ce2d97e0514a713d5b493339d9f7084e2a -->
+<!-- innholds-hash: e3dc314229e4f15575aeff429db56be6070594c8ebb662c3b2fbfde59482f29a -->
 
 # Representantforslag fra stortingsrepresentantene Lars Haltbrekken, Kirsti Bergstø, Marthe Hammer, Anne Lise Gjerstad Fredlund, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen, Ingrid Fiskaa, Audun Hammer Hovda og Marian Hussein om konsesjonssystem for etablering av datasentre
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om konsesjonssystem for etablering av datasentre
 - **Status:** 2
-- **Henvisning:** Dokument 8:9 S (2026–2027)
+- **Henvisning:** Dokument 8:9 S (2026–2027), Innst. 99 L (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** Næringsutvikling, Kommunikasjonsteknologi
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-03T20:34:28Z
+- **Sist oppdatert i arkivet:** 2026-12-04T05:03:06Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200427
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -214,10 +214,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:9 S (2026–2027)",
+  "henvisning": "Dokument 8:9 S (2026–2027), Innst. 99 L (2026-2027)",
   "id": 200427,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17663,
+  "innstilling_kode": 2,
   "komite": {
     "id": "ENERGI",
     "navn": "Energi- og miljøkomiteen"
@@ -245,7 +245,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791237600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Lars Haltbrekken, Kirsti Bergstø, Marthe Hammer, Anne Lise Gjerstad Fredlund, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen, Ingrid Fiskaa, Audun Hammer Hovda og Marian Hussein om konsesjonssystem for etablering av datasentre",
   "type": 2
@@ -261,3 +261,4 @@
 - **2026-10-13** Innhold endret (se git-historikk for diff)
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)
