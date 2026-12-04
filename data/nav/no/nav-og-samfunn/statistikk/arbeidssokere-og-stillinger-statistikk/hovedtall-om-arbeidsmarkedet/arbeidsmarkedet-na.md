@@ -1,15 +1,15 @@
-<!-- innholds-hash: ac2f61c5faed4d584e9f42b9301123d8e6cfb83db0a9c20ea031d2b83f13ea43 -->
+<!-- innholds-hash: b4f66b0b6a561d2c93b007a575bb7ea40004f3579c639661130d48b6bad7946d -->
 
 # Arbeidsmarkedet nå - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet/arbeidsmarkedet-na
-- **Sist oppdatert i arkivet:** 2026-11-12T08:07:21Z
+- **Sist oppdatert i arkivet:** 2026-12-04T14:59:44Z
 
 ## Innhold
 
-Publisert 28.05.2021 | Oppdatert 30.10.2026
+Publisert 28.05.2021 | Oppdatert 27.11.2026
 
 ## Arbeidsmarkedet nå
 
@@ -17,6 +17,8 @@ I Arbeidsmarkedet nå retter vi beskrivelsen mot mer analytiske miljøer enn det
 
 #### 2026
 
+- [Arbeidsmarkedet nå - november 2026](https://www.nav.no/_/attachment/download/57f0e262-8fdf-4050-8652-ce9f9e427a69:df99d0bd43b943f214a6815050e83d8ca4e359b7/Arbeidsmarkedet%20n%C3%A5%20-%20november%202026.pdf)
+- [Tallgrunnlag - november 2026](https://www.nav.no/_/attachment/download/9a869da5-e912-4a53-9e38-a3c8134d9c42:2cc744cb1fc80c056016de29cf60841c38d59dd3/Tallgrunnlag%20Arbeidsmarkedet%20n%C3%A5%20-%20november%202026.xlsx)
 - [Arbeidsmarkedet nå - oktober 2026](https://www.nav.no/_/attachment/download/dc780bdb-9dc3-44d7-bb20-6e07bd22637c:6b64bf170d2214f7a1df87068275665eb70d369f/Arbeidsmarkedet%20n%C3%A5%20-%20oktober%202026.pdf)
 - [Tallgrunnlag - oktober 2026](https://www.nav.no/_/attachment/download/10de1453-8622-4222-81b4-b42fb4859c37:c4a9384ff8f49c213497a4625ae3ee491b121767/Tallgrunnlag%20Arbeidsmarkedet%20n%C3%A5%20-%20oktober%202026.xlsx)
 - [Arbeidsmarkedet nå - september 2026](https://www.nav.no/_/attachment/download/5011812a-5d75-4143-9b55-cf3a9107a475:a099bf4293de907b8b8952e983771de604514e23/Arbeidsmarkedet%20n%C3%A5%20-%20september%202026.pdf)
@@ -68,3 +70,4 @@ I Arbeidsmarkedet nå retter vi beskrivelsen mot mer analytiske miljøer enn det
 
 - **2026-10-09** Første gang hentet
 - **2026-11-12** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

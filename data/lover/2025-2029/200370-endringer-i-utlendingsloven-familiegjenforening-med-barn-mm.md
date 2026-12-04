@@ -1,4 +1,4 @@
-<!-- innholds-hash: 60ebb986f617a3f01b843ecb2ac5641111aaa3f671191493d9fc7bf018214663 -->
+<!-- innholds-hash: e9c5bf24c7750429c051fedeedb248b150d100706f743cdb1b874ec00ee2d737 -->
 
 # Endringer i utlendingsloven (familiegjenforening med barn m.m.)
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 108 L (2025–2026), Innst. 64 L (2026-2027), Lovvedtak 3 (2026-2027)
 - **Komité:** Kommunal- og forvaltningskomiteen
-- **Emner:** Innvandrere, Familie, Barn
+- **Emner:** 
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T21:46:57Z
+- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200370
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,29 +25,7 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
-  "emne_liste": [
-    {
-      "er_hovedemne": true,
-      "hovedemne_id": 18,
-      "id": 18,
-      "navn": "Innvandrere",
-      "underemne_liste": []
-    },
-    {
-      "er_hovedemne": true,
-      "hovedemne_id": 40,
-      "id": 40,
-      "navn": "Familie",
-      "underemne_liste": []
-    },
-    {
-      "er_hovedemne": false,
-      "hovedemne_id": 40,
-      "id": 41,
-      "navn": "Barn",
-      "underemne_liste": []
-    }
-  ],
+  "emne_liste": [],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 108 L (2025–2026), Innst. 64 L (2026-2027), Lovvedtak 3 (2026-2027)",
   "id": 200370,
@@ -98,3 +76,4 @@
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6f9fff396b351042f10aa6115c378096d6428407a25a22de0a42eb63937c6d24 -->
+<!-- innholds-hash: 660bb3009e14846b48cb462f2f5d5604199867ca39d39ccea0f5dc985caaa74f -->
 
 # Datatilsynets og Personvernnemndas årsrapportar for 2025
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Meld. St. 13 (2025–2026), Innst. 41 S (2026-2027)
 - **Komité:** Kommunal- og forvaltningskomiteen
-- **Emner:** Personvern, Kommunikasjonsteknologi
+- **Emner:** 
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
+- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200389
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,22 +25,7 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 2,
-  "emne_liste": [
-    {
-      "er_hovedemne": false,
-      "hovedemne_id": 11,
-      "id": 17,
-      "navn": "Personvern",
-      "underemne_liste": []
-    },
-    {
-      "er_hovedemne": false,
-      "hovedemne_id": 2,
-      "id": 179,
-      "navn": "Kommunikasjonsteknologi",
-      "underemne_liste": []
-    }
-  ],
+  "emne_liste": [],
   "forslagstiller_liste": [],
   "henvisning": "Meld. St. 13 (2025–2026), Innst. 41 S (2026-2027)",
   "id": 200389,
@@ -90,3 +75,4 @@
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

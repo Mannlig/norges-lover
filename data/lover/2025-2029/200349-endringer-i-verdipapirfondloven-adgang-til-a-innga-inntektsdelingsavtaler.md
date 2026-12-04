@@ -1,4 +1,4 @@
-<!-- innholds-hash: 637ba1a4057235c088cb82c9316a4fb23dca98b673d9c0ce9c59579b1c887db3 -->
+<!-- innholds-hash: fd2a5146cf0252ca4e990fa2224c1e4d993a3d316caf8a956d17595d761000d4 -->
 
 # Endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 103 L (2025–2026), Innst. 50 L (2026-2027), Lovvedtak 4 (2026-2027)
 - **Komité:** Finanskomiteen
-- **Emner:** Finanser, Aksjer
+- **Emner:** 
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
+- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200349
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,22 +25,7 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
-  "emne_liste": [
-    {
-      "er_hovedemne": true,
-      "hovedemne_id": 187,
-      "id": 187,
-      "navn": "Finanser",
-      "underemne_liste": []
-    },
-    {
-      "er_hovedemne": false,
-      "hovedemne_id": 187,
-      "id": 192,
-      "navn": "Aksjer",
-      "underemne_liste": []
-    }
-  ],
+  "emne_liste": [],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 103 L (2025–2026), Innst. 50 L (2026-2027), Lovvedtak 4 (2026-2027)",
   "id": 200349,
@@ -266,3 +251,4 @@
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

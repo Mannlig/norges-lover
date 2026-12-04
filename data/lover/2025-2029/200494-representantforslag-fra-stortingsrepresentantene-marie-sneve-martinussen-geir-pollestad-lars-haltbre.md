@@ -1,4 +1,4 @@
-<!-- innholds-hash: f1b9f4fd6f83c7e0527f3c908a6c2b1629085f4351b6d6785769c8d30896e368 -->
+<!-- innholds-hash: 4d53f26d481b5a3228fd1b8071981d2353f95b46c4152e5c553fb6377a76753a -->
 
 # Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Geir Pollestad, Lars Haltbrekken, Hans Edvard Askjer og Frøya Skjold Sjursæther om midlertidig stans av økt strømforbruk til datasentre
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om midlertidig stans av økt strømforbruk til datasentre (S-delen)
 - **Status:** 2
-- **Henvisning:** Dokument 8:34 LS (2026-2027)
+- **Henvisning:** Dokument 8:34 LS (2026-2027), Innst. 99 L (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-16T11:28:20Z
+- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200494
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -123,10 +123,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:34 LS (2026-2027)",
+  "henvisning": "Dokument 8:34 LS (2026-2027), Innst. 99 L (2026-2027)",
   "id": 200494,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17663,
+  "innstilling_kode": 2,
   "komite": {
     "id": "ENERGI",
     "navn": "Energi- og miljøkomiteen"
@@ -154,7 +154,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1793660400000+0100)/",
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Geir Pollestad, Lars Haltbrekken, Hans Edvard Askjer og Frøya Skjold Sjursæther om midlertidig stans av økt strømforbruk til datasentre",
   "type": 2
@@ -168,3 +168,4 @@
 - **2026-11-03** Første gang hentet
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-16** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

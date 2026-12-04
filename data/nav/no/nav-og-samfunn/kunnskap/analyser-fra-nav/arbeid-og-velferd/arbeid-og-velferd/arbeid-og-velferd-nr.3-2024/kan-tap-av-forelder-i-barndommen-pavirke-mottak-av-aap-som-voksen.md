@@ -1,15 +1,15 @@
-<!-- innholds-hash: 9fa6ee331895284f8bfd769ac23662f24769fbcb190d707a31f8a3cbf54f2817 -->
+<!-- innholds-hash: ab99b33e093cbbe19eb6590bbe86eed6e9d4d75eb465c58a745a0d6a8a1a8835 -->
 
 # Kan tap av forelder i barndommen påvirke mottak av AAP som voksen? - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.3-2024/kan-tap-av-forelder-i-barndommen-pavirke-mottak-av-aap-som-voksen
-- **Sist oppdatert i arkivet:** 2026-10-09T06:06:46Z
+- **Sist oppdatert i arkivet:** 2026-12-04T15:06:47Z
 
 ## Innhold
 
-Publisert 21.11.2024 | Oppdatert 21.11.2024
+Publisert 21.11.2024 | Oppdatert 02.12.2026
 
 ## Kan tap av forelder i barndommen påvirke mottak av AAP som voksen?
 
@@ -25,7 +25,7 @@ Denne sammenhengen er sterkere blant barn av foreldre med lavere utdanning. Vi f
 
 Studien understreker behovet for økt kunnskap og bedre støtte til barn i sårbare situasjoner, samt viktigheten av samarbeid mellom Nav, helsetjenester og barnevern for å forebygge langvarige helseproblemer hos barn som opplever traumatiske hendelser. Våre funn viser at foreldres død i barndommen ikke nødvendigvis påvirker barns senere AAP-mottak, men at noen barn lever i sårbare familier som av ulike årsaker gir økt risiko for å motta helserelaterte ytelser som voksne.
 
-([Nettversjon](https://arbeidogvelferd.nav.no/journal/2024/3/m-1863/Kan_tap_av_forelder_i_barndommen_p%C3%A5virke_mottak_av_AAP_som_voksen)) ([DOI](https://doi.org/10.60847/NAV.5221))
+([Nettversjon](https://arbeidogvelferd.nav.no/article/2024/12/Kan-tap-av-forelder-i-barndommen-p%C3%A5virke-mottak-av-AAP-som-voksen)) ([DOI](https://doi.org/10.60847/NAV.5221))
 
 Abstract
 
@@ -43,3 +43,4 @@ The study highlights the need for increased knowledge and better support for chi
 ## Endringshistorikk
 
 - **2026-10-09** Første gang hentet
+- **2026-12-04** Innhold endret (se git-historikk for diff)

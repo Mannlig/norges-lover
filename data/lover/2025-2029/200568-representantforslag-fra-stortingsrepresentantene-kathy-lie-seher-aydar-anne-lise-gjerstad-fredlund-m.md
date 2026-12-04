@@ -1,6 +1,6 @@
-<!-- innholds-hash: cfe76140cf51f478c78be565543bf1c76fc8024203b672645782120148435a37 -->
+<!-- innholds-hash: 840062692a99d540268f505a19de9c375e6abf4fc66410433d3bcb15f32b4575 -->
 
-# Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om  trygge barneboliger
+# Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om trygge barneboliger
 
 ## Metadata
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
+- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -171,7 +171,7 @@
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 3,
-  "tittel": "Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om  trygge barneboliger",
+  "tittel": "Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om trygge barneboliger",
   "type": 2
 }
 ```
@@ -181,3 +181,4 @@
 ## Endringshistorikk
 
 - **2026-12-03** Første gang hentet
+- **2026-12-04** Innhold endret (se git-historikk for diff)

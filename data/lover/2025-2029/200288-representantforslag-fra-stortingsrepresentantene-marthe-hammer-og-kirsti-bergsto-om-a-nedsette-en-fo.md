@@ -1,4 +1,4 @@
-<!-- innholds-hash: bbef5bb6bb104383cb4e01e93d42559061b48376ae22d2479d649d043fae2f66 -->
+<!-- innholds-hash: ce1e1262efca253e7dd09eeff9e34ac5885a4b822d40e75384cdcc5c46176196 -->
 
 # Representantforslag fra stortingsrepresentantene Marthe Hammer og Kirsti Bergstø om å nedsette en forskjellskommisjon
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200288
 - **Type:** 2
 - **Korttittel:** Representantforslag om å nedsette en forskjellskommisjon
-- **Status:** 1
+- **Status:** 5
 - **Henvisning:** Dokument 8:279 S (2025-2026)
 - **Komité:** Finanskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T09:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200288
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -98,7 +98,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1776895200000+0200)/",
-  "status": 1,
+  "status": 5,
   "tittel": "Representantforslag fra stortingsrepresentantene Marthe Hammer og Kirsti Bergstø om å nedsette en forskjellskommisjon",
   "type": 2
 }
@@ -126,3 +126,4 @@
 - **2026-05-21** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)
