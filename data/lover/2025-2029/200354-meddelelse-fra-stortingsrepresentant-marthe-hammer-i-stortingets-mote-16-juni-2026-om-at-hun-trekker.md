@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3fb0719d7f608636f30e1b3ef6b5f6a19f443d7f2de21fee58bdfd0d443ad8f3 -->
+<!-- innholds-hash: 4284204434efab5643cbcd18fef0c40db713fb2d195a6704d33de1621a66a084 -->
 
 # Meddelelse fra stortingsrepresentant Marthe Hammer i Stortingets møte 16. juni 2026 om at hun trekker tilbake forslag fra Kirsti Bergstø og seg selv om å nedsette en forskjellskommisjon, jf. Dokument 8:279 S (2025-2026)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200354
 - **Type:** 2
 - **Korttittel:** Meddelelse fra stortingsrepresentant Marthe Hammer i Stortingets møte 16. juni 2026 om at hun trekker tilbake forslag fra Kirsti Bergstø og seg selv om å nedsette en forskjellskommisjon, jf. Dokument 8:279 S (2025-2026)
-- **Status:** 2
+- **Status:** 7
 - **Henvisning:** Innst. 30 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Likestilling, Skatter, Lønn og inntekt
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-26T09:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200354
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 7,
   "emne_liste": [
     {
@@ -61,7 +61,7 @@
   "sak_fremmet_id": 200354,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1793660400000+0100)/",
-  "status": 2,
+  "status": 7,
   "tittel": "Meddelelse fra stortingsrepresentant Marthe Hammer i Stortingets møte 16. juni 2026 om at hun trekker tilbake forslag fra Kirsti Bergstø og seg selv om å nedsette en forskjellskommisjon, jf. Dokument 8:279 S (2025-2026)",
   "type": 2
 }
@@ -78,3 +78,4 @@
 - **2026-11-09** Innhold endret (se git-historikk for diff)
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

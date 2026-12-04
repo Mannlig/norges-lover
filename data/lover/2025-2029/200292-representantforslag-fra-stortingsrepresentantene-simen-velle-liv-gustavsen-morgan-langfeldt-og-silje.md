@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4319e283cee9d0d27e72604074b3358fbbc1dcbcfd9518b55932daaecc4f4162 -->
+<!-- innholds-hash: 81243b4599af7df664be17680c010928d23e8ecc5a450a58c3c1627af4f58743 -->
 
 # Representantforslag fra stortingsrepresentantene Simen Velle, Liv Gustavsen, Morgan Langfeldt og Silje Hjemdal om en kjønnsnøytral likestillings- og diskrimineringslov
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200292
 - **Type:** 2
 - **Korttittel:** Representantforslag om en kjønnsnøytral likestillings- og diskrimineringslov
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 8:280 S (2025-2026), Innst. 37 S (2026-2027)
 - **Komité:** Familie- og kulturkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200292
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -87,7 +87,7 @@
     {
       "doedsdato": null,
       "etternavn": "Velle",
-      "foedselsdato": "/Date(974847600000+0100)/",
+      "foedselsdato": "/Date(974851200000+0100)/",
       "fornavn": "Simen",
       "id": "SIMVEL",
       "kjoenn": 2,
@@ -118,7 +118,7 @@
     {
       "doedsdato": null,
       "etternavn": "Høyer-Berntsen",
-      "foedselsdato": "/Date(339717600000+0200)/",
+      "foedselsdato": "/Date(339724800000+0200)/",
       "fornavn": "Mirell",
       "id": "MIREHB",
       "kjoenn": 1,
@@ -136,7 +136,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1794870000000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Simen Velle, Liv Gustavsen, Morgan Langfeldt og Silje Hjemdal om en kjønnsnøytral likestillings- og diskrimineringslov",
   "type": 2
 }
@@ -167,3 +167,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

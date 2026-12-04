@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4763198db7c13e79091718f50098639f48d217615213315285d134a9c57e9791 -->
+<!-- innholds-hash: bb912574771f500d2d6b298f39d0fc5fe86a84782b40df6a67664a2b8cfa4f79 -->
 
 # Endringer i statsbudsjettet 2026 under  Helse- og omsorgsdepartementet  (utvidet bestillingsfullmakt)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200388
 - **Type:** 1
 - **Korttittel:** Endringer i statsbudsjettet 2026 under  Helse- og omsorgsdepartementet  (utvidet bestillingsfullmakt)
-- **Status:** 2
+- **Status:** 7
 - **Henvisning:** Prop. 110 S (2025–2026), Innst. 60 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200388
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [],
   "forslagstiller_liste": [],
@@ -41,7 +41,7 @@
     {
       "doedsdato": null,
       "etternavn": "Vasvik",
-      "foedselsdato": "/Date(267832800000+0200)/",
+      "foedselsdato": "/Date(267836400000+0200)/",
       "fornavn": "Truls",
       "id": "TRV",
       "kjoenn": 2,
@@ -59,7 +59,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 7,
   "tittel": "Endringer i statsbudsjettet 2026 under  Helse- og omsorgsdepartementet  (utvidet bestillingsfullmakt)",
   "type": 1
 }
@@ -72,3 +72,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

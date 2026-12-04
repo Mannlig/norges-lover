@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6cc4ffaf8df6e782657b15acdc68ef85230694d67556255760aad9df6d07dce9 -->
+<!-- innholds-hash: 326ac02de7d0f080381d241c3c46c8264d0fc6a3a96c1a335943099dee0dcbdc -->
 
 # Representantforslag fra stortingsrepresentantene Grunde Almeland og Guri Melby om å avvise innstramminger i regulering av snus
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200344
 - **Type:** 2
 - **Korttittel:** Representantforslag om å avvise innstramminger i regulering av snus
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:301 S (2025–2026), Innst. 68 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200344
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [],
   "forslagstiller_liste": [
@@ -98,7 +98,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Grunde Almeland og Guri Melby om å avvise innstramminger i regulering av snus",
   "type": 2
 }
@@ -297,3 +297,4 @@
 - **2026-08-02** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

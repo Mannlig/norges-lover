@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1941b25fc662190e2b02467447bf6934443ed6b7be0922bca6747638f5eadfc3 -->
+<!-- innholds-hash: 1407260d7c2fb4da70e3b0df308abd77ec45af77dbb012160c3dc4e579557b72 -->
 
 # Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal strategi for datasenterindustrien
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om en nasjonal strategi for datasenterindustrien
 - **Status:** 2
-- **Henvisning:** Dokument 8:321 S (2025–2026)
+- **Henvisning:** Dokument 8:321 S (2025–2026), Innst. 91 S (2026-2027)
 - **Komité:** Næringskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:08:37Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200381
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -49,7 +49,7 @@
     {
       "doedsdato": null,
       "etternavn": "Thorheim",
-      "foedselsdato": "/Date(214178400000+0200)/",
+      "foedselsdato": "/Date(214185600000+0200)/",
       "fornavn": "Bård Ludvig",
       "id": "BRDTHO",
       "kjoenn": 2,
@@ -87,7 +87,7 @@
     {
       "doedsdato": null,
       "etternavn": "Farahmand",
-      "foedselsdato": "/Date(306194400000+0200)/",
+      "foedselsdato": "/Date(306198000000+0200)/",
       "fornavn": "Mahmoud",
       "id": "MAHF",
       "kjoenn": 2,
@@ -142,10 +142,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:321 S (2025–2026)",
+  "henvisning": "Dokument 8:321 S (2025–2026), Innst. 91 S (2026-2027)",
   "id": 200381,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17662,
+  "innstilling_kode": 1,
   "komite": {
     "id": "NÆRING",
     "navn": "Næringskomiteen"
@@ -156,7 +156,7 @@
     {
       "doedsdato": null,
       "etternavn": "Fiskaa",
-      "foedselsdato": "/Date(229989600000+0200)/",
+      "foedselsdato": "/Date(229993200000+0200)/",
       "fornavn": "Ingrid",
       "id": "INF",
       "kjoenn": 1,
@@ -173,7 +173,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1790719200000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal strategi for datasenterindustrien",
   "type": 2
@@ -187,3 +187,4 @@
 - **2026-06-19** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

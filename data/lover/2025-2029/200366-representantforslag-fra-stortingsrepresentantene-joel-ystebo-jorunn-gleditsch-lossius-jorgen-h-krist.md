@@ -1,4 +1,4 @@
-<!-- innholds-hash: dcba53c0ff0f730906f2842bfb77b969ef3d48925bbb64368f35a50b3fd05f04 -->
+<!-- innholds-hash: c36d57fc5c5d4e8e81cbc416636f6fab33bc02e2bae4788a72fb6b46bb044509 -->
 
 # Representantforslag fra stortingsrepresentantene Joel Ystebø, Jorunn Gleditsch Lossius, Jørgen H. Kristiansen og Hans Edvard Askjer om å styrke ytringsfriheten for lærere
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200366
 - **Type:** 2
 - **Korttittel:** Representantforslag om å styrke ytringsfriheten for lærere
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:315 S (2025–2026), Innst. 65 S (2026-2027)
 - **Komité:** Kommunal- og forvaltningskomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200366
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,14 +23,14 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
       "etternavn": "Askjer",
-      "foedselsdato": "/Date(-247539600000+0100)/",
+      "foedselsdato": "/Date(-247536000000+0100)/",
       "fornavn": "Hans Edvard",
       "id": "HANASK",
       "kjoenn": 2,
@@ -118,7 +118,7 @@
     {
       "doedsdato": null,
       "etternavn": "Fredlund",
-      "foedselsdato": "/Date(402098400000+0200)/",
+      "foedselsdato": "/Date(402105600000+0200)/",
       "fornavn": "Anne Lise Gjerstad",
       "id": "ANNFRE",
       "kjoenn": 1,
@@ -136,7 +136,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Joel Ystebø, Jorunn Gleditsch Lossius, Jørgen H. Kristiansen og Hans Edvard Askjer om å styrke ytringsfriheten for lærere",
   "type": 2
 }
@@ -150,3 +150,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

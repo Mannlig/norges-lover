@@ -1,4 +1,4 @@
-<!-- innholds-hash: eedabcc7eedd54e9f73fa3ce9aeaf4e36c9e0faff9cabcd1bdcfed9ece99bf52 -->
+<!-- innholds-hash: a95ffc661919cd25884367da256026740901dc7d0f64d9b380daa7ee84fc37e5 -->
 
 # Representantforslag fra stortingsrepresentantene Guri Melby, Grunde Almeland og Ane Breivik om å styrke kvinners tilgang på medikamentell abort utenfor sykehus
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200360
 - **Type:** 2
 - **Korttittel:** Representantforslag om å styrke kvinners tilgang på medikamentell abort utenfor sykehus
-- **Status:** 2
+- **Status:** 7
 - **Henvisning:** Dokument 8:309 S (2025–2026), Innst. 66 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200360
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [],
   "forslagstiller_liste": [
@@ -117,7 +117,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 7,
   "tittel": "Representantforslag fra stortingsrepresentantene Guri Melby, Grunde Almeland og Ane Breivik om å styrke kvinners tilgang på medikamentell abort utenfor sykehus",
   "type": 2
 }
@@ -290,3 +290,4 @@
 - **2026-08-02** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

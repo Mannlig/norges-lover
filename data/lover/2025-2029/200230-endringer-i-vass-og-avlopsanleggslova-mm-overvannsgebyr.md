@@ -1,4 +1,4 @@
-<!-- innholds-hash: 46004e33d80783b2756958b367106b2b852bc72c80fe19d42ee85e0137a19bcd -->
+<!-- innholds-hash: e5c16afffda1198e3c52fcd65904feb709fd0f98746b853cd4f07d654154292f -->
 
 # Endringer i vass- og avløpsanleggslova m.m. (overvannsgebyr)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200230
 - **Type:** 3
 - **Korttittel:** Endringer i vass- og avløpsanleggslova m.m. (overvannsgebyr)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 83 L (2025-2026), Innst. 63 L (2026-2027)
 - **Komité:** Kommunal- og forvaltningskomiteen
 - **Emner:** Kommuner, Avgifter, Miljøvern, Lokalforvaltning
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200230
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -88,7 +88,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Endringer i vass- og avløpsanleggslova m.m. (overvannsgebyr)",
   "type": 3
 }
@@ -101,3 +101,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)

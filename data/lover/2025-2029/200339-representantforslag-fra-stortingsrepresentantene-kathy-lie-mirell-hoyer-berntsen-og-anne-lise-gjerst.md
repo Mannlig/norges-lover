@@ -1,4 +1,4 @@
-<!-- innholds-hash: f9fe93a7ff59c91b27ee7db07c8fed4307275aa653064a6b6ad35984073c4c0f -->
+<!-- innholds-hash: b7efbfda3fb5bef4d078fbedb06008d5e661a2a14c62318d6a1e87b384cb6bd7 -->
 
 # Representantforslag fra stortingsrepresentantene Kathy Lie, Mirell Høyer-Berntsen og Anne Lise Gjerstad Fredlund om innføring av makspris på egenandeler knyttet til praktisk bistand
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200339
 - **Type:** 2
 - **Korttittel:** Representantforslag om innføring av makspris på egenandeler knyttet til praktisk bistand
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:298 S (2025–2026), Innst. 69 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200339
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,14 +23,14 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
       "etternavn": "Fredlund",
-      "foedselsdato": "/Date(402098400000+0200)/",
+      "foedselsdato": "/Date(402105600000+0200)/",
       "fornavn": "Anne Lise Gjerstad",
       "id": "ANNFRE",
       "kjoenn": 1,
@@ -68,7 +68,7 @@
     {
       "doedsdato": null,
       "etternavn": "Høyer-Berntsen",
-      "foedselsdato": "/Date(339717600000+0200)/",
+      "foedselsdato": "/Date(339724800000+0200)/",
       "fornavn": "Mirell",
       "id": "MIREHB",
       "kjoenn": 1,
@@ -99,7 +99,7 @@
     {
       "doedsdato": null,
       "etternavn": "Nilsen",
-      "foedselsdato": "/Date(117064800000+0200)/",
+      "foedselsdato": "/Date(117068400000+0200)/",
       "fornavn": "Mona",
       "id": "MONNIL",
       "kjoenn": 1,
@@ -117,7 +117,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Kathy Lie, Mirell Høyer-Berntsen og Anne Lise Gjerstad Fredlund om innføring av makspris på egenandeler knyttet til praktisk bistand",
   "type": 2
 }
@@ -164,3 +164,4 @@
 - **2026-06-19** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-03** Innhold endret (se git-historikk for diff)
