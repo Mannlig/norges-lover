@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5af9254118cc18a81ac8d8e3d49b6d0997e5fc9ec3ebca5264e496d832b83980 -->
+<!-- innholds-hash: cc0fe502bead6816bf4a66f2c4b8f8f3262c3b90f27c8b048a9f4c94ddf3a494 -->
 
 # Grunnlovsforslag fra Kirsti Bergstø, Grete Wold og Birgit Oline Kjerstad om ny § 111 (om retten til bolig)
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 12:28 (2023-2024)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Boligsaker, Menneskerettigheter, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100027
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 5,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 184,
+      "id": 38,
+      "navn": "Boligsaker",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 167,
+      "id": 167,
+      "navn": "Menneskerettigheter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 221,
+      "navn": "Grunnloven",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -108,3 +130,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-04** Innhold endret (se git-historikk for diff)

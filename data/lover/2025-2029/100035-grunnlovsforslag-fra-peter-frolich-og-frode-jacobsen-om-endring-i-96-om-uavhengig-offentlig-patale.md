@@ -1,4 +1,4 @@
-<!-- innholds-hash: 992f5935b6e8aa9512e762835a65e247e45be2e28b8648ce684c6dd6664db9c2 -->
+<!-- innholds-hash: fbe6ef2d9039ee61f923492e7b0deed4ac9c40f3bd2b5ca8f395f1fca2cb3b03 -->
 
 # Grunnlovsforslag fra Peter Frølich og Frode Jacobsen om endring i § 96 (om uavhengig offentlig påtale)
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 12:36 (2023-2024)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Politi og påtalemyndighet, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:08:37Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100035
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 5,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 11,
+      "id": 141,
+      "navn": "Politi og påtalemyndighet",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 221,
+      "navn": "Grunnloven",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -110,3 +125,4 @@
 
 - **2026-10-06** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

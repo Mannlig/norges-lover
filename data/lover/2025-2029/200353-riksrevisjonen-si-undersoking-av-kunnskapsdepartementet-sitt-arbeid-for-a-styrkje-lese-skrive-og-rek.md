@@ -1,4 +1,4 @@
-<!-- innholds-hash: e96d4e36bad947fce5e47fa03b839198bc8d310ffea337475c4ad3ff56f8f397 -->
+<!-- innholds-hash: 53b307efd86e027dabfbedf6c083e118bb0514797262e61e17a618785ac34701 -->
 
 # Riksrevisjonen si undersøking av Kunnskapsdepartementet sitt arbeid for å styrkje lese-, skrive- og rekneferdigheitene hos elevane
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 3:17 (2025–2026), Innst. 46 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Riksrevisjonen, Skoler, Grunnskole
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:18Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200353
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 6,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 29,
+      "navn": "Riksrevisjonen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 32,
+      "id": 31,
+      "navn": "Skoler",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 32,
+      "id": 183,
+      "navn": "Grunnskole",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Dokument 3:17 (2025–2026), Innst. 46 S (2026-2027)",
   "id": 200353,
@@ -244,3 +266,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

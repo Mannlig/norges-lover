@@ -1,4 +1,4 @@
-<!-- innholds-hash: f641db4ac9be84f7cbc1fb888c7b2331c4723b2f9ebf723592bfae932074f2bb -->
+<!-- innholds-hash: 6ed11b0ec827c54a53a6e8b7d4dbfb5c73aa7744fd82391453491cc523d8565a -->
 
 # Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Erlend Larsen, Mahmoud Farahmand, Margret Hagerup, Erna Solberg og Aleksander Stokkebø om raskere og skånsom utbygging av solenergi
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:319 S (2025–2026)
 - **Komité:** Energi- og miljøkomiteen
-- **Emner:** 
+- **Emner:** Energi, Elektrisitet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:08:37Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200379
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 4,
+      "id": 4,
+      "navn": "Energi",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 4,
+      "id": 71,
+      "navn": "Elektrisitet",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -187,3 +202,4 @@
 - **2026-06-19** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

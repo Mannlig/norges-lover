@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4a02d11c205e4b81c3230e81ec8be294e056cbb6a287099c1d7d8c868b18c8d9 -->
+<!-- innholds-hash: 9d58c8814851e918f8b096c15c1c119475ea39e38b0d622cfb5f40c71f9a0686 -->
 
 # Grunnlovsforslag fremsatt på det 167. og 168. storting samt Norges grunnlov
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** None
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-07T14:04:32Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100004
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,15 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 5,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 221,
+      "navn": "Grunnloven",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": null,
   "id": 100004,
@@ -52,3 +60,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

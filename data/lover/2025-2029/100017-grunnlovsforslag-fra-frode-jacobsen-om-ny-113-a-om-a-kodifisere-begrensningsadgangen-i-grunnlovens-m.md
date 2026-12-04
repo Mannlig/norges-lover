@@ -1,4 +1,4 @@
-<!-- innholds-hash: e4e578edc41a0b47b1d85c660aecf862bbfa6604d928defb23b5847bc9f3894e -->
+<!-- innholds-hash: 55cccf1e15e3a7f3a6b235cf3f16d5a1b3aabe97ba2e8665c9855044d413c5ae -->
 
 # Grunnlovsforslag fra Frode Jacobsen om ny § 113 a (om å kodifisere begrensningsadgangen i Grunnlovens menneskerettighetsbestemmelser)
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 12:18 (2023-2024)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Menneskerettigheter, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100017
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 5,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 167,
+      "id": 167,
+      "navn": "Menneskerettigheter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 221,
+      "navn": "Grunnloven",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -70,3 +85,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-04** Innhold endret (se git-historikk for diff)

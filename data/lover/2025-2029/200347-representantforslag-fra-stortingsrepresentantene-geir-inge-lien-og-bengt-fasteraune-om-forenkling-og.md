@@ -1,4 +1,4 @@
-<!-- innholds-hash: b2b1f77256e52f52f50003e74d4b8601a34f744de5ca8167735ded8c9e34c994 -->
+<!-- innholds-hash: fb30dceec5e38c324f8f7752c9c58b509f5c0c6a7a2637c1ef1f47aaa162f5db -->
 
 # Representantforslag fra stortingsrepresentantene Geir Inge Lien og Bengt Fasteraune om forenkling og avbyråkratisering i jernbanesektoren
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 8:302 S (2025–2026), Innst. 58 S (2026-2027)
 - **Komité:** Samferdselskomiteen
-- **Emner:** 
+- **Emner:** Jernbaner
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200347
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,15 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 107,
+      "navn": "Jernbaner",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -288,3 +296,4 @@
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

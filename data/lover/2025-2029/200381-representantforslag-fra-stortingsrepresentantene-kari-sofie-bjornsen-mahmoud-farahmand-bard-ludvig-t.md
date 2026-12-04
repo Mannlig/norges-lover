@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1407260d7c2fb4da70e3b0df308abd77ec45af77dbb012160c3dc4e579557b72 -->
+<!-- innholds-hash: 253e05d2540922061f55d4dd28c33dc1535a2c731bc0401d6d6612169cedb6ea -->
 
 # Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal strategi for datasenterindustrien
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:321 S (2025–2026), Innst. 91 S (2026-2027)
 - **Komité:** Næringskomiteen
-- **Emner:** 
+- **Emner:** Elektrisitet, Næringsutvikling, Kommunikasjonsteknologi
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T21:46:57Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200381
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 4,
+      "id": 71,
+      "navn": "Elektrisitet",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 113,
+      "id": 114,
+      "navn": "Næringsutvikling",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 179,
+      "navn": "Kommunikasjonsteknologi",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -49,7 +71,7 @@
     {
       "doedsdato": null,
       "etternavn": "Thorheim",
-      "foedselsdato": "/Date(214185600000+0200)/",
+      "foedselsdato": "/Date(214178400000+0200)/",
       "fornavn": "Bård Ludvig",
       "id": "BRDTHO",
       "kjoenn": 2,
@@ -87,7 +109,7 @@
     {
       "doedsdato": null,
       "etternavn": "Farahmand",
-      "foedselsdato": "/Date(306198000000+0200)/",
+      "foedselsdato": "/Date(306194400000+0200)/",
       "fornavn": "Mahmoud",
       "id": "MAHF",
       "kjoenn": 2,
@@ -156,7 +178,7 @@
     {
       "doedsdato": null,
       "etternavn": "Fiskaa",
-      "foedselsdato": "/Date(229993200000+0200)/",
+      "foedselsdato": "/Date(229989600000+0200)/",
       "fornavn": "Ingrid",
       "id": "INF",
       "kjoenn": 1,
@@ -188,3 +210,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

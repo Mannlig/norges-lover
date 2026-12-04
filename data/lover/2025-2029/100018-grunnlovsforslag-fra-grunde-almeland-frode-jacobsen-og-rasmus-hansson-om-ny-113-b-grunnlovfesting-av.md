@@ -1,4 +1,4 @@
-<!-- innholds-hash: ff23fd230abce58875eb575f1c1976146471a66b27aadbaeaab0d05f81d99195 -->
+<!-- innholds-hash: 4389510925910a868eda2b67644ca00675cbbfb8a5d10ec91a263757c1fc651e -->
 
 # Grunnlovsforslag fra Grunde Almeland, Frode Jacobsen og Rasmus Hansson om ny § 113 b (grunnlovfesting av derogasjon)
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 12:19 (2023-2024)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Menneskerettigheter, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100018
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 5,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 167,
+      "id": 167,
+      "navn": "Menneskerettigheter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 221,
+      "navn": "Grunnloven",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -108,3 +123,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-04** Innhold endret (se git-historikk for diff)

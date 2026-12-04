@@ -1,4 +1,4 @@
-<!-- innholds-hash: cf435f250bdfcb961fc5fc3d299d9476d1dc6fb6b7e709c81f61fc40913c8d61 -->
+<!-- innholds-hash: 503e83453e32d1e7e181c9a677bd2fe291e7442b853720fff151581e5078213f -->
 
 # Grunnlovsforslag fra Marie Sneve Martinussen, Seher Aydar og Bjørnar Moxnes om endring i § 50 og ny bokstav n i § 75 (om at folk kan fremme borgerforslag for behandling i Stortinget)
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 12:32 (2023-2024)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Statsforfatning, Stortinget, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100031
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 5,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 151,
+      "id": 151,
+      "navn": "Statsforfatning",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 203,
+      "navn": "Stortinget",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 221,
+      "navn": "Grunnloven",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -108,3 +130,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-04** Innhold endret (se git-historikk for diff)

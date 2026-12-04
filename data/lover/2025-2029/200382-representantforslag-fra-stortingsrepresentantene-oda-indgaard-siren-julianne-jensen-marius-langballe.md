@@ -1,4 +1,4 @@
-<!-- innholds-hash: b643fdcab1fe17122f4552341c744b007f54cc694f9a5a8d26fc6ac764e36949 -->
+<!-- innholds-hash: fe0f7d5ca54ae6142dc25578285e08906aff7c541b92a7062f0a26f789b2d4fe -->
 
 # Representantforslag fra stortingsrepresentantene Oda Indgaard, Siren Julianne Jensen, Marius Langballe Dalin og Frøya Skjold Sjursæther om et nasjonalt trafikklyssystem for trygge skoleveier
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 8:322 S (2025–2026), Innst. 57 S (2026-2027)
 - **Komité:** Samferdselskomiteen
-- **Emner:** 
+- **Emner:** Barn, Vegtrafikk, Vegvesen
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200382
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 40,
+      "id": 41,
+      "navn": "Barn",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 47,
+      "navn": "Vegtrafikk",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 189,
+      "navn": "Vegvesen",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -152,3 +174,4 @@
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

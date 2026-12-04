@@ -1,4 +1,4 @@
-<!-- innholds-hash: 337ba6f42969c09e023d6b1f23ff50ff837905055a97d35707ac468eaabbcff6 -->
+<!-- innholds-hash: 4284204434efab5643cbcd18fef0c40db713fb2d195a6704d33de1621a66a084 -->
 
 # Meddelelse fra stortingsrepresentant Marthe Hammer i Stortingets møte 16. juni 2026 om at hun trekker tilbake forslag fra Kirsti Bergstø og seg selv om å nedsette en forskjellskommisjon, jf. Dokument 8:279 S (2025-2026)
 
@@ -11,10 +11,10 @@
 - **Status:** 7
 - **Henvisning:** Innst. 30 S (2026-2027)
 - **Komité:** Finanskomiteen
-- **Emner:** 
+- **Emner:** Likestilling, Skatter, Lønn og inntekt
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200354
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 7,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 24,
+      "id": 24,
+      "navn": "Likestilling",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 58,
+      "navn": "Skatter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 5,
+      "id": 95,
+      "navn": "Lønn og inntekt",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Innst. 30 S (2026-2027)",
   "id": 200354,
@@ -57,4 +79,5 @@
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)

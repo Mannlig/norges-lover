@@ -1,4 +1,4 @@
-<!-- innholds-hash: cfe8e65b63b1bbe7236a670ad1ab7b1d9c5f723e9d0df6b2fc9cb3b3b0a31f15 -->
+<!-- innholds-hash: a18d33b30b7a29950d6405a3c2b92c2161029e32abbccf81bcd6ffa8c32c92b6 -->
 
 # Eksport av forsvarsmateriell fra Norge og eksportkontroll i 2025
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Meld. St. 12 (2025–2026), Innst. 92 S (2026-2027)
 - **Komité:** Utenriks- og forsvarskomiteen
-- **Emner:** Internasjonalt samarbeid, Forsvar, Forsvarsmateriell, Atomvåpen, Utenrikshandel
+- **Emner:** Forsvar, Forsvarsmateriell, Utenrikshandel
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200374
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,13 +27,6 @@
   "dokumentgruppe": 2,
   "emne_liste": [
     {
-      "er_hovedemne": false,
-      "hovedemne_id": 163,
-      "id": 22,
-      "navn": "Internasjonalt samarbeid",
-      "underemne_liste": []
-    },
-    {
       "er_hovedemne": true,
       "hovedemne_id": 59,
       "id": 59,
@@ -45,13 +38,6 @@
       "hovedemne_id": 59,
       "id": 60,
       "navn": "Forsvarsmateriell",
-      "underemne_liste": []
-    },
-    {
-      "er_hovedemne": false,
-      "hovedemne_id": 163,
-      "id": 93,
-      "navn": "Atomvåpen",
       "underemne_liste": []
     },
     {
@@ -110,3 +96,4 @@
 - **2026-10-22** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 86dd602e05bd3e111414f9e23c9d3531ad92053898fa8c6d93fed8db71350ee5 -->
+<!-- innholds-hash: d47e65b450c440e4f446b1386c1c4665971f9333e88f304360ae2b1f8ab0445c -->
 
 # Endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 97 L (2025-2026), Innst. 29 L (2026-2027), Lovvedtak 1 (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
-- **Emner:** Helsevesen, Avgifter, Eu/eøs, Folkehelse
+- **Emner:** Strafferett, Forurensning, Avgifter, Eu/eøs, Folkehelse, Rusmidler
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-20T17:54:48Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200327
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,17 @@
   "dokumentgruppe": 1,
   "emne_liste": [
     {
-      "er_hovedemne": true,
-      "hovedemne_id": 61,
-      "id": 61,
-      "navn": "Helsevesen",
+      "er_hovedemne": false,
+      "hovedemne_id": 11,
+      "id": 14,
+      "navn": "Strafferett",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 139,
+      "id": 21,
+      "navn": "Forurensning",
       "underemne_liste": []
     },
     {
@@ -52,6 +59,13 @@
       "hovedemne_id": 61,
       "id": 188,
       "navn": "Folkehelse",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 61,
+      "id": 211,
+      "navn": "Rusmidler",
       "underemne_liste": []
     }
   ],
@@ -110,3 +124,4 @@
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

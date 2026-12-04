@@ -1,4 +1,4 @@
-<!-- innholds-hash: c36d57fc5c5d4e8e81cbc416636f6fab33bc02e2bae4788a72fb6b46bb044509 -->
+<!-- innholds-hash: be4a25535ea6203a71d7d052ca7a3c9370eed37c757a4e6601e93aac6d9fa170 -->
 
 # Representantforslag fra stortingsrepresentantene Joel Ystebø, Jorunn Gleditsch Lossius, Jørgen H. Kristiansen og Hans Edvard Askjer om å styrke ytringsfriheten for lærere
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 8:315 S (2025–2026), Innst. 65 S (2026-2027)
 - **Komité:** Kommunal- og forvaltningskomiteen
-- **Emner:** 
+- **Emner:** Arbeidsvilkår, Videregående skoler, Grunnskole, Lokalforvaltning
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200366
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,12 +25,41 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 5,
+      "id": 94,
+      "navn": "Arbeidsvilkår",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 32,
+      "id": 158,
+      "navn": "Videregående skoler",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 32,
+      "id": 183,
+      "navn": "Grunnskole",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 184,
+      "id": 184,
+      "navn": "Lokalforvaltning",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
       "etternavn": "Askjer",
-      "foedselsdato": "/Date(-247536000000+0100)/",
+      "foedselsdato": "/Date(-247539600000+0100)/",
       "fornavn": "Hans Edvard",
       "id": "HANASK",
       "kjoenn": 2,
@@ -118,7 +147,7 @@
     {
       "doedsdato": null,
       "etternavn": "Fredlund",
-      "foedselsdato": "/Date(402105600000+0200)/",
+      "foedselsdato": "/Date(402098400000+0200)/",
       "fornavn": "Anne Lise Gjerstad",
       "id": "ANNFRE",
       "kjoenn": 1,
@@ -151,3 +180,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

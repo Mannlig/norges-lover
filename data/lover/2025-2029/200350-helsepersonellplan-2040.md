@@ -1,4 +1,4 @@
-<!-- innholds-hash: 56c944b06a8f87587edb209e9488594af44668be4021bf09f27f66a4a7f78914 -->
+<!-- innholds-hash: a8de3bd2b6ae105eb70f309991b25745bfa14f23da36abab722e2e16e6a7dd9d -->
 
 # Helsepersonellplan 2040
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Meld. St. 11 (2025–2026), Innst. 100 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
-- **Emner:** Sysselsetting, Omsorgstjenester, Helsevesen, Helsepersonell, Høyere utdanning
+- **Emner:** Utdanning, Omsorgstjenester, Helsevesen, Helsepersonell
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200350
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 2,
   "emne_liste": [
     {
-      "er_hovedemne": false,
-      "hovedemne_id": 5,
-      "id": 7,
-      "navn": "Sysselsetting",
+      "er_hovedemne": true,
+      "hovedemne_id": 32,
+      "id": 32,
+      "navn": "Utdanning",
       "underemne_liste": []
     },
     {
@@ -52,13 +52,6 @@
       "hovedemne_id": 61,
       "id": 64,
       "navn": "Helsepersonell",
-      "underemne_liste": []
-    },
-    {
-      "er_hovedemne": false,
-      "hovedemne_id": 32,
-      "id": 159,
-      "navn": "Høyere utdanning",
       "underemne_liste": []
     }
   ],
@@ -283,3 +276,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

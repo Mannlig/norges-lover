@@ -1,4 +1,4 @@
-<!-- innholds-hash: 795675a2d7df9727e3ea5bc464684a5090799bf69c7ae84ebd7f3182941e5dd4 -->
+<!-- innholds-hash: dc53446ef52f7bbf9d7f95eece236b9088bcb2deeb347d86ff5ffccda8168fb8 -->
 
 # Samtykke til godkjennelse av EØS-komiteens beslutning nr. 228/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2023/588 om opprettelse av EUs program for sikker konnektivitet for perioden 2023–2027 og GOVSATCOM-komponenten i forordning (EU) 2021/696 om opprettelse av EUs romprogram samt inngåelse av avtale mellom Norge og EU om regler for Norges deltakelse i GOVSATCOM-komponenten av EUs romprogram og i EUs program for sikker konnektivitet, samt for tilgang til GOVSATCOM-tjenester og til offentlige tjenester i EUs program for sikker konnektivitet, undertegnet i Brussel 26. mars 2026
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 109 S (2025–2026), Innst. 40 S (2026-2027)
 - **Komité:** Næringskomiteen
-- **Emner:** 
+- **Emner:** Eu/eøs, Kommunikasjonsteknologi
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200390
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 173,
+      "navn": "Eu/eøs",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 179,
+      "navn": "Kommunikasjonsteknologi",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 109 S (2025–2026), Innst. 40 S (2026-2027)",
   "id": 200390,
@@ -73,3 +88,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

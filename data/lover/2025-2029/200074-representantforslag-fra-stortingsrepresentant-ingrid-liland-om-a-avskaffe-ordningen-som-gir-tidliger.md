@@ -1,4 +1,4 @@
-<!-- innholds-hash: 342d1929bcf5f330b5c16772a24416351b0ffcc3ac64ce0409998e9e64ee9e25 -->
+<!-- innholds-hash: d190af3b74b6ce9a2838bf0c08ff3feb6405b08d23e7eeb8a3c5c0095c8850d7 -->
 
 # Representantforslag fra stortingsrepresentant Ingrid Liland om å avskaffe ordningen som gir tidligere stortingsrepresentanter adgang til Stortinget
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:150 S (2025-2026)
 - **Komité:** Stortingets presidentskap
-- **Emner:** 
+- **Emner:** Stortingsrepresentanter, Stortinget
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200074
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 26,
+      "navn": "Stortingsrepresentanter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 203,
+      "navn": "Stortinget",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -89,3 +104,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-04** Innhold endret (se git-historikk for diff)

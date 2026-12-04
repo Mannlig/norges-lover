@@ -1,4 +1,4 @@
-<!-- innholds-hash: d85734b5d0a908f01c3eb00c341d4a9be25c98e82ff5912105be67bf2e2c5689 -->
+<!-- innholds-hash: 5eec23354655c62337f7bb30c0520f17a7f6131afada8236cb3c53215901b62a -->
 
 # Grunnlovsforslag fra Marie Sneve Martinussen og Seher Aydar om endring i § 49 og § 76 (om rådgivende folkeavstemninger)
 
@@ -12,10 +12,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 12:17 (2023-2024)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Valg, Statsforfatning, Stortinget, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T02:12:22Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100016
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -26,7 +26,36 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 5,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 30,
+      "navn": "Valg",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 151,
+      "id": 151,
+      "navn": "Statsforfatning",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 203,
+      "navn": "Stortinget",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 221,
+      "navn": "Grunnloven",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -90,3 +119,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-04** Innhold endret (se git-historikk for diff)

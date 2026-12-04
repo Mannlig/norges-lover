@@ -1,4 +1,4 @@
-<!-- innholds-hash: e5c16afffda1198e3c52fcd65904feb709fd0f98746b853cd4f07d654154292f -->
+<!-- innholds-hash: db7882123fffc3f6af8ac7fa4c93fa6c9d9b4787235c51656038c114ba02475a -->
 
 # Endringer i vass- og avløpsanleggslova m.m. (overvannsgebyr)
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 83 L (2025-2026), Innst. 63 L (2026-2027)
 - **Komité:** Kommunal- og forvaltningskomiteen
-- **Emner:** Kommuner, Avgifter, Miljøvern, Lokalforvaltning
+- **Emner:** Forurensning, Kommuner, Kommunenes økonomi, Lokalforvaltning
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200230
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -28,6 +28,13 @@
   "emne_liste": [
     {
       "er_hovedemne": false,
+      "hovedemne_id": 139,
+      "id": 21,
+      "navn": "Forurensning",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
       "hovedemne_id": 184,
       "id": 52,
       "navn": "Kommuner",
@@ -35,16 +42,9 @@
     },
     {
       "er_hovedemne": false,
-      "hovedemne_id": 187,
-      "id": 80,
-      "navn": "Avgifter",
-      "underemne_liste": []
-    },
-    {
-      "er_hovedemne": true,
-      "hovedemne_id": 139,
-      "id": 139,
-      "navn": "Miljøvern",
+      "hovedemne_id": 184,
+      "id": 135,
+      "navn": "Kommunenes økonomi",
       "underemne_liste": []
     },
     {
@@ -102,3 +102,4 @@
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

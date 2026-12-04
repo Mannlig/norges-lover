@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6f3f22f34c2115b5a1a3aa0ab2ffaeba4244facf99cb09a1c8cf12c8ae6b0f0b -->
+<!-- innholds-hash: 454c401f36f2884f871e2ad8ae4c358362790f6124304ab8c88bfd5dd5a00f0d -->
 
 # Endringer i verdipapirhandelloven (europeiske grønne obligasjoner) og samtykke til godkjenning av EØS-komiteens beslutning nr. 243/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/2631
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Prop. 105 LS (2025–2026), Innst. 78 S (2026-2027)
 - **Komité:** Finanskomiteen
-- **Emner:** 
+- **Emner:** Næringsliv, Miljøvern, Eu/eøs, Finanser
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-30T20:32:51Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200371
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,36 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 113,
+      "id": 113,
+      "navn": "Næringsliv",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 139,
+      "id": 139,
+      "navn": "Miljøvern",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 173,
+      "navn": "Eu/eøs",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 187,
+      "id": 187,
+      "navn": "Finanser",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 105 LS (2025–2026), Innst. 78 S (2026-2027)",
   "id": 200371,
@@ -73,3 +102,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-30** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

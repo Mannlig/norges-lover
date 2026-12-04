@@ -1,4 +1,4 @@
-<!-- innholds-hash: f62c9dc94f5cffbd06e816dc742e068cd2d12a79d83cbb91026545b125f15534 -->
+<!-- innholds-hash: c01778bc9ac77d308723a10983b371a0521449ec2df9e386897990b806d40f78 -->
 
 # Endringer i regnskapsloven mv. (forenkling)
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Prop. 106 L (2025–2026), Innst. 47 L (2026-2027), Lovvedtak 5 (2026-2027)
 - **Komité:** Finanskomiteen
-- **Emner:** 
+- **Emner:** Næringsliv, Eu/eøs, Finanser
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200373
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 113,
+      "id": 113,
+      "navn": "Næringsliv",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 173,
+      "navn": "Eu/eøs",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 187,
+      "id": 187,
+      "navn": "Finanser",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 106 L (2025–2026), Innst. 47 L (2026-2027), Lovvedtak 5 (2026-2027)",
   "id": 200373,
@@ -76,4 +98,5 @@
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)

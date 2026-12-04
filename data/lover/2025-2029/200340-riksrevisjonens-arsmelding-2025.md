@@ -1,4 +1,4 @@
-<!-- innholds-hash: 416e6d351327993ccc6a3eface7b484e728b43c5d50cac51df88b75167ac4248 -->
+<!-- innholds-hash: 59d75015ffd59bedb6777912350132392c6c27e5be27dabc3fefb2c104263c9c -->
 
 # Riksrevisjonens årsmelding 2025
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 2 (2025-2026), Innst. 48 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Riksrevisjonen
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:19Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200340
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,15 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 6,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 29,
+      "navn": "Riksrevisjonen",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Dokument 2 (2025-2026), Innst. 48 S (2026-2027)",
   "id": 200340,
@@ -108,3 +116,4 @@
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-26** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

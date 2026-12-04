@@ -1,4 +1,4 @@
-<!-- innholds-hash: bb912574771f500d2d6b298f39d0fc5fe86a84782b40df6a67664a2b8cfa4f79 -->
+<!-- innholds-hash: 2d89e8b99b8085f9ee643dd9a7cdff6071210fa28963b09ed1737b94e534c068 -->
 
 # Endringer i statsbudsjettet 2026 under  Helse- og omsorgsdepartementet  (utvidet bestillingsfullmakt)
 
@@ -11,10 +11,10 @@
 - **Status:** 7
 - **Henvisning:** Prop. 110 S (2025–2026), Innst. 60 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
-- **Emner:** 
+- **Emner:** Sykdommer, Folkehelse
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T21:46:57Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200388
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 61,
+      "id": 66,
+      "navn": "Sykdommer",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 61,
+      "id": 188,
+      "navn": "Folkehelse",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 110 S (2025–2026), Innst. 60 S (2026-2027)",
   "id": 200388,
@@ -41,7 +56,7 @@
     {
       "doedsdato": null,
       "etternavn": "Vasvik",
-      "foedselsdato": "/Date(267836400000+0200)/",
+      "foedselsdato": "/Date(267832800000+0200)/",
       "fornavn": "Truls",
       "id": "TRV",
       "kjoenn": 2,
@@ -73,3 +88,4 @@
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

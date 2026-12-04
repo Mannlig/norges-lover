@@ -1,4 +1,4 @@
-<!-- innholds-hash: e2b39cf74a52e70eec487ecada72a53736272c3d590542131bf6f33ab799afed -->
+<!-- innholds-hash: 88b83a195e5df21b8521316c3e7b42f984d982c07ff35aa467bc911c80b1f970 -->
 
 # Grunnlovsframlegg frå Sveinung Rotevatn, Åse Kristin Ask Bakke, Liv Kari Eskeland, Sigbjørn Gjelsvik, Ingrid Fiskaa, Sofie Marhaug, Lan Marie Nguyen Berg og Kjell Ingolf Ropstad om ny § 120 b (om norsk som nasjonalt hovudspråk)
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 12:4 (2023-2024)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Språk, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:08:37Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=99386
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 5,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 6,
+      "id": 124,
+      "navn": "Språk",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 221,
+      "navn": "Grunnloven",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -224,3 +239,4 @@
 
 - **2026-10-06** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

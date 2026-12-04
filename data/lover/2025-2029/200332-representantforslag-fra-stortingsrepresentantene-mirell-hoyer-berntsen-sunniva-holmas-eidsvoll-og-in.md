@@ -1,4 +1,4 @@
-<!-- innholds-hash: 65474d031f73a3b76524606150aceaa7e1c1be0e117e6e4c1f3ac3c9a73ec6ca -->
+<!-- innholds-hash: 52e47ca9c99dc44102b10ae167a063823dc5f5578f55fe5f95884704b8616a56 -->
 
 # Representantforslag fra stortingsrepresentantene Mirell Høyer-Berntsen, Sunniva Holmås Eidsvoll, Ingrid Fiskaa og Kathy Lie om regulering av prediksjonsmarkeder og styrket tilsyn
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 8:297 S (2025-2026), Innst. 52 S (2026-2027)
 - **Komité:** Familie- og kulturkomiteen
-- **Emner:** 
+- **Emner:** Lotteri og spill
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200332
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,12 +25,20 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 6,
+      "id": 142,
+      "navn": "Lotteri og spill",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
       "etternavn": "Fiskaa",
-      "foedselsdato": "/Date(229993200000+0200)/",
+      "foedselsdato": "/Date(229989600000+0200)/",
       "fornavn": "Ingrid",
       "id": "INF",
       "kjoenn": 1,
@@ -68,7 +76,7 @@
     {
       "doedsdato": null,
       "etternavn": "Høyer-Berntsen",
-      "foedselsdato": "/Date(339724800000+0200)/",
+      "foedselsdato": "/Date(339717600000+0200)/",
       "fornavn": "Mirell",
       "id": "MIREHB",
       "kjoenn": 1,
@@ -87,7 +95,7 @@
     {
       "doedsdato": null,
       "etternavn": "Eidsvoll",
-      "foedselsdato": "/Date(435715200000+0200)/",
+      "foedselsdato": "/Date(435708000000+0200)/",
       "fornavn": "Sunniva Holmås",
       "id": "SUNEID",
       "kjoenn": 1,
@@ -180,3 +188,4 @@
 - **2026-11-26** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

@@ -1,20 +1,20 @@
-<!-- innholds-hash: 10072103d441229e5e9456d8f6fb1cc07c8e9ada9b59cedae86e46a8cb5731e9 -->
+<!-- innholds-hash: 1a1267fe197aa64823980207d95f80f86fb62a05042018e66764a9a24c238df1 -->
 
-# Myndighetenes håndtering av Utvik Seniors forliset
+# Sak om at Riksrevisjonen undersøker og vurderer myndighetenes håndtering av Utvik Seniors forlis 17. februar 1978
 
 ## Metadata
 
 - **Kilde:** Stortingets åpne API – https://data.stortinget.no
 - **Sak-ID:** 200324
 - **Type:** 2
-- **Korttittel:** Myndighetenes håndtering av Utvik Seniors forliset
+- **Korttittel:** Sak om at Riksrevisjonen undersøker og vurderer myndighetenes håndtering av Utvik Seniors forlis 17. februar 1978
 - **Status:** 2
 - **Henvisning:** Innst. 97 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Fiskerier, Sikkerhet til sjøs, Statsforvaltning
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200324
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 7,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 8,
+      "id": 8,
+      "navn": "Fiskerier",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 181,
+      "id": 146,
+      "navn": "Sikkerhet til sjøs",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 155,
+      "id": 155,
+      "navn": "Statsforvaltning",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Innst. 97 S (2026-2027)",
   "id": 200324,
@@ -35,7 +57,7 @@
     "id": "KONTROLL",
     "navn": "Kontroll- og konstitusjonskomiteen"
   },
-  "korttittel": "Myndighetenes håndtering av Utvik Seniors forliset",
+  "korttittel": "Sak om at Riksrevisjonen undersøker og vurderer myndighetenes håndtering av Utvik Seniors forlis 17. februar 1978",
   "sak_fremmet_id": 200324,
   "saksordfoerer_liste": [
     {
@@ -60,7 +82,7 @@
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
   "status": 2,
-  "tittel": "Myndighetenes håndtering av Utvik Seniors forliset",
+  "tittel": "Sak om at Riksrevisjonen undersøker og vurderer myndighetenes håndtering av Utvik Seniors forlis 17. februar 1978",
   "type": 2
 }
 ```
@@ -85,3 +107,4 @@
 - **2026-06-03** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

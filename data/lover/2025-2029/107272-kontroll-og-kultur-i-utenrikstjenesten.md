@@ -1,4 +1,4 @@
-<!-- innholds-hash: e0a155f3d207fbcae0e15c203d666097e6f134eed6c22525d29ffa74f8f76994 -->
+<!-- innholds-hash: d47e1412bb1d48eaa4394494cd9f118c19351af24b5cdf93da6029e35ffae01e -->
 
 # Kontroll og kultur i utenrikstjenesten
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Innst. 107 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Stortinget
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=107272
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,15 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 7,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 203,
+      "navn": "Stortinget",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Innst. 107 S (2026-2027)",
   "id": 107272,
@@ -71,3 +79,4 @@
 
 - **2026-10-06** Første gang hentet
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: dfbdaaa3bfade8fe1604fb5293d13732d1fa4599a8a47c0d1487734da9d74fc3 -->
+<!-- innholds-hash: 98454bdd73cae26e95a3105997111744998b9a86a07d44c923cd628ff99acc4a -->
 
 # Riksrevisjonens undersøkelse av Bane NORs eiendomsvirksomhet
 
@@ -11,10 +11,10 @@
 - **Status:** 7
 - **Henvisning:** Dokument 3:19 (2025–2026), Innst. 61 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Riksrevisjonen, Priser og konkurranseforhold, Jernbaner, Statlig eierskap
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T21:46:56Z
+- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200386
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,36 @@
 {
   "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 6,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 29,
+      "navn": "Riksrevisjonen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 83,
+      "navn": "Priser og konkurranseforhold",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 107,
+      "navn": "Jernbaner",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 113,
+      "id": 119,
+      "navn": "Statlig eierskap",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Dokument 3:19 (2025–2026), Innst. 61 S (2026-2027)",
   "id": 200386,
@@ -41,7 +70,7 @@
     {
       "doedsdato": null,
       "etternavn": "Busch",
-      "foedselsdato": "/Date(574387200000+0100)/",
+      "foedselsdato": "/Date(574383600000+0100)/",
       "fornavn": "Isak Veierud",
       "id": "ISABUS",
       "kjoenn": 2,
@@ -74,3 +103,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-11-25** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-04** Innhold endret (se git-historikk for diff)
