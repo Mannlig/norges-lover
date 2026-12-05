@@ -1,15 +1,15 @@
-<!-- innholds-hash: c1e3a33dc2d308ffd068dcbf09379fdd938c26f3fe038961daf91264bc16eed2 -->
+<!-- innholds-hash: e716ccb1f3bf32e99d15243b5c0366d550c29d595080fa937ea0ddb2863afd52 -->
 
 # Mange nyankomne flyktninger ga sterk vekst i sosialhjelpsutgiftene - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.2-24/mange-nyankomne-flyktninger-ga-sterk-vekst-i-sosialhjelpsutgiftene
-- **Sist oppdatert i arkivet:** 2026-10-09T12:11:09Z
+- **Sist oppdatert i arkivet:** 2026-12-05T16:55:00Z
 
 ## Innhold
 
-Publisert 27.06.2024 | Oppdatert 27.06.2024
+Publisert 27.06.2024 | Oppdatert 02.12.2026
 
 ## Mange nyankomne flyktninger ga sterk vekst i sosialhjelpsutgiftene
 
@@ -27,7 +27,7 @@ Blant mottakere av statlige trygdeytelser er det en tydelig økning i andelen me
 
 Det er en særlig stor vekst i andelen unge AAP-mottakere som mottar sosialhjelp. Det skyldes en regelendring med redusert minstesats for unge AAP-mottakere fra 2020.
 
-Mange nyankomne flyktninger ga sterk vekst i sosialhjelpsutgiftene ([nettversjon](https://arbeidogvelferd.nav.no/journal/2024/2/m-4257/Mange_nyankomne_flyktninger_ga_sterk_vekst_i_sosialhjelpsutgiftene)) ([DOI](https://doi.org/10.60847/NAV.4842))
+Mange nyankomne flyktninger ga sterk vekst i sosialhjelpsutgiftene ([nettversjon](https://arbeidogvelferd.nav.no/article/2024/06/Mange-nyankomne-flyktninger-ga-sterk-vekst-i-sosialhjelpsutgiftene)) ([DOI](https://doi.org/10.60847/NAV.4842))
 
 Abstract
 
@@ -47,3 +47,4 @@ There is a particularly large growth in the proportion of young AAP (Work Assess
 ## Endringshistorikk
 
 - **2026-10-09** Første gang hentet
+- **2026-12-05** Innhold endret (se git-historikk for diff)

@@ -1,15 +1,15 @@
-<!-- innholds-hash: 50ad6b64d10e1a7a5425b378d1ff3ad0eee6055a4f01fa673326ad327f8db808 -->
+<!-- innholds-hash: 6187c9ac97b28af551c43f875df3899ddb08ef2e49cd84d7fc44f4396505fffb -->
 
 # Har kvinner høyere sykefravær fordi de oftere er syke? - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.1-2024/har-kvinner-hoyere-sykefravaer-fordi-de-oftere-er-syke
-- **Sist oppdatert i arkivet:** 2026-10-09T12:27:10Z
+- **Sist oppdatert i arkivet:** 2026-12-05T17:11:19Z
 
 ## Innhold
 
-Publisert 08.03.2024 | Oppdatert 08.03.2024
+Publisert 08.03.2024 | Oppdatert 02.12.2026
 
 ## Har kvinner høyere sykefravær fordi de oftere er syke?
 
@@ -25,7 +25,7 @@ Vi finner at kjønnsforskjellen i sykefravær i stor grad skyldes at kvinner oft
 
 Kjønnsforskjellene i mange av disse lidelsene, som for eksempel depresjon, angstlidelser og migrene, oppstår i ung alder, før man etablerer familie og før man begynner å jobbe i lønnet arbeid. Dette indikerer at deler av kjønnsforskjellene i helse handler om lidelser som kvinner rammes oftere av uavhengig av arbeidsliv og familieliv, og at kjønnsforskjellene i sykefravær delvis kan forklares med universelle kjønnsforskjeller i sykdomsrisiko.
 
-Har kvinner høyere sykefravær fordi de oftere er syke? ([nettversjon](https://arbeidogvelferd.nav.no/journal/2024/1/m-327/Har_kvinner_h%C3%B8yere_sykefrav%C3%A6r_fordi_de_oftere_er_syke)) ([DOI](https://doi.org/10.60847/NAV.4659))
+Har kvinner høyere sykefravær fordi de oftere er syke? ([nettversjon](https://arbeidogvelferd.nav.no/article/2024/03/Har-kvinner-h%C3%B8yere-sykefrav%C3%A6r-fordi-de-oftere-er-syke)) ([DOI](https://doi.org/10.60847/NAV.4659))
 
 Abstract
 
@@ -45,3 +45,4 @@ Many of these conditions, such as depression, anxiety disorders, and migraines, 
 ## Endringshistorikk
 
 - **2026-10-09** Første gang hentet
+- **2026-12-05** Innhold endret (se git-historikk for diff)

@@ -1,15 +1,15 @@
-<!-- innholds-hash: deee368913dacc39a017c72f3403767b6bb63b8557d2147aaabac17079672dbf -->
+<!-- innholds-hash: 3c4c31c0b863d14bcfb5f003bcc29276e1f2eef01766d8b66e9670832bdf1b0d -->
 
 # Sosialhjelp og sosiale tjenester i 2023 - Flere mottakere og press på førstelinjen - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.1-2024/sosialhjelp-og-sosiale-tjenester-i-2023-flere-mottakere-og-press-pa-forstelinjen
-- **Sist oppdatert i arkivet:** 2026-10-09T12:08:22Z
+- **Sist oppdatert i arkivet:** 2026-12-05T16:52:09Z
 
 ## Innhold
 
-Publisert 15.02.2024 | Oppdatert 27.02.2024
+Publisert 15.02.2024 | Oppdatert 02.12.2026
 
 ## Sosialhjelp og sosiale tjenester i 2023 - Flere mottakere og press på førstelinjen
 
@@ -27,7 +27,7 @@ Utviklingen på boligmarkedet er en viktig årsak til at presset på Nav har øk
 
 Det kommer frem at kommunene har økt oppmerksomhet på barns behov, og at synet på hvilke utgifter Nav bør dekke er blitt utvidet. Mange av kommunene har hatt tilsyn fra statsforvalteren knyttet til hvordan de kartlegger barns behov. Det ser ut til å ha ført til mer systematisk kartlegging.
 
-Sosialhjelp og sosiale tjenester i 2023 - Flere mottakere og press på førstelinjen ([DOI](https://doi.org/10.60847/NAV.4610)) ([nettversjon](https://arbeidogvelferd.nav.no/journal/2024/1/m-05/Sosialhjelp_og_sosiale_tjenester_i_2023_%E2%80%93_Flere_mottakere_og_press_p%C3%A5_f%C3%B8rstelinjen))
+Sosialhjelp og sosiale tjenester i 2023 - Flere mottakere og press på førstelinjen ([DOI](https://doi.org/10.60847/NAV.4610)) ([nettversjon](https://arbeidogvelferd.nav.no/article/2024/03/Sosialhjelp-og-sosiale-tjenester-i-2023-%E2%80%93-Flere-mottakere-og-press-p%C3%A5-f%C3%B8rstelinjen))
 
 *I en tidligere publisert utgave sto det at antall sosialhjelpsmottakere økte med 13 prosent og at variasjonen mellom kommunene var 9 til 24 prosent. Dette anslaget innholdet en regnefeil og tallene ble rettet 28.02.2024.
 
@@ -37,3 +37,4 @@ Sosialhjelp og sosiale tjenester i 2023 - Flere mottakere og press på førsteli
 ## Endringshistorikk
 
 - **2026-10-09** Første gang hentet
+- **2026-12-05** Innhold endret (se git-historikk for diff)
