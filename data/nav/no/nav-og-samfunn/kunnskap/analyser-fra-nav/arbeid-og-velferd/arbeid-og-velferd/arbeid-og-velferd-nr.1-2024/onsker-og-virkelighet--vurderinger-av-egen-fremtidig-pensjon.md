@@ -1,15 +1,15 @@
-<!-- innholds-hash: 3820b0bd7aef6f8b0a8d0f29b608cc6a6dced4d79d05ca5fd8ef6471d9c80384 -->
+<!-- innholds-hash: f48f0fe35ab10b9a1259cbf67bed9ec38c933d2146f46765395b71991ebdb40a -->
 
 # Ønsker og virkelighet – vurderinger av egen fremtidig pensjon - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.1-2024/onsker-og-virkelighet--vurderinger-av-egen-fremtidig-pensjon
-- **Sist oppdatert i arkivet:** 2026-10-09T11:43:59Z
+- **Sist oppdatert i arkivet:** 2026-12-05T10:42:13Z
 
 ## Innhold
 
-Publisert 20.03.2024
+Publisert 20.03.2024 | Oppdatert 02.12.2026
 
 ## Ønsker og virkelighet – vurderinger av egen fremtidig pensjon
 
@@ -23,7 +23,7 @@ Det er stor variasjon i ønsker for sluttidspunktet for yrkeskarrieren. Over hal
 
 God helse er den viktigste faktoren for å jobbe lenger, etterfulgt av økonomi og ulike trekk ved arbeidsstedet, som godt arbeidsmiljø og muligheten til å jobbe redusert. God folkehelse vil altså være en sentral forutsetning for et vellykket pensjonssystem der befolkningen jobber lenger.
 
-Ønsker og virkelighet – vurderinger av egen fremtidig pensjon ([nettversjon](https://arbeidogvelferd.nav.no/journal/2024/1/m-3394/%C3%98nsker_og_virkelighet_%E2%80%93_vurderinger_av_egen_fremtidig_pensjon)) ([DOI](https://doi.org/10.60847/NAV.4670))
+Ønsker og virkelighet – vurderinger av egen fremtidig pensjon ([nettversjon](https://arbeidogvelferd.nav.no/article/2024/03/%C3%98nsker-og-virkelighet-%E2%80%93-vurderinger-av-egen-fremtidig-pensjon)) ([DOI](https://doi.org/10.60847/NAV.4670))
 
 Abstract
 
@@ -39,3 +39,4 @@ Health is the most important factor for working longer, followed by economy and 
 ## Endringshistorikk
 
 - **2026-10-09** Første gang hentet
+- **2026-12-05** Innhold endret (se git-historikk for diff)
