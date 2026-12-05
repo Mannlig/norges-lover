@@ -1,4 +1,4 @@
-<!-- innholds-hash: fc4ed1ca07b279d92df842be14df74e7f77a6e9c4df713b28dab5306e5fb9c20 -->
+<!-- innholds-hash: c719e154c057075cc55a5e3351e646247744ba3b58d7ac4a7aade9e4bf20e558 -->
 
 # Oslo: Bransjeseminar om bolig 2026
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kommune/bransjeseminar-04122026/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-19T04:31:36Z
+- **Sist oppdatert i arkivet:** 2026-12-05T05:57:52Z
 
 ## Innhold
 
@@ -15,7 +15,7 @@
 - Tid Start 4. desember kl. 08.30 | Slutt 4. desember kl. 12.30
 - Sted KS Agenda Konferansesenter, Haakon VIIs gate 9 (rett ved Nationaltheatret stasjon), Oslo
 - Pris Gratis
-- [Påmelding](https://apps.husbanken.no/pameld.aspx?hbevt=9B67423C-A543-4388-9F0F-A1A95573B77F) Påmeldingsfrist er 2. desember kl. 12.00
+- [Påmelding](https://apps.husbanken.no/pameld.aspx?hbevt=9B67423C-A543-4388-9F0F-A1A95573B77F)
 
 Hvordan kan samarbeid mellom offentlig og privat sektor bidra til at flere får et godt sted å bo? På årets bransjeseminar inviterer Husbanken øst til en formiddag med faglige innlegg, gode eksempler og dialog.
 
@@ -77,3 +77,4 @@ Sist oppdatert: 10.11.2026
 ## Endringshistorikk
 
 - **2026-11-19** Første gang hentet
+- **2026-12-05** Innhold endret (se git-historikk for diff)
