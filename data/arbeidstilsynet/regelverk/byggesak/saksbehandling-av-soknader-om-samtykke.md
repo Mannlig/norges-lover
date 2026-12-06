@@ -1,4 +1,4 @@
-<!-- innholds-hash: 072975aec19000a8a594914e83a9908ad31fa4a39c6781c3b743e5df3cfe47b5 -->
+<!-- innholds-hash: 8fbf4ab6c8a4fe4be3c17512633cf87004df318c683c689034102860219dd2b6 -->
 
 # Slik saksbehandler vi søknader om Arbeidstilsynets samtykke
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Arbeidstilsynet – https://www.arbeidstilsynet.no/regelverk/byggesak/saksbehandling-av-soknader-om-samtykke/
 - **Kategori:** Arbeidsmiljø og HMS
-- **Sist oppdatert i arkivet:** 2026-10-06T16:07:08Z
+- **Sist oppdatert i arkivet:** 2026-12-06T09:17:24Z
 
 ## Innhold
 
@@ -24,7 +24,9 @@ Her ser du hvordan vi vurderer og saksbehandler søknader om [Arbeidstilsynets s
 
 ### Når starter vi saksbehandlingen?
 
-For søknader vi mottar i uke 34 til 48, tar det normalt 4 uker til vi starter saksbehandlingen.
+For søknader vi mottar i uke 47 til 49, vil det normalt ta 4 uker til vi starter saksbehandlingen.
+
+For søknader vi mottar i uke 50 til uke 3, vil det normalt ta 6 uker til vi starter saksbehandlingen.
 
 Merk at saksbehandlingstiden begynner å løpe først fra den dagen vi har fått alle de beskrivelsene og vedleggene vi trenger for å behandle søknaden.
 
@@ -89,3 +91,4 @@ Arbeidstilsynet behandler byggesaker etter arbeidsmiljøloven § 18-9 første le
 - **2026-05-22** Første gang hentet
 - **2026-06-03** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

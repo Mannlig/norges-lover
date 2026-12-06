@@ -1,4 +1,4 @@
-<!-- innholds-hash: 05dd7089327b21e52bb6a2e00cecf9e26f014c77d0401fb6ffb820e26b7eca6c -->
+<!-- innholds-hash: e9ac1337e31d7147af021c58c69c0c3c84c09a90c51dc36eca35b2b5337a8ade -->
 
 # Psykososialt arbeidsmiljø
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Arbeidstilsynet – https://www.arbeidstilsynet.no/arbeidsmiljo/psykososialt-arbeidsmiljo/
 - **Kategori:** Arbeidsmiljø og HMS
-- **Sist oppdatert i arkivet:** 2026-11-28T09:14:50Z
+- **Sist oppdatert i arkivet:** 2026-12-06T08:16:59Z
 
 ## Innhold
 
@@ -104,11 +104,11 @@ Hvordan det forebyggende arbeidsmiljøarbeidet gjøres, må tilpasses den enkelt
 
 ### Kommende kurs og webinar
 
-[Trondheim: Jobb forebyggende med psykososialt arbeidsmiljø – fra krav til praksis Statens hus, Prinsens gate 1A, Trondheim man. 30. nov. 12.30 - 15.00 Fysiske arrangement](https://www.arbeidstilsynet.no/kurs/trondheim30nov-jobb-forebyggende-med-psykososialt-arbeidsmiljo-fra-krav-til-praksis/)
+[Tromsø: Tydeligere regelverk for psykososialt arbeidsmiljø – fra krav til praksis Kystens hus, Stortorget 1 tir. 15. des. 12.00 - 14.30 Fysiske arrangement](https://www.arbeidstilsynet.no/kurs/tromso-tydeligere-regelverk-for-psykososialt-arbeidsmiljo-15-des/)
 
-[Oslo: Tydeligere regelverk om psykososialt arbeidsmiljø – fra krav til praksis Østensjøveien 32, Oslo tir. 1. des. 09.00 - 11.30 Fysiske arrangement](https://www.arbeidstilsynet.no/kurs/oslo-tydeligere-regelverk-om-psykososialt-arbeidsmiljo--fra-krav-til-praksis-1des/)
+[Stavanger BHT-erfaringssamling: BHT si rolle i førebygging av ergonomiske og psykososiale arbeidsmiljøutfordringar Havtil, Professor Olav Hanssens veg 10 ons. 16. des. 12.00 - 15.30 Fysiske arrangement](https://www.arbeidstilsynet.no/kurs/stavanger-bht-erfaringssamling-bht-si-rolle-i-forebygging-av-ergonomiske-og-psykososiale-arbeidsmiljoutfordringar/)
 
-[Tromsø: Tydeligere regelverk for psykososialt arbeidsmiljø – fra krav til praksis Kystens hus, Stortorget 1 tor. 3. des. 12.30 - 15.00 Fysiske arrangement](https://www.arbeidstilsynet.no/kurs/tromso-tydeligere-regelverk-for-psykososialt-arbeidsmiljo-3-des/)
+[Bodø: Tydeligere regelverk for psykososialt arbeidsmiljø – fra krav til praksis Folkets Hus, Prinsens gate 115 tir. 19. jan. 09.00 - 11.30 Fysiske arrangement](https://www.arbeidstilsynet.no/kurs/bodo-tydeligere-regelverk-for-psykososialt-arbeidsmiljo/)
 
 [Se alle våre kurs og webinar](https://www.arbeidstilsynet.no/kurs/)
 
@@ -141,3 +141,4 @@ Fann du det du leitte etter?
 - **2026-11-13** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
 - **2026-11-28** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)
