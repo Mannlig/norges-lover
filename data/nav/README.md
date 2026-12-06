@@ -2,7 +2,7 @@
 
 Stønader, ytelser, satser og grunnbeløp fra NAV.
 
-**Antall dokumenter:** 12179
+**Antall dokumenter:** 12180
 
 ## Innhold
 
@@ -627,6 +627,7 @@ Stønader, ytelser, satser og grunnbeløp fra NAV.
 
 - [Svangerskapspenger - nav.no](no/bedrift/ansatt-venter-barn/svangerskapspenger%20til%20ansatt.md)
 - [Oppfølgingsplan - nav.no](no/bedrift/pa-tvers/slik-gjor-du-det/oppfolgingsplan.md)
+- [Viktig: Svindelmeldinger som utgir seg for å være Nav - nav.no](no/driftsmeldinger/viktig-svindelmeldinger-som-utgir-seg-for-a-vaere-nav.md)
 - [Spørsmål og svar om praksisendringer på familieytelsene - nav.no](no/nav-og-samfunn/kontakt-nav/feiltolkning-av-eos-reglene/endret-praksis-i-saker-om-overgangsstonad-til-enslig-mor-eller-far.md)
 - [Har du gått glipp av barnetrygd, kontantstøtte eller stønad til enslig mor eller far i EØS-området? - nav.no](no/nav-og-samfunn/kontakt-nav/feiltolkning-av-eos-reglene/har-du-gatt-glipp-av-barnetrygd-kontantstotte-eller-stonad-til-enslig-mor-eller-far-i-eos-omradet.md)
 - [Informasjon om arbeidsavklaringspenger, sykepenger, pleiepenger, rehabiliteringspenger eller attføringspenger - nav.no](no/nav-og-samfunn/kontakt-nav/feiltolkning-av-eos-reglene/informasjon-om-arbeidsavklaringspenger-sykepenger-pleiepenger-rehabiliteringspenger-eller-attforingspenger.md)
