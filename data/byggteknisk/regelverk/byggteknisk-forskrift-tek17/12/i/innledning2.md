@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2d01d4bf2d2a9cfa3477210dcbcc4d579e3e36dfb0056beb1a4ff02ec0bd4699 -->
+<!-- innholds-hash: 50ec3cee6fc4a68198c07262087da76c342190c1cd8c9842d14d3468657cd1f7 -->
 
 # Innledning til kapittel 12 Planløsning og bygningsdeler i byggverk
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/i/innledning2/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T18:19:45Z
+- **Sist oppdatert i arkivet:** 2026-12-06T21:03:37Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/i/innledning2/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/i/innledning2/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/i/innledning2/#autoprint)
 - [Skriv ut I Innledende bestemmelser om planløsning og bygningsdeler](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/i/innledning2?subtype=chapter&print=true&/#autoprint)
@@ -291,3 +291,4 @@ Et objekts lyshet. Luminans måles i candela/m2. (Definisjon fra [NS 11001-1:201
 
 - **2026-05-16** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

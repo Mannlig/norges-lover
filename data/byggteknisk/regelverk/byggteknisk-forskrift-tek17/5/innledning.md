@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2d4cedb920f9198ba4647c6926a51e8863413a57359e5be81966c35c7a4ed047 -->
+<!-- innholds-hash: 288f354e46bc76d13bdde29fdb4561a36275046009c7ade023b1583cfa04bee7 -->
 
 # Innledning til kapittel 5 Grad av utnytting
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T19:19:21Z
+- **Sist oppdatert i arkivet:** 2026-12-06T22:19:08Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/innledning/#autoprint)
 - [Skriv ut Kapittel 5 Grad av utnytting](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/innledning?subtype=chapter&print=true&/#autoprint)
@@ -218,3 +218,4 @@ Dette kapitlet handler om hvor stort du kan bygge på tomta, parkeringsareal og 
 
 - **2026-05-17** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

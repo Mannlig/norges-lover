@@ -1,4 +1,4 @@
-<!-- innholds-hash: 18171beb736d27b6f32b4d8b1bd4542a89a092f6e4296043aff430b81f8d3bbb -->
+<!-- innholds-hash: 5ecaa96cd8a3f34407c5834f48da037a8ca035aee0c0382f472cc819eff84210 -->
 
 # Innledning til kapittel 2 Dokumentasjon for oppfyllelse av krav
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T19:09:30Z
+- **Sist oppdatert i arkivet:** 2026-12-06T22:06:45Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/innledning/#autoprint)
 - [Skriv ut Kapittel 2 Dokumentasjon for oppfyllelse av krav](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/innledning?subtype=chapter&print=true&/#autoprint)
@@ -232,3 +232,4 @@ Ved utførelse av prosjektert løsning vil det kunne oppstå mindre avvik, uten 
 
 - **2026-05-17** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

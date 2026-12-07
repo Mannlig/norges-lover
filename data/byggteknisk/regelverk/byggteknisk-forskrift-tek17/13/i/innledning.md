@@ -1,4 +1,4 @@
-<!-- innholds-hash: a280707143111a857a9b934e8751ff8865a89cc175cd8b36dcd722f4f0ef9ca3 -->
+<!-- innholds-hash: b1a58fd32fd6f23715c9d60ad9e44f524fab89b430f4774586d2b0c917ccd449 -->
 
 # Innledning til kapittel 13 Inneklima og helse
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/13/i/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T18:33:20Z
+- **Sist oppdatert i arkivet:** 2026-12-06T21:20:41Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/13/i/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/13/i/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/13/i/innledning/#autoprint)
 - [Skriv ut I Luftkvalitet](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/13/i/innledning?subtype=chapter&print=true&/#autoprint)
@@ -216,3 +216,4 @@ Det stilles krav til luftkvalitet, termisk inneklima, strålingsmiljø, lyd og v
 
 - **2026-05-16** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: bc32282e68864022568cd75a4d3e9d5f105a1b8f792ed57fc735175b52e3eae4 -->
+<!-- innholds-hash: 11b82515d51dd7e7f7aafd5083c3e03aef88fcddb44c9e407e830de7b96217ad -->
 
 # Innledning til kapittel 9 Ytre miljø
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/9/innledning-til-kapittel-9/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T19:42:28Z
+- **Sist oppdatert i arkivet:** 2026-12-06T22:48:17Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/9/innledning-til-kapittel-9/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/9/innledning-til-kapittel-9/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/9/innledning-til-kapittel-9/#autoprint)
 - [Skriv ut Kapittel 9 Ytre miljø](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/9/innledning-til-kapittel-9?subtype=chapter&print=true&/#autoprint)
@@ -214,3 +214,4 @@ Byggenæringen har stor innvirkning på nasjonale miljømål, blant annet knytte
 
 - **2026-05-17** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

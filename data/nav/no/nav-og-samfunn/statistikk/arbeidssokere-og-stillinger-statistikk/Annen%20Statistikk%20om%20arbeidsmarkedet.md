@@ -1,19 +1,19 @@
-<!-- innholds-hash: de82005f4a796442340c9b7c1a3cae3ae28046949d33ebf83de7164152fefef5 -->
+<!-- innholds-hash: 246818767c28e6da370a27a5f882e3e6793e2e513029c00a6ae25617a86db89a -->
 
 # Arbeidssøkere - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/Annen%20Statistikk%20om%20arbeidsmarkedet
-- **Sist oppdatert i arkivet:** 2026-11-14T12:35:26Z
+- **Sist oppdatert i arkivet:** 2026-12-06T23:21:23Z
 
 ## Innhold
 
-Publisert 01.12.2019 | Oppdatert 05.11.2026
+Publisert 01.12.2019 | Oppdatert 03.12.2026
 
 ## Arbeidssøkere
 
-Statistikk per oktober 2026
+Statistikk per november 2026
 
 #### Arbeidssøkere
 
@@ -27,6 +27,7 @@ Tabeller
 
 Arbeidssøkere og ledige stillinger.
 
+- [Arbeidssøkere og ledige stillinger. Kommune og kjennetegn. November 2026 (xls)](https://www.nav.no/_/attachment/download/1916db13-3059-4d13-831f-c8bfe3a3c1d3:e9c7d6e29b3fbad175c463d81d95b9fa7b9a5bd7/202611_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/bc6db2ec-5227-4f89-b9d2-5d43ea9dd5e1:524af72b6b3d2781e70fbfcba299fd2558350792/202611_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.pdf)
 - [Arbeidssøkere og ledige stillinger. Kommune og kjennetegn. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/152b8241-1a20-4a53-9bc3-53e1b990b5eb:7bdf9e5d99f7a619924d8dac752be5c8ff25140d/202610_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/d832a6b8-0d94-4990-afca-acd1ed5bc5a4:15b11d9fb8e2fc9ff9ec32074366ee15e6751aed/202610_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.pdf)
 - [Arbeidssøkere og ledige stillinger. Kommune og kjennetegn. September 2026 (xls)](https://www.nav.no/_/attachment/download/a0f4cedd-6b53-4b8c-8ffd-4b5af3530171:4f2c5bf4fe61bdeb23ca93cd9216591e25997103/202609_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/46ac06a5-b2de-41e4-8b2a-663b64186ec0:fde428cb69e19989a25d7947951313cc111ccf20/202609_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.pdf)
 - [Arbeidssøkere og ledige stillinger. Kommune og kjennetegn. August 2026 (xls)](https://www.nav.no/_/attachment/download/75c5ad06-ef1a-471f-a808-b384e79ae6bb:288a6ee14c06a4e206af9caf4192194fd2d5b97f/202608_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/8ffef122-0eb1-40d5-8534-930c451b665a:cc4b7a92f4d7f1514460062d5cfcba09aa247d13/202608_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.pdf)
@@ -40,18 +41,19 @@ Arbeidssøkere og ledige stillinger.
 
 Månedsserier. Arbeidssøkere.
 
-- [Arbeidssøkere. Arbeidsmarkedsstatus. Januar 2004 - oktober2026 (xls)](https://www.nav.no/_/attachment/download/bd825fea-bca8-46fa-bf3d-b34eb8c4d057:58323dcfe7df79bd25be20350ebf68e750f60e2d/202610_A040%20Arbeidssokere.%20Arbeidsmarkedsstatus.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/4bcce5cc-145b-4fb2-bcf2-4bc4b7f650ee:4cb2f211f99c23644b22c2ac6b289950233d4334/202610_A040%20Arbeidssokere.%20Arbeidsmarkedsstatus.%20Tidsserie%20maaned.pdf)
-- [Arbeidssøkere. Kjønn og alder. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/becd01df-33f2-486f-af7a-09dd5dd29aad:762cc789bd5fdea2fbf1a882a2af023f53c8c8ca/202610_A050%20Arbeidssokere.%20Kjonn%20og%20alder.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/ee4696fb-4a10-48d5-9497-2e9184d6d926:b1233ba515d63effe51aa1c33f77dda77fa3f07f/202610_A050%20Arbeidssokere.%20Kjonn%20og%20alder.%20Tidsserie%20maaned.pdf)
-- [Arbeidssøkere. Fylke og kommune. Oktober2026 (xls)](https://www.nav.no/_/attachment/download/34ccc69a-30f7-49de-89fa-8e5587bd0010:7d049c121c58675e6e64cff6cc6a3389c324543b/202610_A060%20Arbeidssokere.%20Fylke%20og%20kommune.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/a6cf36f6-2df3-40dc-bfbd-02561768203f:d0ddb9a19d3bfb53f3a46517e64b223af095e93a/202610_A060%20Arbeidssokere.%20Fylke%20og%20kommune.%20Tidsserie%20maaned.pdf)
-- [Arbeidssøkere. Utdanning. Oktober2026 (xls)](https://www.nav.no/_/attachment/download/7f6bbd18-6442-41a4-8938-93d18cfa62bc:ae75749d17127d90a153ac74c7912f0e3ae4c6da/202610_A070%20Arbeidssokere.%20Utdanning.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/5a694558-59c8-49b3-af00-c19f6de2898f:f206e01f6e1c14d50165a6e5346e5be1aef1cc15/202610_A070%20Arbeidssokere.%20Utdanning.%20Tidsserie%20maaned.pdf)
-- [Arbeidssøkere. Yrke. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/b46f7157-fb07-4f20-b3f9-18e6ffa1aeb1:ef93fc8156bece0c5114fad20bdf0701f95cc6d2/202610_A075%20Arbeidssokere.%20Yrke.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/35453c49-22db-49ac-998e-5f0b65b18afd:13a433439037d155ddb0f04d33dbee81705078d3/202610_A075%20Arbeidssokere.%20Yrke.%20Tidsserie%20maaned.pdf)
-- [Arbeidssøkere. Varighet som arbeidssøker. Oktober2026 (xls)](https://www.nav.no/_/attachment/download/4bfd9f15-403d-45c6-b0d3-364e456376ec:86ffa425a0b9215de4b59ca37a3629f1c7b409ad/202610_A080%20Arbeidssokere%20varighet%20som%20arbeidssoker.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/865f1f03-642b-4810-8e2a-0344ddc05869:41c506d55059904e41a79cedbb4ce088557191c6/202610_A080%20Arbeidssokere%20varighet%20som%20arbeidssoker.%20Tidsserie%20maaned.pdf)
-- [Arbeidssøkere. Innvandrerbakgrunn. Oktober2026 (xls)](https://www.nav.no/_/attachment/download/d92c22ca-b60f-4c9e-96cd-01d4912e92bd:2d380df21a3095f9ec69029a8366f52b7858a5bf/202610_A085%20Arbeidssokere.%20Innvandrerbakgrunn.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/a195fd6d-a3f6-4860-9a01-8ac8bb0fbf85:b6bcde57832a596f960869778bb429c76f8c968c/202610_A085%20Arbeidssokere.%20Innvandrerbakgrunn.%20Tidsserie%20maaned.pdf)
-- [Arbeidssøkere. Tilgang og avgang. Oktober2026 (xls)](https://www.nav.no/_/attachment/download/2cf46e82-efdf-485c-bb04-7ca8622dab84:2c051cc7ac494d68d0781ab8c9231f85f991907a/202610_A090%20Tilgang%20og%20avgang%20arbeidssokere.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/f2b16186-8d03-4a57-9bfd-8dd90018acf3:ec13b09ce47c866f0703897506887233c344e655/202610_A090%20Tilgang%20og%20avgang%20arbeidssokere.%20Tidsserie%20maaned.pdf)
-- [Arbeidssøkere. Lærlinger. Oktober2026 (xls)](https://www.nav.no/_/attachment/download/beae83d0-df29-4c10-9491-0c4f203facae:486fe99cd45e4359e522df37acdc385a0d3b0ddc/202610_A100%20Arbeidssokere.%20Yrkespraksis%20laerling.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/0e19673d-4d45-442a-91e4-d09f7a390a84:37cd9310e01352de3ab8812a684a2605d84de338/202610_A100%20Arbeidssokere.%20Yrkespraksis%20laerling.%20Tidsserie%20maaned.pdf)
+- [Arbeidssøkere. Arbeidsmarkedsstatus. Januar 2004 - november 2026 (xls)](https://www.nav.no/_/error/404?message=Not+Found.+60pu69keg68ispidd8eumqjt38)[(pdf)](https://www.nav.no/_/error/404?message=Not+Found.+6tjp09mckd89rb2ckrtr8gacqh)
+- [Arbeidssøkere. Kjønn og alder. November 2026 (xls)](https://www.nav.no/_/error/404?message=Not+Found.+44hdcu99228tpbcmsljd83fk6t)[(pdf)](https://www.nav.no/_/error/404?message=Not+Found.+19mhi48f2l8h9rgk45te3mthkm)
+- [Arbeidssøkere. Fylke og kommune. November 2026 (xls)](https://www.nav.no/_/attachment/download/1f2dbb0c-bc26-449f-a72a-8245279fb9f9:bd39bf017b8079e0b619f076d9d85d3e27873720/202611_A060%20Arbeidssokere.%20Fylke%20og%20kommune.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/cc533d1b-e127-4f55-b1dd-177d4750b38a:545f1ab4500ce2483e9389883b8d7c33c421b171/202611_A060%20Arbeidssokere.%20Fylke%20og%20kommune.%20Tidsserie%20maaned.pdf)
+- [Arbeidssøkere. Utdanning. November 2026 (xls)](https://www.nav.no/_/attachment/download/d5bd58a4-789b-406c-80e9-dbad6590fa2e:98c8005b6426ab6537a7b2d5606acb1540e32997/202611_A070%20Arbeidssokere.%20Utdanning.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/30ed25cb-d7d1-4280-b64e-42ba5a8a48da:9bc06427bce6aa19b3c36ae4f1b254ac7e4d0fac/202611_A070%20Arbeidssokere.%20Utdanning.%20Tidsserie%20maaned.pdf)
+- [Arbeidssøkere. Yrke. November 2026 (xls)](https://www.nav.no/_/attachment/download/b1716815-8eee-41af-8e9b-246da3ec1f00:b0a5a2118c8f3e8c6fa22cd941f99c49e2f870db/202611_A075%20Arbeidssokere.%20Yrke.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/5a7f5ac3-2075-4cef-88c2-4ec88b7f6f5a:a2790d9d79665fdb6de203c43e27d5ba0e44427c/202611_A075%20Arbeidssokere.%20Yrke.%20Tidsserie%20maaned.pdf)
+- [Arbeidssøkere. Varighet som arbeidssøker. November 2026 (xls)](https://www.nav.no/_/attachment/download/a13ffbed-537f-4c71-a043-f14162354ea8:715b5a845b8011d8d7f52cb4d9adf54f3a739704/202611_A080%20Arbeidssokere%20varighet%20som%20arbeidssoker.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/7942b0c3-9768-48a9-8532-9fdd42c0826d:284e19cd468293c09829067129830093b4be2727/202611_A080%20Arbeidssokere%20varighet%20som%20arbeidssoker.%20Tidsserie%20maaned.pdf)
+- [Arbeidssøkere. Innvandrerbakgrunn. November 2026 (xls)](https://www.nav.no/_/attachment/download/cf89512c-a5eb-485f-933e-099a2a8c887f:3e8c137463608b55dc976dd3d578582c71f6a3d0/202611_A085%20Arbeidssokere.%20Innvandrerbakgrunn.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/40f73e13-0d9b-4bc7-afed-e67e9063bceb:77f47b00c5487178915bb82b124290d24831942a/202611_A085%20Arbeidssokere.%20Innvandrerbakgrunn.%20Tidsserie%20maaned.pdf)
+- [Arbeidssøkere. Tilgang og avgang. November 2026 (xls)](https://www.nav.no/_/attachment/download/a6d7caa6-1944-4c0c-99ad-a2d0783bc672:9094d611b4c6d49a944892343ce79cbf7abd4e79/202611_A090%20Tilgang%20og%20avgang%20arbeidssokere.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/d4dc3b11-25c8-490a-ba23-30d7cf5e3fb4:a657ab24220a66ce1f675af0a60197ced0c34ac5/202611_A090%20Tilgang%20og%20avgang%20arbeidssokere.%20Tidsserie%20maaned.pdf)
+- [Arbeidssøkere. Lærlinger. November 2026 (xls)](https://www.nav.no/_/attachment/download/855bd2a7-4f34-42ee-8fc1-d917e8963763:1559c325afc79d1b545cda9801ed37097b2887aa/202611_A100%20Arbeidssokere.%20Yrkespraksis%20laerling.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/6a473a2f-309c-47bd-b08a-3c329441abcd:850ceda8d4add5830d3541b348980d2e04647f22/202611_A100%20Arbeidssokere.%20Yrkespraksis%20laerling.%20Tidsserie%20maaned.pdf)
 
 Avgang arbeidssøkere. Avgang er definert som antall personer som var arbeidssøker en måned og ikke er arbeidssøker neste måned. Ved bruk av tallene bør det tas hensyn til at det er ulike lengde på statistikkmånedene.
 
+- [Avgang arbeidssøkere. November 2026 (xls)](https://www.nav.no/_/attachment/download/01d6ca2e-ab3e-414f-adae-23654a6dca19:b3651a8fee52e583c7a98ae02816fdb676b66fad/202611_A350%20Avgang%20arbeidssokere.Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/ce1486e1-67db-4465-9f33-c7176a11211e:61016a63bb9f6138ce5b054d22c8e840e02f14f8/202611_A350%20Avgang%20arbeidssokere.Tidsserie%20maaned.pdf)
 - [Avgang arbeidssøkere. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/c45987a3-aafb-46f9-8854-af015b5f9d32:8042f521cc20bfb04c96a8eb009d74b43aaec546/202610_A350%20Avgang%20arbeidssokere.Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/b3024412-31c6-484b-8229-7a3c115ae975:6f5eee1ce19c4da5d18ec950d8da3c96a36eb99c/202610_A350%20Avgang%20arbeidssokere.Tidsserie%20maaned.pdf)
 - [Avgang arbeidssøkere. September 2026 (xls)](https://www.nav.no/_/attachment/download/ceba29aa-2864-4303-9b8d-e28cec3b8142:61ced260608e3953dec316ad49ba79090f1de88d/202609_A350%20Avgang%20arbeidssokere.Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/c915abfe-9b81-4b91-833f-181049bfe81f:07a95cd7fcc4eb9abc1921abe218163187823206/202609_A350%20Avgang%20arbeidssokere.Tidsserie%20maaned.pdf)
 - [Avgang arbeidssøkere. August 2026 (xls)](https://www.nav.no/_/attachment/download/75e55452-ebaa-4752-bc2b-b596b73c535f:03bb354d327ecc9c2294d06b616e64259ecf927a/202608_A350%20Avgang%20arbeidssokere.Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/18e18796-30a1-4c1e-a980-d05fa075e72c:1dff14c8c730d6824f2ca1e629a5a4804a51b0ff/202608_A350%20Avgang%20arbeidssokere.Tidsserie%20maaned.pdf)
@@ -84,3 +86,4 @@ Mer informasjon om tidligere justeringer i arbeidsmarkedsstatistikken finnes und
 
 - **2026-10-09** Første gang hentet
 - **2026-11-14** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

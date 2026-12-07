@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8d7f865317d32c9fa77d6f1f3fff184b6f4fb4874a1017e597ba5feeb71de4a8 -->
+<!-- innholds-hash: 63e949fcc3be0c3bf91b48449db346a23d5b14a0dcfdde3004b52240e4b40734 -->
 
 # Innledning til kapittel 10 Konstruksjonssikkerhet
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/10/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T18:04:19Z
+- **Sist oppdatert i arkivet:** 2026-12-06T20:43:49Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/10/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/10/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/10/innledning/#autoprint)
 - [Skriv ut Kapittel 10 Konstruksjonssikkerhet](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/10/innledning?subtype=chapter&print=true&/#autoprint)
@@ -214,3 +214,4 @@ Kapittel 10 har bestemmelser om konstruksjonssikkerhet. Hensikten med kravene er
 
 - **2026-05-16** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

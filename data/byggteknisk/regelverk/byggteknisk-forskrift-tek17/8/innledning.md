@@ -1,4 +1,4 @@
-<!-- innholds-hash: 365ef1ea397444c187272a339ec6f214f956e1321c696644f6a072e8d6562058 -->
+<!-- innholds-hash: 7e8de79bbfca04cb0eaff577fcee0e27092278bf2e68a4e96e516401d6ea8cdd -->
 
 # Innledning kapittel 8 Opparbeidet uteareal
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/8/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T19:34:55Z
+- **Sist oppdatert i arkivet:** 2026-12-06T22:38:40Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/8/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/8/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/8/innledning/#autoprint)
 - [Skriv ut Kapittel 8 Opparbeidet uteareal](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/8/innledning?subtype=chapter&print=true&/#autoprint)
@@ -214,3 +214,4 @@ Dette kapitlet omfatter bestemmelser om opparbeidet uteareal (atkomst, parkering
 
 - **2026-05-17** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

@@ -1,19 +1,19 @@
-<!-- innholds-hash: f25f6390baf5ad99a6c79ca560b8d5823be2cf593e20414cda873e4af24d6e96 -->
+<!-- innholds-hash: 8ea0d2600252b0ac33cce5c528c2f086ae14a7cc555130f5ba04ad474104c4d0 -->
 
 # Helt ledige - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/helt-ledige
-- **Sist oppdatert i arkivet:** 2026-11-14T12:37:34Z
+- **Sist oppdatert i arkivet:** 2026-12-06T23:23:31Z
 
 ## Innhold
 
-Publisert 01.12.2019 | Oppdatert 05.11.2026
+Publisert 01.12.2019 | Oppdatert 03.12.2026
 
 ## Helt ledige
 
-Statistikk per oktober 2026
+Statistikk per november 2026
 
 #### Om publiseringen
 
@@ -27,12 +27,12 @@ Tabeller
 
 Månedsserier. Antall og prosent av arbeidsstyrken
 
-- [Helt ledige. Kjønn og alder. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/9356f88f-2984-4d17-88e3-fbe8835c1f50:9736da8642b2e2f0dbc2b81830e408a98fc59975/202610_HL050%20Helt%20ledige.%20Kjonn%20og%20alder.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/08ba7192-c74a-4591-9558-43ae5b122d31:5392978cf2ceb00703caa3f1e66683a29849e1c4/202610_HL050%20Helt%20ledige.%20Kjonn%20og%20alder.%20Tidsserie%20maaned.pdf)
-- [Helt ledige. Fylke og kommune. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/a3aa970e-76b9-4ee3-ba9d-b35b57d02544:cc7623a6710d94946e7ce1df55eb9f1e2413ed7a/202610_HL060%20Helt%20ledige.%20Fylke%20og%20kommune.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/4056cc85-0171-4155-abfd-38787c1f8836:0314dc0dc568e3fe0e4bf661992842ef76876fe3/202610_HL060%20Helt%20ledige.%20Fylke%20og%20kommune.%20Tidsserie%20maaned.pdf)
-- [Helt ledige. Utdanning. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/8dcaa907-c9a4-4c79-868c-aac78e4c42d9:ac0fb9cb453e1c0d9dd66740f736288be78b7ec9/202610_HL070%20Helt%20ledige.%20Utdanning.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/2e2d563f-1305-41ef-a491-a44188d2a38f:7e0e9d6c2fc918b2ecce1bde3364ef82b173c7da/202610_HL070%20Helt%20ledige.%20Utdanning.%20Tidsserie%20maaned.pdf)
-- [Helt ledige. Yrke. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/88a9b738-76d5-4462-9192-a827bef1f4f5:196bd157c20b71b9cb398e1c88ad210fb7ee2b3b/202610_HL075%20Helt%20ledige.%20Yrke.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/67e957d9-8c57-4d36-bbeb-314712111f29:518b9b423b0f7562880f90760c0bcc4a970b54a4/202610_HL075%20Helt%20ledige.%20Yrke.%20Tidsserie%20maaned.pdf)
-- [Helt ledige. Varighet og langtidsledige. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/56e8f83a-037c-488e-a242-26853c61e65c:a25bf1a4a5247d50f2bb0ff869acf41d706fdf85/202610_HL080%20Helt%20ledige.%20Varighet%20og%20langtidsledige.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/22fdf50a-8087-4ece-8757-f2249c17c5b1:be518d9cc57f2e30b83c5040d66e5daf98497583/202610_HL080%20Helt%20ledige.%20Varighet%20og%20langtidsledige.%20Tidsserie%20maaned.pdf)
-- [Helt ledige. Innvandrerbakgrunn. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/72168b75-78e0-495d-b05e-9ff0eebfc57a:fa92f17c06152624548c126c9e59da4750fc2037/202610_HL085%20Helt%20ledige.%20Innvandrerbakgrunn.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/b0cc5675-7f34-4f88-9834-ac8da349047a:323227b5efe46667af70610376ed586f4336b12f/202610_HL085%20Helt%20ledige.%20Innvandrerbakgrunn.%20Tidsserie%20maaned.pdf)
+- [Helt ledige. Kjønn og alder. November 2026 (xls)](https://www.nav.no/_/attachment/download/60c0abd3-7ffa-4fcf-8b71-c5bc83de2b93:c23a756c5c2ab8c07c2917fa83e600e21e485941/202611_HL050%20Helt%20ledige.%20Kjonn%20og%20alder.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/08d4cf60-d42f-4732-9302-52df53be087d:bdbf32f2601b75e38da8bac0b035a3aa67c96df2/202611_HL050%20Helt%20ledige.%20Kjonn%20og%20alder.%20Tidsserie%20maaned.pdf)
+- [Helt ledige. Fylke og kommune. November 2026 (xls)](https://www.nav.no/_/attachment/download/3636b5e8-30ea-4156-a421-e5659578c49f:0c6576a54561a1f28837657f80c115474612d493/202611_HL060%20Helt%20ledige.%20Fylke%20og%20kommune.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/3f5c8455-2cbe-415b-99ab-3e1e0a8b94d0:8b726d6718608410b43c6ce4ce6ec56fb81c7f94/202611_HL060%20Helt%20ledige.%20Fylke%20og%20kommune.%20Tidsserie%20maaned.pdf)
+- [Helt ledige. Utdanning. November 2026 (xls)](https://www.nav.no/_/attachment/download/31935cef-1d62-44ed-ba15-edefdb5f7ffa:4e2340627812e422042f8a34b2d06403d55bc376/202611_HL070%20Helt%20ledige.%20Utdanning.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/9928994b-2e31-4a58-ab13-e5603e4df2e9:597dd58b28291a6f51d6a7140674d5eee0ba32cd/202611_HL070%20Helt%20ledige.%20Utdanning.%20Tidsserie%20maaned.pdf)
+- [Helt ledige. Yrke. November 2026 (xls)](https://www.nav.no/_/attachment/download/c95bdbc9-f1d7-443b-98c2-2970a3d8e2c2:212650c8044d2ee5a61a9701d62a47daa3c9da05/202611_HL075%20Helt%20ledige.%20Yrke.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/9f00c9df-ecdf-481c-8e95-0bf032e18aa3:b8540bfaf04f3bcf9709bbf8065b2adfe38c7b43/202611_HL075%20Helt%20ledige.%20Yrke.%20Tidsserie%20maaned.pdf)
+- [Helt ledige. Varighet og langtidsledige. November 2026 (xls)](https://www.nav.no/_/attachment/download/8faf8d9b-81d0-43f1-9e22-8604564ab1e1:9c19bfeaacac251a794acd326d5a91c8c27832b4/202611_HL080%20Helt%20ledige.%20Varighet%20og%20langtidsledige.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/0794d3ff-e4c4-47f1-a666-8e1b595f17f9:3e561772f123441ab31456410dbf2c034601b266/202611_HL080%20Helt%20ledige.%20Varighet%20og%20langtidsledige.%20Tidsserie%20maaned.pdf)
+- [Helt ledige. Innvandrerbakgrunn. November 2026 (xls)](https://www.nav.no/_/attachment/download/4da71ed1-720a-4732-8e78-c0560b856ae6:08c1210f6f8feda174caa6167f68ed998bee00c4/202611_HL085%20Helt%20ledige.%20Innvandrerbakgrunn.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/4c640a4a-8eed-4812-900f-167067d0e2bc:22d34d443808f0d473cb01fb99202420a980666a/202611_HL085%20Helt%20ledige.%20Innvandrerbakgrunn.%20Tidsserie%20maaned.pdf)
 
 Årsgjennomsnitt. Antall og prosent av arbeidsstyrken
 
@@ -65,3 +65,4 @@ Mer informasjon om tidligere justeringer i arbeidsmarkedsstatistikken finnes und
 
 - **2026-10-09** Første gang hentet
 - **2026-11-14** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

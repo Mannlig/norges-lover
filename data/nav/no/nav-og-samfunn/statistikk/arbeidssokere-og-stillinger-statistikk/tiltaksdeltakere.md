@@ -1,19 +1,19 @@
-<!-- innholds-hash: fd09cdf45cf602658b22125e93f275a2367868c151a3c49f69cb36d1449330aa -->
+<!-- innholds-hash: 2d5d2719fb0e2839271895a7aba50cca4661bc1bdd05f32cda4c2caec16a8ebf -->
 
 # Tiltaksdeltakere - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-- **Sist oppdatert i arkivet:** 2026-11-14T18:00:04Z
+- **Sist oppdatert i arkivet:** 2026-12-06T23:28:34Z
 
 ## Innhold
 
-Publisert 01.12.2019 | Oppdatert 05.11.2026
+Publisert 01.12.2019 | Oppdatert 03.12.2026
 
 ## Tiltaksdeltakere
 
-Statistikk per oktober 2026
+Statistikk per november 2026
 
 #### Om publiseringen
 
@@ -35,15 +35,15 @@ Tabeller
 
 Månedsserier, tiltaksdeltakere. Antall
 
-- [Tiltaksdeltakere. Hovedgruppe og demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/275b67b7-708f-461e-aead-cbf375bf14c1:0f735147b2cafd0f201cdb196e67004b2b17e013/202610_TILT100%20Tiltaksdeltakere.%20Hovedgruppe%20og%20demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/81bf90a7-bd56-43ab-a646-25d16de8d377:9f019e66f626f85bad5aca213068623aeed1b9b7/202610_TILT100%20Tiltaksdeltakere.%20Hovedgruppe%20og%20demografi.%20Tidsserie%20maaned.pdf)
-- [Tiltaksdeltakere på lønnstilskudd. Demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/fb7eadb7-6a38-426c-807e-40af951ef72a:e88237685d2f5ccee65808d44f7be95d0af205f8/202610_TILT110%20Tiltaksdeltakere%20paa%20lonnstilskudd.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/c45c1662-f301-4457-97e4-b98be0fe562a:6663aed5e48eee9296baa27346b06fc751cf1956/202610_TILT110%20Tiltaksdeltakere%20paa%20lonnstilskudd.%20Demografi.%20Tidsserie%20maaned.pdf)
-- [Tiltaksdeltakere på arbeidspraksis. Demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/e8086c27-8468-4701-98bc-0249adb9c366:e0cf4ec524534cf6be295e06eb7b4040ebe7c529/202610_TILT120%20Tiltaksdeltakere%20paa%20arbeidspraksis.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/9c85f830-f073-4d9f-a475-859abdda507d:d4a07a8cd9fb395b9499190be314f32bd37730ea/202610_TILT120%20Tiltaksdeltakere%20paa%20arbeidspraksis.%20Demografi.%20Tidsserie%20maaned.pdf)
-- [Tiltaksdeltakere på opplæring. Demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/a0a6ad5d-0362-41a8-a9b7-666e62bab3a4:6f5ae792d35c3477c77961e642d051130dea14b6/202610_TILT130%20Tiltaksdeltakere%20paa%20opplaering.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/4d810fe6-6d92-4e8d-b205-40dd3d9b702b:21db6062c2708297aa7a54aff314937e26e4ea18/202610_TILT130%20Tiltaksdeltakere%20paa%20opplaering.%20Demografi.%20Tidsserie%20maaned.pdf)
-- [Tiltaksdeltakere på oppfølging. Demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/e72f8088-835e-4289-978d-f1edacad3918:fc0f74061cede76d5d748f504c014c4ff5369b27/202610_TILT140%20Tiltaksdeltakere%20paa%20oppfolging.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/fb26f6ac-9216-43f5-8a5c-07b3ccba68fa:c44d39dedf72b8890d7421d64005de186a93c20c/202610_TILT140%20Tiltaksdeltakere%20paa%20oppfolging.%20Demografi.%20Tidsserie%20maaned.pdf)
-- [Tiltaksdeltakere på avklaring. Demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/5f841100-c361-48f1-8ec2-20c4a497ea46:d1c69e95b9ffb8bfb9c54dc65150106f3d61ac91/202610_TILT150%20Tiltaksdeltakere%20paa%20avklaring.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/5f23df6d-8ffb-411d-bdf8-587a87524fe5:c37d5dafb5ab9adf8e8a1c2879e8dcbccb8d6ffb/202610_TILT150%20Tiltaksdeltakere%20paa%20avklaring.%20Demografi.%20Tidsserie%20maaned.pdf)
-- [Tiltaksdeltakere på arbeidsrettet rehabilitering. Demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/b83e4921-5a06-4dc6-a689-859235d2ca0e:1036d0974466d3855bc459ad428c2bb98d1bbc86/202610_TILT160%20Tiltaksdeltakere%20paa%20arbeidsrettet%20rehabilitering.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/223f951f-64c4-43e5-a024-c6f7f374cb90:e75eccf51abb38869a20d548216fbdfbf6effd46/202610_TILT160%20Tiltaksdeltakere%20paa%20arbeidsrettet%20rehabilitering.%20Demografi.%20Tidsserie%20maaned.pdf)
-- [Tiltaksdeltakere på tilrettelagt arbeid. Demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/456a72b0-5e4c-4a54-b26d-53c672b5b67c:0f5a556492b49858de52c334b9445aaae889f319/202610_TILT170%20Tiltaksdeltakere%20paa%20tilrettelagt%20arbeid.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/d47c5664-347d-4f33-8e40-3802c818b765:9a312c6aa9174219dfc26f1f130ef2f4fa2fcddc/202610_TILT170%20Tiltaksdeltakere%20paa%20tilrettelagt%20arbeid.%20Demografi.%20Tidsserie%20maaned.pdf)
-- [Tiltaksdeltakere på jobbskaping, egenetablering og tilrettelegging. Demografi. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/31b3406e-dc4b-4869-a5a2-bd4e80700215:3616fc511ac22f3c611079a123751da73d604a1d/202610_TILT180%20Tiltaksdeltakere%20paa%20jobbskaping%20og%20egenetablering%20og%20tilrettelegging.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/2d335d86-1771-49ed-930a-c65dfdf8fae8:6d72d3c340c02c5946c8193f2cf901deb319a2ca/202610_TILT180%20Tiltaksdeltakere%20paa%20jobbskaping%20og%20egenetablering%20og%20tilrettelegging.%20Demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere. Hovedgruppe og demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/595111a7-2a98-41bc-96b6-e6e499a5d565:cd8920c0a27150954126ea8005853265e5236371/202611_TILT100%20Tiltaksdeltakere.%20Hovedgruppe%20og%20demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/1e7e055d-23f3-436c-ac31-1affb1fd078a:37d7b264e27ff5465f0548740667875d91555326/202611_TILT100%20Tiltaksdeltakere.%20Hovedgruppe%20og%20demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere på lønnstilskudd. Demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/75698f2c-35f2-46ad-abcf-13cd9a9a65af:d0de5a2526553cdcba67d1ea398e2d19e8ed9538/202611_TILT110%20Tiltaksdeltakere%20paa%20lonnstilskudd.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/c27064fd-d8c3-41b3-82f1-701fcb0c2129:f3463c83ebafb490aa8a707eca5607cf18e6a8e8/202611_TILT110%20Tiltaksdeltakere%20paa%20lonnstilskudd.%20Demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere på arbeidspraksis. Demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/5d33dd47-572f-42f7-a931-64e95e0b916a:9ee5e1ec4b75dbed4f0298a067dd97b5260c1084/202611_TILT120%20Tiltaksdeltakere%20paa%20arbeidspraksis.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/3545676e-5679-4ad6-874a-d8d0565b000a:ae7f785017883dc897280db70dd8c487a08d66f8/202611_TILT120%20Tiltaksdeltakere%20paa%20arbeidspraksis.%20Demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere på opplæring. Demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/b2a6bd1d-3158-407a-a766-e3f5f99fdac5:c18ad964420897c7e9039022db7e63924a749bc9/202611_TILT130%20Tiltaksdeltakere%20paa%20opplaering.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/f2219e3d-813d-4082-9b97-fef82004d9d7:8b2a56d30e563908e0aa688c995633bb9cbe5d2e/202611_TILT130%20Tiltaksdeltakere%20paa%20opplaering.%20Demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere på oppfølging. Demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/00fd44f2-e4a7-463c-bd48-21bae241c630:d2f64b4e859149d57cd2a04d6812427685381ad1/202611_TILT140%20Tiltaksdeltakere%20paa%20oppfolging.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/a14e161d-7d6e-4c0a-9cde-7969a4f0354b:6a3e6f78ae8cfd45849b1cc00919ca0bc4e3ed47/202611_TILT140%20Tiltaksdeltakere%20paa%20oppfolging.%20Demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere på avklaring. Demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/eac8bdcf-d939-446d-aa8b-ed3061d83af3:3ea14451f21695fa43e3df2e7ce5325d2c5dbc0a/202611_TILT150%20Tiltaksdeltakere%20paa%20avklaring.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/57ca20b0-c0f6-4925-8625-5150aac293cd:f0f293b13676eac897d1c0ccf1259bf4a957fdb1/202611_TILT150%20Tiltaksdeltakere%20paa%20avklaring.%20Demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere på arbeidsrettet rehabilitering. Demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/4e1dfa06-4674-4a9d-9bde-8fff442e1ea6:1c94a98d61f79220082a008f6938c9f024e9c9c9/202611_TILT170%20Tiltaksdeltakere%20paa%20tilrettelagt%20arbeid.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/220d521e-c598-4577-9fdc-2a993f646f1a:e80938886dab4e429d75459d3755895208f4b272/202611_TILT160%20Tiltaksdeltakere%20paa%20arbeidsrettet%20rehabilitering.%20Demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere på tilrettelagt arbeid. Demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/4e1dfa06-4674-4a9d-9bde-8fff442e1ea6:1c94a98d61f79220082a008f6938c9f024e9c9c9/202611_TILT170%20Tiltaksdeltakere%20paa%20tilrettelagt%20arbeid.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/d172f5c6-16e3-4a63-9e89-28adc23fe8b8:cfdbba37731d2842620e69d3a5e6205d77256764/202611_TILT170%20Tiltaksdeltakere%20paa%20tilrettelagt%20arbeid.%20Demografi.%20Tidsserie%20maaned.pdf)
+- [Tiltaksdeltakere på jobbskaping, egenetablering og tilrettelegging. Demografi. November 2026 (xls)](https://www.nav.no/_/attachment/download/b482391a-d691-475d-b3f7-4bd37d3c48ea:0b8bbbb5c5e56e4fd7bdb5057ef6816819211d3f/202611_TILT180%20Tiltaksdeltakere%20paa%20jobbskaping%20og%20egenetablering%20og%20tilrettelegging.%20Demografi.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/280f63b7-bf5f-4b5b-b5f8-5aa8ec064a43:551672f2a8a2793c1c6c290f0c9c51ad8f98606a/202611_TILT180%20Tiltaksdeltakere%20paa%20jobbskaping%20og%20egenetablering%20og%20tilrettelegging.%20Demografi.%20Tidsserie%20maaned.pdf)
 
 Årsgjennomsnitt, arbeidssøkere på tiltak. Antall
 
@@ -84,3 +84,4 @@ Mer informasjon om tidligere justeringer i arbeidsmarkedsstatistikken finnes und
 
 - **2026-10-09** Første gang hentet
 - **2026-11-14** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

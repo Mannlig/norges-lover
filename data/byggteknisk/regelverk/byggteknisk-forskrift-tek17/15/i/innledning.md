@@ -1,4 +1,4 @@
-<!-- innholds-hash: 08db03ea3a003ed40588232585f43d3ce4512a49129b5b31085b2f0ec3cbe7be -->
+<!-- innholds-hash: d92a5b0589e7c73802120e29522dc28fe50af32908e468b16d6257b7b674847d -->
 
 # Innledning til kapittel 15 Installasjoner og anlegg
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/i/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T18:50:04Z
+- **Sist oppdatert i arkivet:** 2026-12-06T21:42:01Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/i/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/i/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/i/innledning/#autoprint)
 - [Skriv ut I Varme- og kjøleinstallasjon](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/i/innledning?subtype=chapter&print=true&/#autoprint)
@@ -236,3 +236,4 @@ Kravene i kapitlet gjelder alle type byggverk med mindre annet er angitt.
 
 - **2026-05-16** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

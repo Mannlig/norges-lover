@@ -1,19 +1,19 @@
-<!-- innholds-hash: 57250852ff68e386021db7529fca6d1b394ccb74dec4b9112aab258a92c98d02 -->
+<!-- innholds-hash: 407e32adfecb993710dab6070c0e5d91a52b47911ef30e1d704d380bace13510 -->
 
 # Stønader til arbeidssøkere - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-- **Sist oppdatert i arkivet:** 2026-11-14T17:59:23Z
+- **Sist oppdatert i arkivet:** 2026-12-06T23:27:49Z
 
 ## Innhold
 
-Publisert 01.12.2019 | Oppdatert 05.11.2026
+Publisert 01.12.2019 | Oppdatert 03.12.2026
 
 ## Stønader til arbeidssøkere
 
-Statistikk per oktober 2026
+Statistikk per november 2026
 
 #### Om publiseringen
 
@@ -25,7 +25,8 @@ På SSB sine hjemmesider finner du informasjon om [hvorfor Nav og SSB har ulike 
 
 Søknad om dagpenger – Måned
 
-- [Søknader om dagpenger måned tidsserie (xls)](https://www.nav.no/_/attachment/download/2130a628-282d-41ac-be2c-87e3e0f2f143:ffcf4b50a1cd1cd0bd45a8daefd1910c1f96821a/202610_Soknader%20om%20dagpenger%20Maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/67ab11d1-7f44-4e83-9700-7c64e25593a9:935f117e09abc2a75a0dd65dae45a101b446af6b/202610_Soknader%20om%20dagpenger%20Maaned.pdf) (Oktober 2026)
+- [Søknader om dagpenger måned tidsserie (xls)](https://www.nav.no/_/attachment/download/0b083148-b068-4c66-8cfd-bf1f4d087c02:a65ae8336cf019aa7a53567f7cd81cd009f46489/202611_Soknader%20om%20dagpenger%20Maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/124831a9-d001-40ac-bbf5-e47cd7f67786:431346277ca493cb81fae19f338cbab45306fbe8/202611_Soknader%20om%20dagpenger%20Maaned.pdf) (November 2026)
+- [Søknader om dagpenger - næring. November 2026 (xls)](https://www.nav.no/_/attachment/download/01a38884-8484-469a-9cc4-2b3b7a035614:5c8b8fa8a5bccf00d1d61b3a926727bd26543d6e/202611_Soknader%20om%20dagpenger.%20Naering.%20En%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/5be7730a-93ea-48f2-9250-505a79a3a497:00fbda504785a97acc711a1fafe88ebbe00f7085/202611_Soknader%20om%20dagpenger.%20Naering.%20En%20maaned.pdf)
 - [Søknader om dagpenger - næring. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/09b3eb08-88f0-4984-88c4-179884d9855f:b5a2c24e733ac494ddef70f8c45220389a6129dd/202610_Soknader%20om%20dagpenger.%20Naering.%20En%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/ff92da8d-739e-4a56-b351-71e5c8b1da7d:79c40b29de6050683375f66a7ebdb77d49bf3dab/202610_Soknader%20om%20dagpenger.%20Naering.%20En%20maaned.pdf)
 - [Søknader om dagpenger - næring. September 2026 (xls)](https://www.nav.no/_/attachment/download/f6b16518-b6f1-42b8-b8c5-e1091500164d:61c10c6f6a09378619aeab8e11ba626aa7581e20/202609_Soknader%20om%20dagpenger.%20Naering.%20En%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/10098a18-6014-4fe9-be4e-e24f402fc66c:46e3a451e7489e444b7946d60210d740b5c6f92c/202609_Soknader%20om%20dagpenger.%20Naering.%20En%20maaned.pdf)
 - [Søknader om dagpenger - næring. August 2026 (xls)](https://www.nav.no/_/attachment/download/d8c6bb16-24ad-4393-a7cb-9cf7a43ef23f:e286c556e5d95862c71a310c8d2265cf48ae388d/202608_Soknader%20om%20dagpenger.%20Naering.%20En%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/04aede4a-3983-4d2a-b989-c96a65f3ad76:63ef3fae972a049f999c830077cb2647602705d2/202608_Soknader%20om%20dagpenger.%20Naering.%20En%20maaned.pdf)
@@ -39,13 +40,13 @@ Søknad om dagpenger – Måned
 
 Mottakere av dagpenger og tiltakspenger - Måned
 
-- [Mottakere av dagpenger og tiltakspenger. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/5f0339c9-e05c-42d6-9250-869bd84616e0:3b6928dd66edf8e3e385c6e9b977887ee5959490/202610_ARBS050%20Mottakere%20av%20dagpenger,%20tiltakspenger.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/bc9af82b-cf73-45c4-ba14-177ae5dad35b:0ca38a9651efc88b32cbbf8539938afa853610dd/202610_ARBS050%20Mottakere%20av%20dagpenger,%20tiltakspenger.%20Tidsserie,%20maaned.pdf)
-- [Mottakere av dagpenger. Kjønn og alder. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/0bc05426-5174-4328-9090-1108cb25f1ee:c4cb6ef3b31b537975b5911228d34bf869915ba8/202610_ARBS051%20Mottakere%20av%20dagpenger.%20Kjonn%20og%20alder.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/21ed030a-c570-4db8-a941-354e4651a1c0:3cb4100ee665a82679720c6741bb0fe43f368b43/202610_ARBS051%20Mottakere%20av%20dagpenger.%20Kjonn%20og%20alder.%20Tidsserie,%20maaned.pdf)
-- [Mottakere av dagpenger. Fylke og kommune. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/9c0d40a7-02ec-4ecd-8fa7-ece1ecbd994f:37f4599170aa44e0ad47f1b066bd7847605a5f79/202610_ARBS052%20Mottakere%20av%20dagpenger.%20Fylke%20og%20kommune.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/7d3e8bfa-3bec-47ba-a0b0-395bf333faa4:cfd4f54eb711186c02df508ea15458ee97e43809/202610_ARBS052%20Mottakere%20av%20dagpenger.%20Fylke%20og%20kommune.%20Tidsserie,%20maaned.pdf)
-- [Mottakere av dagpenger. Yrke. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/373179a9-4e0c-4b9a-bf0f-82ac53f82739:518e096151cfc6809f812b4c8e8cf062ea2b8d7f/202610_ARBS053%20Mottakere%20av%20dagpenger.%20Yrke.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/a2b43e64-5ae3-4032-955e-e4e00d3b9ab7:d25d77393bb12d597f4e84c339c19542f73038ac/202610_ARBS053%20Mottakere%20av%20dagpenger.%20Yrke.%20Tidsserie,%20maaned.pdf)
+- [Mottakere av dagpenger og tiltakspenger. November 2026 (xls)](https://www.nav.no/_/attachment/download/9cc16bb4-d5c3-49d0-979a-6c8ef35bc000:4bc72ecbe29fdfc0c19493a7431938f5c6940256/202611_ARBS050%20Mottakere%20av%20dagpenger,%20tiltakspenger.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/b01c5087-d7e6-4e44-b81b-ad19fefca6b6:d25b413e53f4251e122b30ab3d76724dd9357cd5/202611_ARBS050%20Mottakere%20av%20dagpenger,%20tiltakspenger.%20Tidsserie,%20maaned.pdf)
+- [Mottakere av dagpenger. Kjønn og alder. November 2026 (xls)](https://www.nav.no/_/attachment/download/6c6501cf-aa62-45db-bf4e-205f22d860bd:d895dc80b674b38b81868c3e843694e88564a2e6/202611_ARBS051%20Mottakere%20av%20dagpenger.%20Kjonn%20og%20alder.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/aeb01335-0147-43a7-924c-18e5f22fc8b2:7d987bfaf7a19b7d7c59144a7bcbc3021d00dcf7/202611_ARBS051%20Mottakere%20av%20dagpenger.%20Kjonn%20og%20alder.%20Tidsserie,%20maaned.pdf)
+- [Mottakere av dagpenger. Fylke og kommune. November 2026 (xls)](https://www.nav.no/_/attachment/download/7390476d-02a5-4548-af92-d6b6a2186a25:784d1192bbeaf41e812654a88626a23047263e01/202611_ARBS052%20Mottakere%20av%20dagpenger.%20Fylke%20og%20kommune.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/af2efec7-fec1-4ce5-8c93-7b11028da3ec:aed2afb90b9b2ce8240c7c07b293bee0dd906faf/202611_ARBS052%20Mottakere%20av%20dagpenger.%20Fylke%20og%20kommune.%20Tidsserie,%20maaned.pdf)
+- [Mottakere av dagpenger. Yrke. November 2026 (xls)](https://www.nav.no/_/attachment/download/17c96aff-d0c6-4b20-9c27-07f66d5c5c79:f732b7a7fb21a8a09b015229aade814490e5209a/202611_ARBS053%20Mottakere%20av%20dagpenger.%20Yrke.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/3ff44030-e534-4a8e-90ff-d98d4f2cfcb4:41c244f1ca30b61f8b238816a63fee9acf04387a/202611_ARBS053%20Mottakere%20av%20dagpenger.%20Yrke.%20Tidsserie,%20maaned.pdf)
 - [Mottakere av tilleggsstønader for arbeidssøkere. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/92b5b936-7c83-4822-bc89-5a4bd995d73c:137ff7c8f81aebb22b0f344d7ffc91603b9655e1/202610_ARBS057%20Mottakere%20av%20tilleggsstonader%20for%20arbeidssokere.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/d63c1ee4-8242-42c6-b19a-4a4f618ea443:74a7ad3f574d47fb1c8b2aac7260f23c389ab434/202610_ARBS057%20Mottakere%20av%20tilleggsstonader%20for%20arbeidssokere.%20Tidsserie,%20maaned.pdf)
-- [Mottakere av dagpenger. Varighet. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/4a0d38a5-11f4-4fb3-9487-f5dd019ae971:884bbdc9bff959d248d8f34434090a18c95be23a/202610_ARBS058%20Mottakere%20av%20dagpenger.%20Varighet.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/b95d7d98-a6a9-42d7-b6f0-11ba6d528926:d8bb3e86c6e856ee08ab34727c6c8c561d9c7eb9/202610_ARBS058%20Mottakere%20av%20dagpenger.%20Varighet.%20Tidsserie,%20maaned.pdf)
-- [Mottakere av dagpenger med godkjent utdanning. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/6f80d09d-59f4-4300-9b9e-f130b3d60ba6:2a29ac3e28cd6880ce89815b92da1345ba9fb530/202610_A365%20Dagpengemottakere%20med%20godkjent%20utdanning.%20Maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/40d858d6-cb5c-4d7a-aec5-b2f951481eef:1194e788a25e46deb868c6b07acac8fe64d1c68a/202610_A365%20Dagpengemottakere%20med%20godkjent%20utdanning.%20Maaned.pdf)
+- [Mottakere av dagpenger. Varighet. November 2026 (xls)](https://www.nav.no/_/attachment/download/c95a71a3-6772-48a2-bd43-3e0667f92d4b:3d6042964f31f206a1bdd68575ef029b9745ae96/202611_ARBS058%20Mottakere%20av%20dagpenger.%20Varighet.%20Tidsserie,%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/5ce9643c-4b4c-43b3-aa9f-b141558696db:f302682ab111860e89ebec59767fddf3dc7fe3a8/202611_ARBS058%20Mottakere%20av%20dagpenger.%20Varighet.%20Tidsserie,%20maaned.pdf)
+- [Mottakere av dagpenger med godkjent utdanning. November 2026 (xls)](https://www.nav.no/_/attachment/download/44a17b1c-4384-455e-a48e-c91ecaa8ec24:772acc0a0092c587edee8dcd63aad0babbd90ccd/202611_A365%20Dagpengemottakere%20med%20godkjent%20utdanning.%20Maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/5486c1c1-ed00-4eb2-9425-9fc74d6bab17:6c4671134efc1de32ad2668d6fa439f08041eba8/202611_A365%20Dagpengemottakere%20med%20godkjent%20utdanning.%20Maaned.pdf)
 
 Mottakere av dagpenger - År
 
@@ -67,3 +68,4 @@ Mottakere av dagpenger - År
 
 - **2026-10-09** Første gang hentet
 - **2026-11-14** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

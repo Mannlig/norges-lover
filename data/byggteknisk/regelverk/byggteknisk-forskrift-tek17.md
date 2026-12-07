@@ -1,4 +1,4 @@
-<!-- innholds-hash: f0e409564387de3f49bfecdbffd6582a6db80f58d327dc5ffd40dec16f8d0470 -->
+<!-- innholds-hash: 800b9b9f94c076c13f6ce49a38d11d6cd929613392d35a0a44506e85fefd21a5 -->
 
 # Byggteknisk forskrift (TEK17) med veiledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T17:59:24Z
+- **Sist oppdatert i arkivet:** 2026-12-06T20:37:32Z
 
 ## Innhold
 
@@ -190,9 +190,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/#autoprint)
 - [Skriv ut hele forskriften med veiledning](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17?subtype=root&print=true&/#autoprint)
@@ -212,3 +212,4 @@ Veiledning om tekniske krav til byggverk Forskrift om tekniske krav til byggverk
 
 - **2026-05-15** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

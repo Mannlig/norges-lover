@@ -1,4 +1,4 @@
-<!-- innholds-hash: b1674dfe8cd9b09b3c7ad983473c3d6a01c3d3e0e111ea2fae2fc019f6b76d24 -->
+<!-- innholds-hash: f373e85f330a22c1ccc4d0df0baa3097ca6fb61c4e4e8bb4791360ed05a5a834 -->
 
 # Innledning til kapittel 11 Sikkerhet ved brann
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/i/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T18:07:11Z
+- **Sist oppdatert i arkivet:** 2026-12-06T20:47:21Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/i/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/i/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/i/innledning/#autoprint)
 - [Skriv ut I Generelle krav til sikkerhet ved brann](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/i/innledning?subtype=chapter&print=true&/#autoprint)
@@ -526,3 +526,4 @@ Med kledning menes en byggevare som benyttes innvendig eller utvendig på en veg
 
 - **2026-05-16** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

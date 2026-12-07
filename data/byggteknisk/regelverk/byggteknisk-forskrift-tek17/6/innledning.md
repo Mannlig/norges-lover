@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1b85e00d81e2f9f10cfb5df8f696423c85741b53b5b62f2578aef10bc926c2ba -->
+<!-- innholds-hash: 27266f0b25c943ab5e1d0a9fffb8cd33e0e0cd646c5d210411bc9145adb06d47 -->
 
 # Innledning til kapittel 6 Beregnings- og måleregler
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/6/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T19:23:39Z
+- **Sist oppdatert i arkivet:** 2026-12-06T22:24:30Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/6/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/6/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/6/innledning/#autoprint)
 - [Skriv ut Kapittel 6 Beregnings- og måleregler](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/6/innledning?subtype=chapter&print=true&/#autoprint)
@@ -218,3 +218,4 @@ Dette kapitlet handler om etasjetall, høyder og avstander.
 
 - **2026-05-17** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

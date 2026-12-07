@@ -1,4 +1,4 @@
-<!-- innholds-hash: dffcdf7b53ae9aa1ec61ad0370b1e91a33d3605dd0eea27939635d29266a07e5 -->
+<!-- innholds-hash: 60bd11f1732463745717aef296671c6f8608e7aa1d8ea96674f64f1ad473074c -->
 
 # Innledning til kapittel 7 Sikkerhet mot naturpåkjenninger
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T19:27:11Z
+- **Sist oppdatert i arkivet:** 2026-12-06T22:28:55Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/innledning/#autoprint)
 - [Skriv ut Kapittel 7 Sikkerhet mot naturpåkjenninger](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/innledning?subtype=chapter&print=true&/#autoprint)
@@ -220,3 +220,4 @@ Klimaendringene kan føre til hyppigere hendelser av flom og skred, og at de bli
 
 - **2026-05-17** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

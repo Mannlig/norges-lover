@@ -1,19 +1,19 @@
-<!-- innholds-hash: 532001fa7268492dc740708d31e03665194a853fb05e3ae73d97437fdc83e008 -->
+<!-- innholds-hash: cae74d340ffd0e89b3c920859d95e3665e12abbf20756f68255d209ffea77e8c -->
 
 # Ledige stillinger - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/ledige-stillinger
-- **Sist oppdatert i arkivet:** 2026-11-14T12:38:58Z
+- **Sist oppdatert i arkivet:** 2026-12-06T23:25:01Z
 
 ## Innhold
 
-Publisert 01.12.2019 | Oppdatert 05.11.2026
+Publisert 01.12.2019 | Oppdatert 03.12.2026
 
 ## Ledige stillinger
 
-Statistikk per oktober 2026
+Statistikk per november 2026
 
 #### Om publiseringen
 
@@ -25,9 +25,9 @@ Tabeller
 
 Månedsserier. Tilgang ledige stillinger. Antall, per virkedag og endring per virkedag fra i fjor.
 
-- [Tilgang ledige stillinger. Kilde. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/3876c6f4-30be-4bd3-aec1-0dcb3c8c5285:74d0eb0512f5647f7e85d8f08ea0fe417a06b9b5/202610_STIL020%20Tilgang%20ledige%20stillinger.%20Kilde.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/973c05d2-01a8-4472-8f0e-4faec4868619:6c9cdc26e4abf728bfbec625337637ad40a91d97/202610_STIL020%20Tilgang%20ledige%20stillinger.%20Kilde.%20Tidsserie%20maaned.pdf)
-- [Tilgang ledige stillinger. Fylke. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/2fc4e004-d3dc-4998-b262-6cd926c61906:2d36aab39ef2b9a6cae0b1738e7354d178809561/202610_STIL030%20Tilgang%20ledige%20stillinger.%20Fylke.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/0106888f-f576-48c2-9c49-045ea96356b4:abbe1080b5b29f987e25725c64ea980e69e9dde6/202610_STIL030%20Tilgang%20ledige%20stillinger.%20Fylke.%20Tidsserie%20maaned.pdf)
-- [Tilgang ledige stillinger. Yrke. Oktober 2026 (xls)](https://www.nav.no/_/attachment/download/d5925da6-3861-4831-9db1-fae9aa4d202b:d48784efe0eb5254a4fb5dedc7a2d4b9c448c69d/202610_STIL040%20Tilgang%20ledige%20stillinger.%20Yrke.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/2fed449f-3645-42f1-9c75-13004c66430e:3c4142a6608fa3c262d008dce86f287bc65d27e3/202610_STIL040%20Tilgang%20ledige%20stillinger.%20Yrke.%20Tidsserie%20maaned.pdf)
+- [Tilgang ledige stillinger. Kilde. November 2026 (xls)](https://www.nav.no/_/attachment/download/bb26c792-69bc-4a00-8241-046c6770c7f1:53c158574b33a146f7fa02855f43339a0f0ff672/202611_STIL020%20Tilgang%20ledige%20stillinger.%20Kilde.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/8449090c-d1aa-44bf-a3a4-5b96b3d55a60:9e76e3c1a414315a858014af03a7ba1205a6ba86/202611_STIL020%20Tilgang%20ledige%20stillinger.%20Kilde.%20Tidsserie%20maaned.pdf)
+- [Tilgang ledige stillinger. Fylke. November 2026 (xls)](https://www.nav.no/_/attachment/download/4cb5fe2b-9da5-4b38-9177-831b2a52a010:b13523a82a043238e3d78a66ec0e732418e49052/202611_STIL030%20Tilgang%20ledige%20stillinger.%20Fylke.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/77efd6ca-3856-4aef-8dc5-39d07730af9d:df236aedb952601e46c09c07e816a270dee3d0c7/202611_STIL030%20Tilgang%20ledige%20stillinger.%20Fylke.%20Tidsserie%20maaned.pdf)
+- [Tilgang ledige stillinger. Yrke. November 2026 (xls)](https://www.nav.no/_/attachment/download/b088ad65-2aa6-4699-9eaa-72556691e106:d389e0a11de84c4e8a844d071e278f53b7a8a2a4/202611_STIL040%20Tilgang%20ledige%20stillinger.%20Yrke.%20Tidsserie%20maaned.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/cc72a139-1479-47f0-ad23-585b3140500a:2e01c47f63f3620003eb3c4dd10dddccb9fd4748/202611_STIL040%20Tilgang%20ledige%20stillinger.%20Yrke.%20Tidsserie%20maaned.pdf)
 
 Årsgjennomsnitt og sum i løpet av året.
 
@@ -43,3 +43,4 @@ Månedsserier. Tilgang ledige stillinger. Antall, per virkedag og endring per vi
 
 - **2026-10-09** Første gang hentet
 - **2026-11-14** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

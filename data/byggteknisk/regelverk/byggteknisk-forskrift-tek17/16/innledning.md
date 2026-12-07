@@ -1,4 +1,4 @@
-<!-- innholds-hash: 75942c316dd0093764e3dd86c06710981f9766958ccb51bd9291a99f4cccc6c1 -->
+<!-- innholds-hash: 0085d2c7c32158fe8f9cc41c1a98db570b4e219066c927d1e0b58e140145f6f2 -->
 
 # Innledning til kapittel 16 Sikkerhetskontroll av heis
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/16/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-21T03:18:09Z
+- **Sist oppdatert i arkivet:** 2026-12-06T21:59:43Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/16/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/16/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/16/innledning/#autoprint)
 - [Skriv ut Kapittel 16 Sikkerhetskontroll av heis](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/16/innledning?subtype=chapter&print=true&/#autoprint)
@@ -221,3 +221,4 @@ Heiser og løfteinnretninger er både produkter og byggtekniske installasjoner o
 - **2026-05-16** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: bf8283b0ebd4f22e0f5e80bc2045db6fb60547a4b899349b2bfa62c1bc504326 -->
+<!-- innholds-hash: 019079a87280c2362574a4967d0e7da5fcee578c9f643c3c8b8167b9627093e1 -->
 
 # Innledning til kapittel 4 Dokumentasjon for forvaltning, drift og vedlikehold (FDV)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/4/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T19:12:17Z
+- **Sist oppdatert i arkivet:** 2026-12-06T22:10:21Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/4/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/4/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/4/innledning/#autoprint)
 - [Skriv ut Kapittel 4 Dokumentasjon for forvaltning, drift og vedlikehold (FDV)](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/4/innledning?subtype=chapter&print=true&/#autoprint)
@@ -214,3 +214,4 @@ Dette kapitlet omfatter bestemmelser om dokumentasjon som grunnlag for forvaltni
 
 - **2026-05-17** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)

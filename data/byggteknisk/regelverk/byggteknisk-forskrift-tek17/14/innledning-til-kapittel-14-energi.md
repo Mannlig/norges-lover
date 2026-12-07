@@ -1,4 +1,4 @@
-<!-- innholds-hash: 36fe692400b4473b3b54bc810e0bb69b295bba2667468ce7dea7c22a58448ddb -->
+<!-- innholds-hash: 9f5ce6c92cdb8fc2ee6d034155fc4d7a8a244f8b9036ec06b3ad6d87ce55f02f -->
 
 # Innledning til kapittel 14 Energi
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/14/innledning-til-kapittel-14-energi/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-13T18:46:38Z
+- **Sist oppdatert i arkivet:** 2026-12-06T21:37:36Z
 
 ## Innhold
 
@@ -191,9 +191,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/14/innledning-til-kapittel-14-energi/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/14/innledning-til-kapittel-14-energi/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/14/innledning-til-kapittel-14-energi/#autoprint)
 - [Skriv ut Kapittel 14 Energi](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/14/innledning-til-kapittel-14-energi?subtype=chapter&print=true&/#autoprint)
@@ -214,3 +214,4 @@ Kapitlet gjelder alle bygninger med mindre annet er angitt.
 
 - **2026-05-16** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-06** Innhold endret (se git-historikk for diff)
