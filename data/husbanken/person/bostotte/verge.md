@@ -1,4 +1,4 @@
-<!-- innholds-hash: b13085077f7f83b4589da27ddccec11ff8bc0a66232bed38de2b81d2e3f35f57 -->
+<!-- innholds-hash: 21e4e9b93e23f8ef3c38ee866b528dcd0fb88b069adabc07f1324a254ca89736 -->
 
 # Er du verge eller fullmektig?
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/verge/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T03:00:35Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:42:55Z
 
 ## Innhold
 
@@ -24,7 +24,7 @@ Viktig å vite for deg som er verge eller fullmektig:
 
 Du kan lese mer om ulike fullmakter under:
 
-Sist oppdatert: 05.06.2024
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/verge/) av norges-lover-bot.*
@@ -32,3 +32,4 @@ Sist oppdatert: 05.06.2024
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-07** Innhold endret (se git-historikk for diff)

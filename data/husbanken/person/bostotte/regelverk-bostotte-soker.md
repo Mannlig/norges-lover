@@ -1,4 +1,4 @@
-<!-- innholds-hash: 282576dcca05b167badb375679c5af0ee5923555cc247314dca9d790c7f57d01 -->
+<!-- innholds-hash: def58cf8e0a9ff5a24bed4f5092f323594e30137a0a79ba302e9e1feec36fd74 -->
 
 # Regelverk bostøtte
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/regelverk-bostotte-soker/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T02:59:10Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:41:27Z
 
 ## Innhold
 
@@ -36,7 +36,7 @@ Her finner du oversikter og lover og forskrifter om bostøtte, samt lenker til a
 
 [Informasjon for ukrainske flyktninger](https://www.husbanken.no/person/bostotte/info-flere-sprak/)
 
-Sist oppdatert: 10.06.2022
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/regelverk-bostotte-soker/) av norges-lover-bot.*
@@ -44,3 +44,4 @@ Sist oppdatert: 10.06.2022
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-07** Innhold endret (se git-historikk for diff)

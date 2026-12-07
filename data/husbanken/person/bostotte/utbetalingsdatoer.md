@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4b7415ab4ead2d648730187701da0ff3b55b086d232dbf8471383fa2abf38d2b -->
+<!-- innholds-hash: 8ac1923442e2042fa03855b45c5aec2b0cd045f9836aaafa260a1d66d9517ddc -->
 
 # Datoer for utbetaling av bostøtte
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/utbetalingsdatoer/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T03:00:06Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:42:27Z
 
 ## Innhold
 
@@ -34,7 +34,7 @@ Bostøtten blir utbetalt måneden etter at du søker. Utbetalingsdatoen er den d
 
 ### Utbetalingsformer
 
-Sist oppdatert: 05.01.2026
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/utbetalingsdatoer/) av norges-lover-bot.*
@@ -42,3 +42,4 @@ Sist oppdatert: 05.01.2026
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-07** Innhold endret (se git-historikk for diff)

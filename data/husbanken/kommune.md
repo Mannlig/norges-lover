@@ -1,4 +1,4 @@
-<!-- innholds-hash: 79ef687d7a7ca79589a77cdfda35f6f3507e5c3d3cdc44ee77f071d91d519f79 -->
+<!-- innholds-hash: be5fff6691defdea10e85713d9a3c41ccd89eec797321643e84518c18938d61f -->
 
 # Forside for kommuner
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kommune/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-29T14:35:42Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:29:43Z
 
 ## Innhold
 
@@ -23,13 +23,19 @@
 - [Boligsosialloven](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/)
 - [Logg inn](https://www.husbanken.no/kommune/logg-inn/)
 
-### Tilskudd til aldersvennlig oppgradering av bolig
-
-Innbyggere kan søke om tilskudd fra Husbanken for å gjøre boligen sin egnet for alderdommen. Her finner du som ansatt i kommunen informasjon du kan bruke i veiledning:
-
-[Se informasjonsside for innbygger](https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/) [Last ned brosjyre (PDF)](https://nedlasting.husbanken.no/Filer/8e18.pdf)
-
 ### Våre tjenester for kommunene
+
+[Boligsosialt arbeid](https://www.husbanken.no/boligsosialt-arbeid/)
+
+Lær om metoder og virkemidler og se eksempler på boligsosialt arbeid i kommunene.
+
+[Kobo: System for boligsosialt arbeid](https://www.husbanken.no/kobo/)
+
+Nytt digitalt system for å søke om, tildele og administrere kommunale utleieboliger.
+
+[Lån og tilskudd for kommuner](https://www.husbanken.no/kommune/lan-og-tilskudd/)
+
+Til finansiering av utleieboliger, sykehjem, omsorgsboliger, energi- og boligtiltak.
 
 [Bostøtte for saksbehandler](https://www.husbanken.no/kommune/bostotte/)
 
@@ -39,21 +45,19 @@ Informasjon, veiledning og opplæring til saksbehandling av bostøtte.
 
 Informasjon, veiledning og opplæring til behandling av søknader om startlån og kommunale tilskudd.
 
-[Lån og tilskudd for kommuner](https://www.husbanken.no/kommune/lan-og-tilskudd/)
+### Veileder for boligsosialloven
 
-Til finansiering av utleieboliger, sykehjem, omsorgsboliger, energi- og boligtiltak.
+Boligsosialloven stiller krav til hvordan kommunene skal planlegge og organisere det boligsosiale arbeidet, og hviken bistand de skal gi vanskeligstilte på boligmarkedet.
 
-[Boligsosialt arbeid](https://www.husbanken.no/boligsosialt-arbeid/)
+I veilederen finner du utdypende informasjon om kravene I loven, veiledning og svar på ofte stilte spørsmål.
 
-Lær om metoder og virkemidler og se eksempler på boligsosialt arbeid i kommunene.
+[Les mer om loven](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/)[Gå til veilederen](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/veileder/)
 
-[Søknad om startlånmidler](https://www.husbanken.no/kommune/startlaan/)
+### Tilskudd til aldersvennlig oppgradering av bolig
 
-Søk om startlånsmidler til videre utlån.
+Innbyggere kan søke om tilskudd fra Husbanken for å gjøre boligen sin egnet for alderdommen. Her finner du som ansatt i kommunen informasjon du kan bruke i veiledning:
 
-[Kobo: System for boligsosialt arbeid](https://www.husbanken.no/kobo/)
-
-Nytt digitalt system for å søke om, tildele og administrere kommunale utleieboliger.
+[Se informasjonsside for innbygger](https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/) [Last ned brosjyre (PDF)](https://nedlasting.husbanken.no/Filer/8e18.pdf)
 
 ### Opplæring og inspirasjon
 
@@ -96,3 +100,4 @@ Lær og la deg bli inspirert av boligsosialt arbeid og boligprosjekter i andre k
 - **2026-10-30** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
 - **2026-11-29** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

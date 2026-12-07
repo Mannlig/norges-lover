@@ -2,7 +2,7 @@
 
 Arbeidsmiljø, HMS og arbeidsforhold fra Arbeidstilsynet.
 
-**Antall dokumenter:** 172
+**Antall dokumenter:** 173
 
 ## Innhold
 
@@ -36,6 +36,7 @@ Arbeidsmiljø, HMS og arbeidsforhold fra Arbeidstilsynet.
 - [Inneklima og luftkvalitet på arbeidsplassen](arbeidsmiljo/inneklima.md)
 - [Innkvartering av arbeidstakere](arbeidsmiljo/innkvartering-av-arbeidstakere.md)
 - [Ambulansestasjoner – krav til arbeidslokaler og arbeidstøy](arbeidsmiljo/krav-til-arbeidslokaler-og-arbeidstoy-i-ambulansetjenesten.md)
+- [Kunstig intelligens og arbeidsmiljø](arbeidsmiljo/kunstig-intelligens-og-arbeidsmiljo.md)
 - [Personalsaker](arbeidsmiljo/organisatorisk-arbeidsmiljo/personalsaker.md)
 - [Organisatorisk arbeidsmiljø](arbeidsmiljo/organisatorisk-arbeidsmiljo.md)
 - [Psykososialt arbeidsmiljø](arbeidsmiljo/psykososialt-arbeidsmiljo.md)

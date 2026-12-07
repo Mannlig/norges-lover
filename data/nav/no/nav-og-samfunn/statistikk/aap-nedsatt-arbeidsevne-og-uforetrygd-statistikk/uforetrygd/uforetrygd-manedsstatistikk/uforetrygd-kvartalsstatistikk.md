@@ -1,15 +1,15 @@
-<!-- innholds-hash: 7e489b3bbeeb38e1132d22427fd768c5c7ff54b2143884511bc3c8f87f2780ff -->
+<!-- innholds-hash: da4718e9a52fe0c50d9ac90b8a87796bdd85fb3db74a265fa950e4baf63ceb39 -->
 
 # Uføretrygd - Kvartalsstatistikk - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/uforetrygd/uforetrygd-manedsstatistikk/uforetrygd-kvartalsstatistikk
-- **Sist oppdatert i arkivet:** 2026-11-15T10:54:25Z
+- **Sist oppdatert i arkivet:** 2026-12-07T12:47:34Z
 
 ## Innhold
 
-Publisert 12.02.2020 | Oppdatert 10.11.2026
+Publisert 12.02.2020 | Oppdatert 20.11.2026
 
 ## Uføretrygd - Kvartalsstatistikk
 
@@ -26,7 +26,7 @@ Statistikk per 30. september 2026
 #### Mottakere av uføretrygd
 
 - [Kjønn og alder. 2017-2026](https://www.nav.no/no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/tabeller/mottakere-av-uforetrygd-etter-kjonn-og-alder.pr.30.09.2017-2026.antall)
-- [Unge uføre 18-29 år. Kjønn og alder. 2017-2026 (xlsx)](https://www.nav.no/_/attachment/download/b3fb76f8-165d-46e4-aa3d-9e500d272732:2d8a8aa59c54fc15006fde78f8492e746f4840b0/Tabell%201b_up_antall%20unge_alder_202609.xlsx)
+- [Uføre 18-29 år. Kjønn og alder. 2017-2026 (xlsx)](https://www.nav.no/_/attachment/download/b3fb76f8-165d-46e4-aa3d-9e500d272732:2d8a8aa59c54fc15006fde78f8492e746f4840b0/Tabell%201b_up_antall%20unge_alder_202609.xlsx)
 - [Fylke og kjønn. 2017-2026](https://www.nav.no/no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/tabeller/mottakere-av-uforetrygd-etter-fylke-og-kjonn.pr.30.09.2017-2026.antall)
 - [Fylke og alder. 2026](https://www.nav.no/no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/tabeller/mottakere-av-uforetrygd-etter-fylke-og-alder.pr.30.09.2026.antall)
 - [Fylke og uføregrad. 2017-2026](https://www.nav.no/no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk/tabeller/mottakere-av-uforetrygd-etter-fylke-og-uforegrad.pr.30.09.2017-2026.antall)
@@ -137,3 +137,4 @@ I den offisielle statistikken over personer med uføretrygd og som andel av befo
 
 - **2026-10-09** Første gang hentet
 - **2026-11-15** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

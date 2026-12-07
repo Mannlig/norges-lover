@@ -1,15 +1,15 @@
-<!-- innholds-hash: 916e67a29cb3c6a215efa3b3b2d85ddf1dc4aaa075e61b5749d320fd3c8f437b -->
+<!-- innholds-hash: 3cd2ec0e7b6c6392740a20644cb8b1a86ec4453402d64576dc6062a98c49a768 -->
 
 # Arkiv - Hovedtall om arbeidsmarkedet - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet/arkiv-hovedtall-om-arbeidsmarkedet_kap
-- **Sist oppdatert i arkivet:** 2026-11-15T10:56:31Z
+- **Sist oppdatert i arkivet:** 2026-12-07T12:49:40Z
 
 ## Innhold
 
-Publisert 28.05.2021 | Oppdatert 30.10.2026
+Publisert 28.05.2021 | Oppdatert 27.11.2026
 
 ## Arkiv - Hovedtall om arbeidsmarkedet
 
@@ -17,6 +17,9 @@ Hovedtall om arbeidsmarkedet offentligjøres hver måned kl 08:00 på publiserin
 
 #### 2026
 
+- [Hovedtall arbeidsmarkedet - november 2026 (xlsx)](https://www.nav.no/_/attachment/download/d799bf36-a14b-4c01-8d3f-e5b36760a6bc:20362e05e914fff52d4c0179dd5d15c6beaeb4c2/Hovedtall%20om%20arbeidsmarkedet.%20November%202026.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/7fec90df-8684-4029-bc61-182a9c6c06b3:f210362ce65e025b797a0a4ada5ee9aa6a88b9b5/Hovedtall%20om%20arbeidsmarkedet.%20November%202026.pdf)
+- [Hovedtall arbeidsmarkedet delvis ledige - november 2026 (xlsx)](https://www.nav.no/_/attachment/download/ae904a30-5b18-431f-bd99-7cf81e14755d:406b57432e656eb267c4a2588a31555a16261f96/HARB050%20Hovedtall%20om%20arbeidsmarkedet%20delvis%20ledige.%20November%202026.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/fc93d6c0-1e14-415e-b370-11f8513be137:5cabaf7d3ad696c27305e6b9c9a0c456f28123f1/HARB050%20Hovedtall%20om%20arbeidsmarkedet%20delvis%20ledige.%20November%202026.pdf)
+- [Hovedtall arbeidsmarkedet permitterte - november 2026 (xlsx)](https://www.nav.no/_/attachment/download/f4121151-6159-42eb-8b02-ca91828bd29a:964a2a5a60aa62920163fc72e976d1bdf20d145a/HARB013%20Hovedtall%20om%20arbeidsmarkedet%20permitterte.%20November%202026.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/206052e8-7f57-438e-9e0e-8fac616e3681:71395ae8231d731cf805705cdcd456e0a177ff1a/HARB013%20Hovedtall%20om%20arbeidsmarkedet%20permitterte.%20November%202026.pdf)
 - [Hovedtall arbeidsmarkedet - oktober 2026 (xls)](https://www.nav.no/_/attachment/download/d6e6b124-acce-4119-8699-c4aaea139674:34cbab0e016e186e032c8772a4fcb8c9ffb1848d/Hovedtall%20om%20arbeidsmarkedet.%20Oktober%202026.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/131d66f4-7bcc-4f16-91ad-60d650fb962e:f9b417ec4d897e244c29a75984a6e44ae31716b2/Hovedtall%20om%20arbeidsmarkedet.%20Oktober%202026.pdf)
 - [Hovedtall arbeidsmarkedet delvis ledige - oktober 2026 (xls)](https://www.nav.no/_/attachment/download/00a00cb3-5c3a-490b-8a2c-29dbae4ccdee:3ffeb943232505a7b1bfc54b8f559cdf92a1b1a2/HARB050%20Hovedtall%20om%20arbeidsmarkedet%20delvis%20ledige.%20Oktober%202026.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/65e6b2f9-7e14-4392-acf5-fc43f21d9c46:6b7966e553b803d36f6fc0f42330aa3f2324dc73/HARB050%20Hovedtall%20om%20arbeidsmarkedet%20delvis%20ledige.%20Oktober%202026.pdf)
 - [Hovedtall arbeidsmarkedet permitterte - oktober 2026 (xls)](https://www.nav.no/_/attachment/download/7cdc7131-55aa-4bad-9ba5-629270e5f609:578cba05a50416d9a472a9cfcbd71b7d1bd0020b/HARB013%20Hovedtall%20om%20arbeidsmarkedet%20permitterte.%20Oktober%202026.xlsx)[(pdf)](https://www.nav.no/_/attachment/download/611ea5ef-881d-42ce-be67-d3a75bf82f22:87cdd3f3c6001e285886b994e36c5d145d1a9f31/HARB013%20Hovedtall%20om%20arbeidsmarkedet%20permitterte.%20Oktober%202026.pdf)
@@ -80,3 +83,4 @@ Publiseringen "Hovedtall arbeidsmarkedet permitterte" januar 2020 - august 2022 
 
 - **2026-10-09** Første gang hentet
 - **2026-11-15** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

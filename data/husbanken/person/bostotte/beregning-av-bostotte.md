@@ -1,4 +1,4 @@
-<!-- innholds-hash: 675644def34c428704e12d946f7859eed5e01e5632601d9ab849f648ef06d4d7 -->
+<!-- innholds-hash: 7d0a7cbb4a44a41fe0291d3245e30802a18882c72271c072390515622352421f -->
 
 # Beregning av bostøtte
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/beregning-av-bostotte/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T02:56:50Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:38:59Z
 
 ## Innhold
 
@@ -59,7 +59,7 @@ Uføre som mottok bostøtte i desember 2014, er med i en overgangsordning og få
 
 Vi utbetaler ikke bostøtte under 61 kroner per måned.
 
-Sist oppdatert: 18.08.2025
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/beregning-av-bostotte/) av norges-lover-bot.*
@@ -67,3 +67,4 @@ Sist oppdatert: 18.08.2025
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-07** Innhold endret (se git-historikk for diff)

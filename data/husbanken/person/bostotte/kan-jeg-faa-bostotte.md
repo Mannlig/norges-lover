@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6bb71c02a95fe925fef311181da211f1ec2840a92fac93d2cdca186f51ee4503 -->
+<!-- innholds-hash: 6834d0a0ba5c214b5ea6f986f7c1dd63d8a413c5a45c99ed0d2f194947835cd9 -->
 
 # Kan du få bostøtte?
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/kan-jeg-faa-bostotte/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-29T14:46:42Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:40:54Z
 
 ## Innhold
 
@@ -60,7 +60,7 @@ AlnaAlstahaugAltaAlvdalAlverAndøyAremarkArendalAskerAskvollAskøyAukraAureAurla
 
 [Brosjyrer om bostøtte på engelsk, ukrainsk og russisk](https://www.husbanken.no/person/bostotte/info-flere-sprak/)
 
-Sist oppdatert: 19.06.2026
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/kan-jeg-faa-bostotte/) av norges-lover-bot.*
@@ -72,3 +72,4 @@ Sist oppdatert: 19.06.2026
 - **2026-10-30** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
 - **2026-11-29** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: e65c4706a92a8d205abd163e11870e66c203027494cf27aab78f7bc013400d12 -->
+<!-- innholds-hash: ee79475a0ab51521b05da887aee5b1edff8a5baefc83dc555fe3db5f44e83127 -->
 
 # Fullmakt
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/fullmakt/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T02:57:20Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:39:31Z
 
 ## Innhold
 
@@ -39,7 +39,7 @@ I fullmakten må du få med
 
 Du må legge ved kopi av pass, førerkort eller annen gyldig legitimasjon som viser underskriften din.
 
-Sist oppdatert: 03.05.2024
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/fullmakt/) av norges-lover-bot.*
@@ -47,3 +47,4 @@ Sist oppdatert: 03.05.2024
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-07** Innhold endret (se git-historikk for diff)

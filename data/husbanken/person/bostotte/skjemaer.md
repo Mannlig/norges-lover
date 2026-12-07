@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3d64e84b2a8a0d909dc281097105e44c2582b309e7ac47e3c1ed16399274fc94 -->
+<!-- innholds-hash: 083eb8c6539af13a83cd7cec5235ca12de880534ed7314027b4fe993ed2d008b -->
 
 # Skjemaer for bostøtte
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/skjemaer/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T02:59:38Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:41:59Z
 
 ## Innhold
 
@@ -54,7 +54,7 @@ Her finner du skjemaer i PDF-format som du kan bruke hvis du skal søke om bost�
 
 [Nye opplysningar om inntekter og formue – nynorsk (PDF)](https://nedlasting.husbanken.no/Filer/9s05n.pdf)
 
-Sist oppdatert: 16.05.2024
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/skjemaer/) av norges-lover-bot.*
@@ -62,3 +62,4 @@ Sist oppdatert: 16.05.2024
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-07** Innhold endret (se git-historikk for diff)

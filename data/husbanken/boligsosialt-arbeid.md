@@ -1,4 +1,4 @@
-<!-- innholds-hash: 73c7533bdf1b8f18424b8cce9fdfe668fde0107656fb971c790d26c98e51f8cc -->
+<!-- innholds-hash: 82b164a2d95a097c8efcfed7eae8615bc94ef9447353c4b9c5569ebe2bf682cf -->
 
 # Bolig­sosialt arbeid
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/boligsosialt-arbeid/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-21T15:32:16Z
+- **Sist oppdatert i arkivet:** 2026-12-07T16:33:09Z
 
 ## Innhold
 
@@ -14,33 +14,39 @@
 
 Målet for norsk boligpolitikk, og en av bærebjelkene i velferdspolitikken, er at alle skal bo godt og trygt. Her kan du lære om strategier, metoder og virkemidler for det boligsosiale arbeidet i kommunene.
 
-Husbanken skal bidra til å forebygge at folk blir vanskeligstilte på boligmarkedet, og til at vanskeligstilte kan skaffe og beholde en egnet bolig. [Les mer om vårt samfunnsoppdrag](https://www.husbanken.no/om-husbanken/mal-og-strategier/).
+### Boligsosialloven og veilederen
 
-Husbanken skal være en faglig støttespiller for kommunene og sette den sosiale boligpolitikken ut i livet. Gjennom kommunestrategien får alle landets kommuner et helhetlig tilbud fra Husbanken, bestående av økonomiske virkemidler, veiledning, digitale plattformer, arrangementer, informasjon og opplæring, og nettverk.
+Boligsosialloven stiller krav til hvordan kommunene skal planlegge og organisere det boligsosiale arbeidet, og hviken bistand de skal gi vanskeligstilte på boligmarkedet.
 
-[Eksempler og erfaringer](https://www.husbanken.no/eksempler/)
+I veilederen finner du utdypende informasjon om kravene I loven, veiledning og svar på ofte stilte spørsmål.
 
-Her finner du eksempler og erfaringer fra boligsosialt arbeid i en rekke ulike kommuner. Eksemplene er ment å være til inspirasjon i ditt eget boligarbeid.
+[Les mer om loven](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/)
 
-[Boligsosial monitor](https://boligsosial-monitor.husbanken.no/region/0/Norge)
+[Gå til veilederen](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/veileder/)
 
-Den boligsosiale monitoren gir oversikt over de boligsosiale utfordringene i landets kommuner, og danner grunnlag for analyser og tiltak.
-
-[Suksessfaktorer for godt boligsosialt arbeid](https://www.husbanken.no/boligsosialt-arbeid/suksessfaktorer/)
-
-Lær om seks faktorer som er grunnleggende for å få god måloppnåelse i det boligsosiale arbeidet i kommunene, både for det helhetlige arbeidet og på tiltaksnivå.
-
-[Boligsosial metodikk](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-metodikk/)
-
-Få oversikt over boligsosiale metoder og tankemåter som kommuner kan bruke i arbeider med å bosette vanskeligstilte innbyggere.
+### Planlegging og kunnskapsgrunnlag
 
 [Boligsosiale hensyn i planlegging](https://www.husbanken.no/kommune/boligsosial-planlegging/)
 
 Les om hvordan se de boligsosiale oppgavene i en sammenheng og innlemme mål og strategier for det boligsosiale arbeidet i de kommunale planene.
 
-[Boligprisen](https://www.husbanken.no/boligprisen/)
+[Boligsosial monitor](https://boligsosial-monitor.husbanken.no/region/0/Norge)
 
-Boligprisen er en anerkjennelse til en aktør eller organisasjon for fremragende innsats innenfor boligfeltet. Boligprisen ble delt ut for første gang i 2025.
+Den boligsosiale monitoren gir oversikt over de boligsosiale utfordringene i landets kommuner, og danner grunnlag for analyser og tiltak.
+
+### Slik jobber du boligsosialt
+
+[Eksempler og erfaringer](https://www.husbanken.no/eksempler/)
+
+Her finner du eksempler og erfaringer fra boligsosialt arbeid i en rekke ulike kommuner. Eksemplene er ment å være til inspirasjon i ditt eget boligarbeid.
+
+[Boligsosial metodikk](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-metodikk/)
+
+Få oversikt over boligsosiale metoder og tankemåter som kommuner kan bruke i arbeider med å bosette vanskeligstilte innbyggere.
+
+[Suksessfaktorer for godt boligsosialt arbeid](https://www.husbanken.no/boligsosialt-arbeid/suksessfaktorer/)
+
+Lær om seks faktorer som er grunnleggende for å få god måloppnåelse i det boligsosiale arbeidet i kommunene, både for det helhetlige arbeidet og på tiltaksnivå.
 
 ### Flere boligsosiale temaer
 
@@ -54,8 +60,6 @@ Boligprisen er en anerkjennelse til en aktør eller organisasjon for fremragende
 
 [Bostedsløshet](https://www.husbanken.no/boligsosialt-arbeid/bostedslos/)
 
-[Boligsosial lov](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/)
-
 [Boliger til flyktninger](https://www.husbanken.no/kommune/boliger-til-flyktninger/)
 
 [Boliger til utviklingshemmede](https://www.husbanken.no/boligsosialt-arbeid/utviklingshemmede/)
@@ -66,6 +70,10 @@ Boligprisen er en anerkjennelse til en aktør eller organisasjon for fremragende
 
 [Boligrådgivning i kommunen](https://www.husbanken.no/boligsosialt-arbeid/boligradgivning-i-kommunen/)
 
+[Boligprisen](https://www.husbanken.no/boligprisen/)
+
+Boligprisen er en anerkjennelse til en aktør eller organisasjon for fremragende innsats innenfor boligfeltet. Boligprisen ble delt ut for første gang i 2025.
+
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/boligsosialt-arbeid/) av norges-lover-bot.*
 
@@ -73,3 +81,4 @@ Boligprisen er en anerkjennelse til en aktør eller organisasjon for fremragende
 
 - **2026-10-07** Første gang hentet
 - **2026-11-21** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

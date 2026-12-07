@@ -1,4 +1,4 @@
-<!-- innholds-hash: a50299daa53165976cbab8faf4b22dcd682a04c7d56c17598d8e5f3b1d209b2a -->
+<!-- innholds-hash: f24bb8c3adb1cb0bb263c077e830b1784b15deca412bade0361cb86208c11502 -->
 
 # Tilskudd til aldersvennlig oppgradering av egen bolig
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-29T14:42:44Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:37:00Z
 
 ## Innhold
 
@@ -133,7 +133,7 @@ Dersom du leier boligen, må utleieren samtykke til at boligen oppgraderes.
 
 Klikk på overskriftene for å lese svarene.
 
-Sist oppdatert: 01.11.2026
+Sist oppdatert: 29.11.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/) av norges-lover-bot.*
@@ -146,3 +146,4 @@ Sist oppdatert: 01.11.2026
 - **2026-11-07** Innhold endret (se git-historikk for diff)
 - **2026-11-14** Innhold endret (se git-historikk for diff)
 - **2026-11-29** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

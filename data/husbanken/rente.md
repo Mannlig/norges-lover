@@ -1,4 +1,4 @@
-<!-- innholds-hash: fd5984226ab3012085df7d9c136e92147db71a8bb9d6afcacfe4451734cdd8b8 -->
+<!-- innholds-hash: 9faa46dd1e27a3dfd681caa9451f4cb724b3e0bb3da66b54059cab9b8ef3275c -->
 
 # Renter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/rente/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-07T11:36:22Z
+- **Sist oppdatert i arkivet:** 2026-12-07T15:38:00Z
 
 ## Innhold
 
@@ -16,15 +16,15 @@ Fastrentene i Husbanken endres hver måned, mens den flytende renten endres anne
 
 Rentene her blir oppdatert cirka den 6. i hver måned.
 
-### Rentene for desember 2026
+### Rentene for januar 2027
 
-Ønsker du å benytte deg av fastrentetilbudet for desember må avtalen være mottatt i Husbanken innen 24. november.
+Ønsker du å benytte deg av fastrentetilbudet for januar må avtalen være mottatt i Husbanken innen 24. desember.
 
 | Termin­forfall | Fast 3 år | Fast 5 år | Fast 10 år | Fast 20 år | Flytende* |
 | --- | --- | --- | --- | --- | --- |
-| Månedlig | 4,975 % | 4,841 % | 4,659 % | 4,946 % | 4,131 % |
-| Kvartalsvis | 4,996 % | 4,861 % | 4,677 % | 4,967 % | 4,145 % |
-| Halvårlig | 5,027 % | 4,890 % | 4,705 % | 4,998 % | 4,167 % |
+| Månedlig | 4,908 % | 4,736 % | 4,544 % | 4,832 % | 4,131 % |
+| Kvartalsvis | 4,928 % | 4,755 % | 4,561 % | 4,851 % | 4,145 % |
+| Halvårlig | 4,959 % | 4,783 % | 4,587 % | 4,880 % | 4,167 % |
 
 * Flytende rente fram til 31. desember. Nye flytende renter fra 01. januar er 4,208, 4,223 og 4,245
 
@@ -69,3 +69,4 @@ Rentene på lån i Husbanken beregnes med utgangspunkt i endringer i markedsrent
 - **2026-10-07** Første gang hentet
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)
