@@ -1,4 +1,4 @@
-<!-- innholds-hash: eaad6ed6ac058e42824e1f0243cb325eddf22a94d08506286f123e68ce804d62 -->
+<!-- innholds-hash: ea2459455e2efbf32d8991bba653c18277437a125de48c46919728a9c29f88a8 -->
 
 # Representantforslag fra stortingsrepresentantene Nikolai Astrup, Mudassar Kapur, Mahmoud Farahmand, Tage Pettersen og Erlend Svardal Bøe om økt boligbygging ved å gi raskere refusjon for merverdiavgift på infrastruktur som overføres til det offentlige
 
@@ -14,7 +14,7 @@
 - **Emner:** Boligsaker, Merverdiavgift
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-07T18:36:11Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200520
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -151,15 +151,15 @@
   "saksordfoerer_liste": [
     {
       "doedsdato": null,
-      "etternavn": "Staahle",
-      "foedselsdato": "/Date(94518000000+0100)/",
-      "fornavn": "Tom",
-      "id": "TSTA",
+      "etternavn": "Jonsterhaug",
+      "foedselsdato": "/Date(965772000000+0200)/",
+      "fornavn": "Martin Virkesdal",
+      "id": "MARJON",
       "kjoenn": 2,
       "fylke": {
         "historisk_fylke": false,
-        "id": "Ak",
-        "navn": "Akershus"
+        "id": "Ho",
+        "navn": "Hordaland"
       },
       "parti": {
         "id": "FrP",
@@ -184,3 +184,4 @@
 - **2026-11-19** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-07** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

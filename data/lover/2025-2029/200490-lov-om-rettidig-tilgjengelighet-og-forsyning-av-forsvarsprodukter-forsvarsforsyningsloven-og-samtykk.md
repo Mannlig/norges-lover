@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2986b222ea3a276057e7a20188ba63d306fcb240ae82449a96f7142227338494 -->
+<!-- innholds-hash: cc16e714947fbc8fb570d8def1c106cc5325d653a1c5a5e8323474816a9c2e7b -->
 
 # Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 229/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2025/2643 om opprettelse av programmet for europeisk forsvarsindustri og en tiltaksramme for å sikre rettidig tilgjengelighet og forsyning av forsvarsprodukter («EDIP-forordningen»)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200490
 - **Type:** 2
 - **Korttittel:** Samtykke til godkjenning av EØS-komiteens beslutning nr. 229/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2025/2643 om opprettelse av programmet for europeisk forsvarsindustri og en tiltaksramme for å sikre rettidig tilgjengelighet og forsyni
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 6 LS (2026–2027), Innst. 84 S (2026-2027)
 - **Komité:** Utenriks- og forsvarskomiteen
 - **Emner:** Forsvarsmateriell, Eu/eøs
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200490
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -74,7 +74,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 229/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2025/2643 om opprettelse av programmet for europeisk forsvarsindustri og en tiltaksramme for å sikre rettidig tilgjengelighet og forsyning av forsvarsprodukter («EDIP-forordningen»)",
   "type": 2
 }
@@ -89,3 +89,4 @@
 - **2026-11-09** Innhold endret (se git-historikk for diff)
 - **2026-11-16** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

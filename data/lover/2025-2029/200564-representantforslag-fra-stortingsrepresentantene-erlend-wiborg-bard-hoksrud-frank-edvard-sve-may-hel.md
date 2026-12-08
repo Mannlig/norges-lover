@@ -1,4 +1,4 @@
-<!-- innholds-hash: 003dfa7c4bbcd351e32df24355e8f0db2cdc9cc9348c7c277443e3f3fe2894bf -->
+<!-- innholds-hash: ea6005bb30fea0b6e84c1296bfcc7c652b01df65ac29801c484e95d6b030f76b -->
 
 # Representantforslag fra stortingsrepresentantene Erlend Wiborg, Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -152,7 +152,27 @@
   },
   "korttittel": "Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
   "sak_fremmet_id": 200564,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Sølvberg",
+      "foedselsdato": "/Date(208044000000+0200)/",
+      "fornavn": "Remi",
+      "id": "REMSLV",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Øs",
+        "navn": "Østfold"
+      },
+      "parti": {
+        "id": "R",
+        "navn": "Rødt",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Erlend Wiborg, Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
@@ -166,3 +186,4 @@
 
 - **2026-12-02** Første gang hentet
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

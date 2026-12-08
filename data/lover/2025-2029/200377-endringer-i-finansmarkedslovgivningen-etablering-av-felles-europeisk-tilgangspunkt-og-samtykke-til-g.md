@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2a2f5f073a530ec0d5b7452332d5f1880437c97bbdf6010dbd6c2cab2a6bd60d -->
+<!-- innholds-hash: 8b82750b962252cb3d7821ea8673a801f7124eca0e870f9181152b87b1dd04b3 -->
 
 # Endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 303/2025, 304/2025 og 305/2025
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200377
 - **Type:** 2
 - **Korttittel:** Endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 303/2025, 304/2025 og 305/2025 (S-delen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 107 LS (2025–2026), Innst. 82 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Eu/eøs, Finanser, Aksjer
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200377
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -81,7 +81,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 303/2025, 304/2025 og 305/2025",
   "type": 2
 }
@@ -96,3 +96,4 @@
 - **2026-10-13** Innhold endret (se git-historikk for diff)
 - **2026-12-01** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

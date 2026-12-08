@@ -1,4 +1,4 @@
-<!-- innholds-hash: ce6ea1e9099869c7d460e53d38dfcafd6c5adefcd8591274e305eb843e15c422 -->
+<!-- innholds-hash: 51b347977241931e760b73722a4f0582024055aa4ed041b66439aaf7b073d8e1 -->
 
 # Representantforslag fra stortingsrepresentantene Tom Staahle, Hilde Grande, Martin Virkesdal Jonsterhaug og Hans Andreas Limi om å styrke den finansielle robustheten til Statens pensjonsfond utland gjennom å vurdere økt diversifisering og alternative reserveaktiva
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200465
 - **Type:** 2
 - **Korttittel:** Representantforslag om å styrke den finansielle robustheten til Statens pensjonsfond utland gjennom å vurdere økt diversifisering og alternative reserveaktiva
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:18 S (2026–2027), Innst. 76 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Norges bank, Statens pensjonsfond
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200465
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -151,7 +151,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Tom Staahle, Hilde Grande, Martin Virkesdal Jonsterhaug og Hans Andreas Limi om å styrke den finansielle robustheten til Statens pensjonsfond utland gjennom å vurdere økt diversifisering og alternative reserveaktiva",
   "type": 2
 }
@@ -167,3 +167,4 @@
 - **2026-10-20** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

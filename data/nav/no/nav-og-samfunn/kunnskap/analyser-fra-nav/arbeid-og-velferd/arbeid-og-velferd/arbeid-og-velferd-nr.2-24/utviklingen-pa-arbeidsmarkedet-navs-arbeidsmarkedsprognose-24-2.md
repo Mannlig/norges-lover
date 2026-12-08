@@ -1,15 +1,15 @@
-<!-- innholds-hash: 3aad884a033e1638aea98d12f82d14b3758772a3f3b86f1172e4e89e470c2266 -->
+<!-- innholds-hash: 22a4f5f852970bdebe66db02d77e82c385777c8501005147af0fc6536bae035e -->
 
 # Utviklingen på arbeidsmarkedet - Navs arbeidsmarkedsprognose 24-2 - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.2-24/utviklingen-pa-arbeidsmarkedet-navs-arbeidsmarkedsprognose-24-2
-- **Sist oppdatert i arkivet:** 2026-10-10T07:06:27Z
+- **Sist oppdatert i arkivet:** 2026-12-08T19:51:28Z
 
 ## Innhold
 
-Publisert 12.06.2024
+Publisert 12.06.2024 | Oppdatert 02.12.2026
 
 ## Utviklingen på arbeidsmarkedet - Navs arbeidsmarkedsprognose 24-2
 
@@ -25,7 +25,7 @@ Vi anslår at arbeidsledigheten vil fortsette å øke framover, i om lag samme t
 
 Vår prognose innebærer beskjeden vekst i norsk økonomi og høyere arbeidsledighet. Selv om arbeidsledigheten vil stige, anslår vi likevel fortsatt lav arbeidsledighet i et historisk perspektiv. Vi venter også at sysselsettingen holder seg høy. I en situasjon med fortsatt lav ledighet er det gode muligheter for å få flere av de som er registrert hos Nav i jobb, og det samme gjelder de mange flyktningene som er bosatt de siste to årene.
 
-Utviklingen på arbeidsmarkedet - Navs arbeidsmarkedsprognose 24-1 ([Nettversjon](https://arbeidogvelferd.nav.no/journal/2024/2/m-05/Utviklingen_p%C3%A5_arbeidsmarkedet)) ([DOI](https://doi.org/10.60847/NAV.4799))
+Utviklingen på arbeidsmarkedet - Navs arbeidsmarkedsprognose 24-1 ([Nettversjon](https://arbeidogvelferd.nav.no/article/2024/06/Utviklingen-p%C3%A5-arbeidsmarkedet)) ([DOI](https://doi.org/10.60847/NAV.4799))
 
 ---
 *Automatisk hentet fra [NAV](https://www.nav.no/no/nav-og-samfunn/kunnskap/analyser-fra-nav/arbeid-og-velferd/arbeid-og-velferd/arbeid-og-velferd-nr.2-24/utviklingen-pa-arbeidsmarkedet-navs-arbeidsmarkedsprognose-24-2) av norges-lover-bot.*
@@ -33,3 +33,4 @@ Utviklingen på arbeidsmarkedet - Navs arbeidsmarkedsprognose 24-1 ([Nettversjon
 ## Endringshistorikk
 
 - **2026-10-10** Første gang hentet
+- **2026-12-08** Innhold endret (se git-historikk for diff)

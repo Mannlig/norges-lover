@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0a8faf812901f79426b3dff3be1c3ba39ad9716396fa1d598eb4afc5e231ad3d -->
+<!-- innholds-hash: 7bc0647f158c7eb7cbbe62912af558f82035e1ede6276ec01c20a8c182a83ba5 -->
 
 # Endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket) og samtykke til deltakelse i en beslutning i EØS-komiteen om innlemmelse i EØS-avtalen av forordning (EU) 2024/2809
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200376
 - **Type:** 3
 - **Korttittel:** Endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket) og samtykke til deltakelse i en beslutning i EØS-komiteen om innlemmelse i EØS-avtalen av forordning (EU) 2024/2809 (L-delen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 104 LS (2025–2026), Innst. 79 L (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Næringsliv, Eu/eøs, Finanser, Aksjer
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200376
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -88,7 +88,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket) og samtykke til deltakelse i en beslutning i EØS-komiteen om innlemmelse i EØS-avtalen av forordning (EU) 2024/2809",
   "type": 3
 }
@@ -103,3 +103,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: a2dd91903cf07c00bd4befb02489140d4c0801244691c5a0cf40884a721d7b86 -->
+<!-- innholds-hash: a3c80875e71b2e2c0193ff319e6a325e9b9ffdfe397e09e6634d669b7a69e5e2 -->
 
 # Redegjørelse av justis- og beredskapsministeren om PST og Justis- og beredskapsdepartementets styring av PST
 
@@ -10,11 +10,11 @@
 - **Korttittel:** Redegjørelse av justis- og beredskapsministeren om PST og Justis- og beredskapsdepartementets styring av PST
 - **Status:** 2
 - **Henvisning:** None
-- **Komité:** Justiskomiteen
+- **Komité:** Kommunal- og forvaltningskomiteen
 - **Emner:** Politi og påtalemyndighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-25T15:11:52Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200489
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -40,32 +40,12 @@
   "innstilling_id": -1,
   "innstilling_kode": 0,
   "komite": {
-    "id": "JUSTIS",
-    "navn": "Justiskomiteen"
+    "id": "KOMMFORV",
+    "navn": "Kommunal- og forvaltningskomiteen"
   },
   "korttittel": "Redegjørelse av justis- og beredskapsministeren om PST og Justis- og beredskapsdepartementets styring av PST",
   "sak_fremmet_id": 200489,
-  "saksordfoerer_liste": [
-    {
-      "doedsdato": null,
-      "etternavn": "Bentzen",
-      "foedselsdato": "/Date(670629600000+0200)/",
-      "fornavn": "Bent-Joacim",
-      "id": "BENBEN",
-      "kjoenn": 2,
-      "fylke": {
-        "historisk_fylke": false,
-        "id": "No",
-        "navn": "Nordland"
-      },
-      "parti": {
-        "id": "Sp",
-        "navn": "Senterpartiet",
-        "representert_parti": true
-      },
-      "vara_representant": false
-    }
-  ],
+  "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1794265200000+0100)/",
   "status": 2,
   "tittel": "Redegjørelse av justis- og beredskapsministeren om PST og Justis- og beredskapsdepartementets styring av PST",
@@ -83,3 +63,4 @@
 - **2026-11-10** Innhold endret (se git-historikk for diff)
 - **2026-11-10** Innhold endret (se git-historikk for diff)
 - **2026-11-25** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

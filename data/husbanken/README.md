@@ -2,7 +2,7 @@
 
 Bostøtte, startlån og tilskudd fra Husbanken.
 
-**Antall dokumenter:** 678
+**Antall dokumenter:** 679
 
 ## Innhold
 
@@ -226,6 +226,7 @@ Bostøtte, startlån og tilskudd fra Husbanken.
 - [Kristiansand: Fagdag om Bo trygt hjemme](kommune/bo-trygt-hjemme-kristiansand-281026.md)
 - [Stjørdal: Bo trygt hjemme-konferanse](kommune/bo-trygt-hjemme-trondelag-261126.md)
 - [Boliger til flyktninger](kommune/boliger-til-flyktninger.md)
+- [Boligsosial konferanse i sør 2027](kommune/boligsosial-konferanse-larvik-270427.md)
 - [Bustadsosiale omsyn i planlegging](kommune/boligsosial-planlegging.md)
 - [Informasjons­materiell bostøtte](kommune/bostotte/informasjonsmateriell-bostotte.md)
 - [Grunnkurs om bostøtte](kommune/bostotte/opplaring.md)

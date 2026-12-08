@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6f7da4b35bbc98a1b3379dec6e25cce7912d75897423cfd9be10fc649b895a6e -->
+<!-- innholds-hash: 37c570e9e8b7a92c4d743ba29fb59ac6e48e895f79652b075d8483779353c59d -->
 
 # Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-08T03:13:44Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -37,7 +37,27 @@
   },
   "korttittel": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
   "sak_fremmet_id": 200569,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Sjursæther",
+      "foedselsdato": "/Date(1149717600000+0200)/",
+      "fornavn": "Frøya Skjold",
+      "id": "FRYSJU",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ho",
+        "navn": "Hordaland"
+      },
+      "parti": {
+        "id": "MDG",
+        "navn": "Miljøpartiet De Grønne",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1796598000000+0100)/",
   "status": 2,
   "tittel": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
@@ -50,4 +70,5 @@
 ## Endringshistorikk
 
 - **2026-12-04** Første gang hentet
+- **2026-12-08** Innhold endret (se git-historikk for diff)
 - **2026-12-08** Innhold endret (se git-historikk for diff)

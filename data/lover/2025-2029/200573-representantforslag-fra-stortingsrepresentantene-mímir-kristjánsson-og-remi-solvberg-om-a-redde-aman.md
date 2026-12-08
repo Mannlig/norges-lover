@@ -1,4 +1,4 @@
-<!-- innholds-hash: ec3f89c770f555e68b228de9934a363a0e6a21003263a76bcb636eb772835a2c -->
+<!-- innholds-hash: 3304697247fd32a8d4990d904b21756bac98bdfffcf814db8f5fe8d61151a661 -->
 
 # Representantforslag fra stortingsrepresentantene Mímir Kristjánsson og Remi Sølvberg om å redde Amandaprisen
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200573
 - **Type:** 2
 - **Korttittel:** Representantforslag om å redde Amandaprisen
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:69 S (2026–2027)
-- **Komité:** 
+- **Komité:** Familie- og kulturkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-07T18:36:11Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -70,12 +70,15 @@
   "id": 200573,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "FAMKULT",
+    "navn": "Familie- og kulturkomiteen"
+  },
   "korttittel": "Representantforslag om å redde Amandaprisen",
   "sak_fremmet_id": 200573,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796598000000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Mímir Kristjánsson og Remi Sølvberg om å redde Amandaprisen",
   "type": 2
 }
@@ -86,3 +89,4 @@
 ## Endringshistorikk
 
 - **2026-12-07** Første gang hentet
+- **2026-12-08** Innhold endret (se git-historikk for diff)

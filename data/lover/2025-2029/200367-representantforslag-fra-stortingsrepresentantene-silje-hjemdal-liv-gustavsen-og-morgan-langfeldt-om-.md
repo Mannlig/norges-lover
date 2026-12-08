@@ -1,4 +1,4 @@
-<!-- innholds-hash: d1c027922115890ccb15f7d86c5e4a26f53ce30e054da33a8771f9bd60451aad -->
+<!-- innholds-hash: 0b21fcb3bc1df7edbdf1878ace55232720ede6286d4d5b2c40c53a85e1086d37 -->
 
 # Representantforslag fra stortingsrepresentantene Silje Hjemdal, Liv Gustavsen og Morgan Langfeldt om å tillate digitale lotterier for frivillige organisasjoner og idrettslag
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200367
 - **Type:** 2
 - **Korttittel:** Representantforslag om å tillate digitale lotterier for frivillige organisasjoner og idrettslag
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:316 S (2025–2026), Innst. 94 S (2026-2027)
 - **Komité:** Familie- og kulturkomiteen
 - **Emner:** Idrett, Lotteri og spill, Frivillighet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200367
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -139,7 +139,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Silje Hjemdal, Liv Gustavsen og Morgan Langfeldt om å tillate digitale lotterier for frivillige organisasjoner og idrettslag",
   "type": 2
 }
@@ -154,3 +154,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: af6fc78997bcbcddfdb1b97acbf5b7ba65d622c2280f2005e31bdfe2fa135cb5 -->
+<!-- innholds-hash: 6d84c99e2d3c5f02a3a6285caf00edef077eed74a9a41ce8fb974419d4a79da6 -->
 
 # Statsrådets protokoller for tidsrommet 1. januar-30. juni 2026
 
@@ -10,11 +10,11 @@
 - **Korttittel:** Statsrådets protokoller for tidsrommet 1. januar-30. juni 2026
 - **Status:** 2
 - **Henvisning:** None
-- **Komité:** Kontroll- og konstitusjonskomiteen
+- **Komité:** Kommunal- og forvaltningskomiteen
 - **Emner:** Regjeringen, Departementer
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-19T16:57:25Z
+- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200458
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -47,8 +47,8 @@
   "innstilling_id": -1,
   "innstilling_kode": 0,
   "komite": {
-    "id": "KONTROLL",
-    "navn": "Kontroll- og konstitusjonskomiteen"
+    "id": "KOMMFORV",
+    "navn": "Kommunal- og forvaltningskomiteen"
   },
   "korttittel": "Statsrådets protokoller for tidsrommet 1. januar-30. juni 2026",
   "sak_fremmet_id": 200458,
@@ -334,3 +334,4 @@
 - **2026-10-08** Første gang hentet
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-19** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)
