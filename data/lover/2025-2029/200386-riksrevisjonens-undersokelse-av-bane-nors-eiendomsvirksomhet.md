@@ -1,4 +1,4 @@
-<!-- innholds-hash: 98454bdd73cae26e95a3105997111744998b9a86a07d44c923cd628ff99acc4a -->
+<!-- innholds-hash: b191f939359b87e448ca683cbacd48fa353be76c514840156de2d01b0c4a79af -->
 
 # Riksrevisjonens undersøkelse av Bane NORs eiendomsvirksomhet
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200386
 - **Type:** 2
 - **Korttittel:** Riksrevisjonens undersøkelse av Bane NORs eiendomsvirksomhet
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 3:19 (2025–2026), Innst. 61 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** Riksrevisjonen, Priser og konkurranseforhold, Jernbaner, Statlig eierskap
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
+- **Sist oppdatert i arkivet:** 2026-12-08T10:13:25Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200386
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -88,7 +88,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Riksrevisjonens undersøkelse av Bane NORs eiendomsvirksomhet",
   "type": 2
 }
@@ -104,3 +104,4 @@
 - **2026-11-25** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

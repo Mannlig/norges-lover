@@ -1,4 +1,4 @@
-<!-- innholds-hash: cdc353c8d96c9f75bb82357ccbabae7324daaad975a982c141aca0a110f19f98 -->
+<!-- innholds-hash: 322081c606a435336578684f1d88439af701fa8467204bb69301354a15b6232d -->
 
 # Finansministerens redegjørelse om regjeringens forslag til statsbudsjett og om nasjonalbudsjettet for 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200415
 - **Type:** 2
 - **Korttittel:** Finansministerens redegjørelse om regjeringens forslag til statsbudsjett og om nasjonalbudsjettet for 2027
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** None
 - **Komité:** 
 - **Emner:** Statsbudsjettet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-07T14:04:32Z
+- **Sist oppdatert i arkivet:** 2026-12-08T10:13:25Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200415
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 3,
   "emne_liste": [
     {
@@ -44,7 +44,7 @@
   "sak_fremmet_id": 200415,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1791324000000+0200)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Finansministerens redegjørelse om regjeringens forslag til statsbudsjett og om nasjonalbudsjettet for 2027",
   "type": 2
 }
@@ -56,3 +56,4 @@
 
 - **2026-10-06** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

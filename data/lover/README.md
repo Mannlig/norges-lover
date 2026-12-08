@@ -2,7 +2,7 @@
 
 Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger. **Dette er saksmetadata, ikke lovtekst.**
 
-**Antall dokumenter:** 1998
+**Antall dokumenter:** 2000
 
 ## Innhold
 
@@ -2004,6 +2004,8 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](2025-2029/200569-endringer-i-vassdragsreguleringsloven-og-vannfallrettighetsloven-felles-konsesjonskraftpris.md)
 - [Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)](2025-2029/200570-lov-om-beskyttelse-av-norsk-forsvarsteknologi-forsvarsteknologiloven.md)
 - [Representantforslag fra stortingsrepresentantene Mímir Kristjánsson og Remi Sølvberg om å redde Amandaprisen](2025-2029/200573-representantforslag-fra-stortingsrepresentantene-mímir-kristjánsson-og-remi-solvberg-om-a-redde-aman.md)
+- [Redegjørelse til Stortinget om A-krim-rapporten – Presiseringer (vedr. barne- og familieministerens redegjørelse holdt i Stortinget den 15. oktober 2026)](2025-2029/200574-redegjorelse-til-stortinget-om-a-krim-rapporten-presiseringer-vedr-barne-og-familieministerens-redeg.md)
+- [Representantforslag fra stortingsrepresentantene Sunniva Holmås Eidsvoll, Anne Lise Gjerstad Fredlund og Marian Hussein om lovfestet rett til barnehageplass for barn født i desember](2025-2029/200575-representantforslag-fra-stortingsrepresentantene-sunniva-holmas-eidsvoll-anne-lise-gjerstad-fredlund.md)
 - [Grunnlovsforslag fra Ingvild Wetrhus Thorsvik, Guri Melby, Grunde Almeland, Ane Breivik, Abid Raja og Alfred Jens Bjørlo om ny § 103 (om rett til frivillig å avbryte eget svangerskap)](2025-2029/93233-grunnlovsforslag-fra-ingvild-wetrhus-thorsvik-guri-melby-grunde-almeland-ane-breivik-abid-raja-og-al.md)
 - [Grunnlovsforslag fra Michael Tetzschner om § 95 nytt tredje ledd (om at staten ikke skal kunne skatte- og avgiftsbelegge rettslig arbeid som utføres i forbindelse med saker som skal behandles av domstolene)](2025-2029/99311-grunnlovsforslag-fra-michael-tetzschner-om-95-nytt-tredje-ledd-om-at-staten-ikke-skal-kunne-skatte-o.md)
 - [Grunnlovsforslag fra Michael Tetzschner og Morten Wold om endring i § 98 (om forbud mot uforholdsmessig inngrep overfor den enkelte)](2025-2029/99312-grunnlovsforslag-fra-michael-tetzschner-og-morten-wold-om-endring-i-98-om-forbud-mot-uforholdsmessig.md)

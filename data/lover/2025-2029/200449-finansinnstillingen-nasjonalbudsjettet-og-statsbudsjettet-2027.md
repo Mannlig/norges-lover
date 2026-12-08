@@ -1,4 +1,4 @@
-<!-- innholds-hash: de1516c7cdcf3d1a78bb5487d0d33b16fa01aaa9bfb79d97e909363016e22e97 -->
+<!-- innholds-hash: d2b2a3068aa1a7f6239437096f9503e237dfeeb1a626cd32a08cf0cf48f24975 -->
 
 # Finansinnstillingen - nasjonalbudsjettet og statsbudsjettet 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200449
 - **Type:** 1
 - **Korttittel:** Finansinnstillingen - nasjonalbudsjettet og statsbudsjettet 2027
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Meld. St. 1 (2026–2027); Innst. 2 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Statsbudsjettet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-30T20:32:51Z
+- **Sist oppdatert i arkivet:** 2026-12-08T10:13:25Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200449
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 2,
   "emne_liste": [
     {
@@ -67,7 +67,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795993200000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Finansinnstillingen - nasjonalbudsjettet og statsbudsjettet 2027",
   "type": 1
 }
@@ -85,3 +85,4 @@
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-19** Innhold endret (se git-historikk for diff)
 - **2026-11-30** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

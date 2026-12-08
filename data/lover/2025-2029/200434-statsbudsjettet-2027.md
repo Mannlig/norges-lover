@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3e058d88fe142a2ebfb4e7071d2da6ead93fd5b73a1c18f31b118eb8bb03da65 -->
+<!-- innholds-hash: cc357d26e0b6d9a45a5901e41d2287d5db04620f3ec0fe81506aa93878e86d24 -->
 
 # Statsbudsjettet 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200434
 - **Type:** 1
 - **Korttittel:** Statsbudsjettet 2027
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 2 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Statslån, Statsbudsjettet, Trygder
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-08T10:13:25Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200434
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -81,7 +81,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795993200000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Statsbudsjettet 2027",
   "type": 1
 }
@@ -98,3 +98,4 @@
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-30** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

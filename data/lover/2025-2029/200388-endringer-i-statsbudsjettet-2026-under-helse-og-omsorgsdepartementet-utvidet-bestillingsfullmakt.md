@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2d89e8b99b8085f9ee643dd9a7cdff6071210fa28963b09ed1737b94e534c068 -->
+<!-- innholds-hash: 56ec5b3f5554fd8061f10a248a1f4a6803adba805a717a0ae8d73527dfc5c418 -->
 
 # Endringer i statsbudsjettet 2026 under  Helse- og omsorgsdepartementet  (utvidet bestillingsfullmakt)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200388
 - **Type:** 1
 - **Korttittel:** Endringer i statsbudsjettet 2026 under  Helse- og omsorgsdepartementet  (utvidet bestillingsfullmakt)
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Prop. 110 S (2025–2026), Innst. 60 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Sykdommer, Folkehelse
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:03Z
+- **Sist oppdatert i arkivet:** 2026-12-08T10:13:25Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200388
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -74,7 +74,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Endringer i statsbudsjettet 2026 under  Helse- og omsorgsdepartementet  (utvidet bestillingsfullmakt)",
   "type": 1
 }
@@ -89,3 +89,4 @@
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)
