@@ -1,6 +1,6 @@
-<!-- innholds-hash: 840062692a99d540268f505a19de9c375e6abf4fc66410433d3bcb15f32b4575 -->
+<!-- innholds-hash: d14e535207778b77fd7ad12205292d260c048daa82514b0b86dd8ba6a3c91b37 -->
 
-# Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om trygge barneboliger
+# Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om  trygge barneboliger
 
 ## Metadata
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200568
 - **Type:** 2
 - **Korttittel:** Representantforslag om trygge barneboliger
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:68 S (2026–2027)
-- **Komité:** 
+- **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
+- **Sist oppdatert i arkivet:** 2026-12-08T03:13:44Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -165,13 +165,16 @@
   "id": 200568,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "HELSEOMS",
+    "navn": "Helse- og omsorgskomiteen"
+  },
   "korttittel": "Representantforslag om trygge barneboliger",
   "sak_fremmet_id": 200568,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 3,
-  "tittel": "Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om trygge barneboliger",
+  "sist_oppdatert_dato": "/Date(1796598000000+0100)/",
+  "status": 2,
+  "tittel": "Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om  trygge barneboliger",
   "type": 2
 }
 ```
@@ -182,3 +185,4 @@
 
 - **2026-12-03** Første gang hentet
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

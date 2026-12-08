@@ -1,4 +1,4 @@
-<!-- innholds-hash: 91b52e6c20673fa37ee955419c0b55c88f88ae629c757fb3cf890def1efdef65 -->
+<!-- innholds-hash: 233cfec1faa7ca11f7bd660fdc12ec943bc0dc9145aabfbb96757fa60aa3fc27 -->
 
 # Veiledning til byggevareforordningen
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/veiledning-til/veiledning-til/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T23:13:43Z
+- **Sist oppdatert i arkivet:** 2026-12-08T06:16:44Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/veiledning-til/veiledning-til/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/veiledning-til/veiledning-til/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/veiledning-til/veiledning-til/#autoprint)
 - [Skriv ut Veiledning til byggevareforordningen](https://www.dibk.no/regelverk/dok/veiledning-til/veiledning-til?subtype=chapter&print=true&/#autoprint)
@@ -242,3 +242,4 @@ Dette kapittelet gjengir den norske oversettelsen av Byggevareforordningen, Euro
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-08** Innhold endret (se git-historikk for diff)

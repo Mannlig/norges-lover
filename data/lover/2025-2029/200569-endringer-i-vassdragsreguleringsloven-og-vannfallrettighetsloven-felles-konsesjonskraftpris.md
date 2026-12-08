@@ -1,4 +1,4 @@
-<!-- innholds-hash: 547273070a9fff05e4e2a8c2947e526db8fae934c21844943a4477f85c898e3e -->
+<!-- innholds-hash: 6f7da4b35bbc98a1b3379dec6e25cce7912d75897423cfd9be10fc649b895a6e -->
 
 # Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200569
 - **Type:** 3
 - **Korttittel:** Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Prop. 30 L (2026–2027)
-- **Komité:** 
+- **Komité:** Energi- og miljøkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
+- **Sist oppdatert i arkivet:** 2026-12-08T03:13:44Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -31,12 +31,15 @@
   "id": 200569,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "ENERGI",
+    "navn": "Energi- og miljøkomiteen"
+  },
   "korttittel": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
   "sak_fremmet_id": 200569,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796338800000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1796598000000+0100)/",
+  "status": 2,
   "tittel": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
   "type": 3
 }
@@ -47,3 +50,4 @@
 ## Endringshistorikk
 
 - **2026-12-04** Første gang hentet
+- **2026-12-08** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: ff0e2186fe455d6dbd5b4a703f5ee32e37d6b55bf67c49de47e36ceb18ecbd5c -->
+<!-- innholds-hash: 4c724ab523dd9df2615b7006bd0080abc0e9c3c1319c40e8ab0090c5d20aac9d -->
 
 # Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200570
 - **Type:** 3
 - **Korttittel:** Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Prop. 33 L (2026–2027)
-- **Komité:** 
+- **Komité:** Utenriks- og forsvarskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T12:03:21Z
+- **Sist oppdatert i arkivet:** 2026-12-08T03:13:44Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200570
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -31,12 +31,15 @@
   "id": 200570,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "UFK",
+    "navn": "Utenriks- og forsvarskomiteen"
+  },
   "korttittel": "Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)",
   "sak_fremmet_id": 200570,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796381100000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1796598000000+0100)/",
+  "status": 2,
   "tittel": "Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)",
   "type": 3
 }
@@ -47,3 +50,4 @@
 ## Endringshistorikk
 
 - **2026-12-04** Første gang hentet
+- **2026-12-08** Innhold endret (se git-historikk for diff)
