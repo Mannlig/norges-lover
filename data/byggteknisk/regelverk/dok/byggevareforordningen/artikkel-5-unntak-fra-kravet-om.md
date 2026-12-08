@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0d480007c1226defcff8ad4206ca03a26c73af99ed0a5913a297c7997cb4eb8e -->
+<!-- innholds-hash: a72b5eb3411e3ad6065ce9296b4672d07629384db0781841c32a0e6059ece74f -->
 
 # Artikkel 5 Unntak fra kravet om å utarbeide en ytelseserklæring
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-5-unntak-fra-kravet-om/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:06:40Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:13:58Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-5-unntak-fra-kravet-om/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-5-unntak-fra-kravet-om/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-5-unntak-fra-kravet-om/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-5-unntak-fra-kravet-om?subtype=chapter&print=true&/#autoprint)
@@ -204,3 +204,4 @@ Som unntak fra artikkel 4 nr. 1 og dersom det ikke finnes unionsbestemmelser ell
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

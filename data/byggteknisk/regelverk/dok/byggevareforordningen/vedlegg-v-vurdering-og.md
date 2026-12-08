@@ -1,4 +1,4 @@
-<!-- innholds-hash: c7f141c3e461efd8ff5f151c942125a1d86c41df7b798caff0e68475d917c036 -->
+<!-- innholds-hash: a93d092e81f8915ad20cbfa3bcefc00bd094651321a2903dc24a0529ec1ee886 -->
 
 # Vedlegg V Vurdering og verifikasjon av ytelse
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-v-vurdering-og/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:27:36Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:40:47Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-v-vurdering-og/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-v-vurdering-og/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-v-vurdering-og/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-v-vurdering-og?subtype=chapter&print=true&/#autoprint)
@@ -296,3 +296,4 @@ ____________
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

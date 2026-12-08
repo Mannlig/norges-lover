@@ -1,4 +1,4 @@
-<!-- innholds-hash: fd049491af7aa0fd4517f34595cdff72b6da87236d99df25117941e1a6c14948 -->
+<!-- innholds-hash: 180afc6a137062d4e2d0d7df975daa07e97d8e0956e738dc727225cd0d4ef85b -->
 
 # Artikkel 53 Tekniske kontrollorganers opplysningsplikt
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-53-tekniske/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:09:24Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:17:32Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-53-tekniske/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-53-tekniske/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-53-tekniske/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-53-tekniske?subtype=chapter&print=true&/#autoprint)
@@ -205,3 +205,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

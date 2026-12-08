@@ -1,4 +1,4 @@
-<!-- innholds-hash: d7a189c9c1b8ae17a143aa66cd3e1ccb4d5eae088fca2022eaf637f9c0c59ff7 -->
+<!-- innholds-hash: 1c70a1f331245d9eba64b823748870cf48dc5f79ff181d7469a76d29d4bbb5ee -->
 
 # Artikkel 36 Bruk av hensiktsmessig teknisk dokumentasjon
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-36-bruk-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:55:59Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:00:37Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-36-bruk-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-36-bruk-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-36-bruk-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-36-bruk-av?subtype=chapter&print=true&/#autoprint)
@@ -204,3 +204,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

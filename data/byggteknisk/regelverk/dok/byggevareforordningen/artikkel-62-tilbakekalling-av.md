@@ -1,4 +1,4 @@
-<!-- innholds-hash: a8169b8931edf777aa3df9b23d717bea95616422ae35129fae00d8764dab74d4 -->
+<!-- innholds-hash: 971eb9e9eb845aefb8bad5ce61a86cbb1ca9713422703687522bf4ef2f97b3b8 -->
 
 # Artikkel 62 Tilbakekalling av delegering
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-62-tilbakekalling-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:16:23Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:26:24Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-62-tilbakekalling-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-62-tilbakekalling-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-62-tilbakekalling-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-62-tilbakekalling-av?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 26d9ea2f1875d29d8651aa4ecd76cbb15d1dc2f094dbdf0d3e7a3273ddc9754d -->
+<!-- innholds-hash: c9ce5cbba0108104917d5e6d82ed3a9f192aba765a5cabe119b42a108747bba7 -->
 
 # Artikkel 14 Distributørenes forpliktelser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-14-distributorenes/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:39:04Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:39:20Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-14-distributorenes/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-14-distributorenes/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-14-distributorenes/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-14-distributorenes?subtype=chapter&print=true&/#autoprint)
@@ -204,3 +204,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

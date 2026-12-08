@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7db74a56a066bd3114eafe2d97c362fa7f6b1decd5ad9b16871330e5f9454675 -->
+<!-- innholds-hash: 4b33da37767ffab276f087519f531383543977c86d1bdf0e75d54dd7107e2e27 -->
 
 # Artikkel 21 Forpliktelser for det tekniske bedømmelsesorgan som mottar en anmodning om en europeisk teknisk bedømmelse
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-21-forpliktelser-for/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:44:43Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:46:26Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-21-forpliktelser-for/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-21-forpliktelser-for/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-21-forpliktelser-for/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-21-forpliktelser-for?subtype=chapter&print=true&/#autoprint)
@@ -205,3 +205,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

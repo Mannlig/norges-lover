@@ -1,4 +1,4 @@
-<!-- innholds-hash: 00a30697ef37556e96084e0f78dd9f159bd93647a985dbf5a5574abb749a28d6 -->
+<!-- innholds-hash: c76b1b01d0638f7d6ff91b17a45705fab01a309dbb5678932687f36776975376 -->
 
 # Vedlegg II Framgangsmåte for vedtakelse av et europeisk bedømmelsesdokument
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-ii-framgangsmate-for/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:25:33Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:38:04Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-ii-framgangsmate-for/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-ii-framgangsmate-for/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-ii-framgangsmate-for/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-ii-framgangsmate-for?subtype=chapter&print=true&/#autoprint)
@@ -215,3 +215,4 @@ ________
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

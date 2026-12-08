@@ -1,4 +1,4 @@
-<!-- innholds-hash: bd625240ff254d8b4d6e80064d1006f84374936a2dee6c44738f945518ee5127 -->
+<!-- innholds-hash: 7956685130b0f34dbd921bc3032ebfb4e3564730050f513dd48c1a9cb2f79a76 -->
 
 # Artikkel 47 Søknad om utpeking
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-47-soknad-om-utpeking/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:04:33Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:11:19Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-47-soknad-om-utpeking/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-47-soknad-om-utpeking/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-47-soknad-om-utpeking/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-47-soknad-om-utpeking?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

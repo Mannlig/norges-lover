@@ -1,4 +1,4 @@
-<!-- innholds-hash: b7ce8a54d9b17a57e18b78d50195e8e20ed6366899275d86e02d01eb7cbeb81d -->
+<!-- innholds-hash: f9e5b82afbaf4347da86699e60d76d9cbca66134bf19edc0b4cbd7e6dec5ed13 -->
 
 # Byggevareforordningen
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/byggevareforordningen/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:23:29Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:35:24Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/byggevareforordningen/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/byggevareforordningen/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/byggevareforordningen/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/byggevareforordningen?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Vær oppmerksom på at nasjonale byggforskrifter er nasjonalt anliggende. Det be
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

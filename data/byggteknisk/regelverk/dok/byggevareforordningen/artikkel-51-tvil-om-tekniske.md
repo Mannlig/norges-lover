@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7c291d63b4fdc495610cb343f8d441fc55dfabf3eee1109f82191f208a5cf71d -->
+<!-- innholds-hash: 206e91b073bdc7baeb10054418bb7117c5435980e27ce34e1fcf96aab51485b2 -->
 
 # Artikkel 51 Tvil om tekniske kontrollorganers kompetanse
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-51-tvil-om-tekniske/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:08:03Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:15:44Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-51-tvil-om-tekniske/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-51-tvil-om-tekniske/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-51-tvil-om-tekniske/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-51-tvil-om-tekniske?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

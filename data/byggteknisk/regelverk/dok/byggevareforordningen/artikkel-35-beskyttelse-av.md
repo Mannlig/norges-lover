@@ -1,4 +1,4 @@
-<!-- innholds-hash: 45580394b48f69e77dffba20c632b40c7ddafcc7cc6b8e64016b20186d2e3f47 -->
+<!-- innholds-hash: c4d5dcb0a81fe9898366518a71f72edf2b2cd7ac26c0705f0b90f87356630a31 -->
 
 # Artikkel 35 Beskyttelse av Unionens økonomiske interesser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-35-beskyttelse-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:55:15Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:59:46Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-35-beskyttelse-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-35-beskyttelse-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-35-beskyttelse-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-35-beskyttelse-av?subtype=chapter&print=true&/#autoprint)
@@ -208,3 +208,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

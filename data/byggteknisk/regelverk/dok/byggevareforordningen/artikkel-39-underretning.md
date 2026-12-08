@@ -1,4 +1,4 @@
-<!-- innholds-hash: 470216f3ad52a568d7e3f768314fe475b76b4b1f143f29294d34afe58b9e03c6 -->
+<!-- innholds-hash: 47284110aa971b5e507029800297e6c0ccf563ffdfcb33c91ceb5ea0abc9fb0a -->
 
 # Artikkel 39 Underretning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-39-underretning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:58:07Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:03:13Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-39-underretning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-39-underretning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-39-underretning/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-39-underretning?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Medlemsstatene skal underrette Kommisjonen og de øvrige medlemsstater om organe
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

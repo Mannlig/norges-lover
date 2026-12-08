@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1d21ec5d2b0f0264c5422c7a8b03d0fc8f52048085374c629731b64390ae4f29 -->
+<!-- innholds-hash: 42c3bcbf91f005ba16148f0abae6ef280fbcbddfa6a874f5844fc47a992b364d -->
 
 # Artikkel 26 Europeisk teknisk bedømmelse
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-26-europeisk-teknisk/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:48:11Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:50:55Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-26-europeisk-teknisk/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-26-europeisk-teknisk/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-26-europeisk-teknisk/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-26-europeisk-teknisk?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

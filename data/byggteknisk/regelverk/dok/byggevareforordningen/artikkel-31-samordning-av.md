@@ -1,4 +1,4 @@
-<!-- innholds-hash: 82f786ee3a8efb51dc958b49eeee4bab51d61f3e3016f3111842d6ace8f1a98c -->
+<!-- innholds-hash: 34feac8d4b3a7f6b1acb641836b33a2ad3e4956939ccc0dfca6e7a688def753c -->
 
 # Artikkel 31 Samordning av tekniske bedømmelsesorganer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-31-samordning-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:52:26Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:56:13Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-31-samordning-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-31-samordning-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-31-samordning-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-31-samordning-av?subtype=chapter&print=true&/#autoprint)
@@ -215,3 +215,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

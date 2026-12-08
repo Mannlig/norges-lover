@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0673b77ba4a2c02278af24307caa4b2897be3bdd3f27797440e14c3051388b00 -->
+<!-- innholds-hash: 63e8fe52f7803bc9f6b12798332a81c2f4304a5a67f3f34299f6622e50be8dca -->
 
 # Artikkel 42 Medlemsstatenes opplysningsplikt
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-42-medlemsstatenes/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:01:02Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:06:48Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-42-medlemsstatenes/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-42-medlemsstatenes/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-42-medlemsstatenes/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-42-medlemsstatenes?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Kommisjonen skal offentliggjøre disse opplysninger.
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

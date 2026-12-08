@@ -1,15 +1,15 @@
-<!-- innholds-hash: 2a633dbe6497ae2d6359d6b1bfcd7879628079225c4cb66d5380fce9874ce647 -->
+<!-- innholds-hash: bdd0e75af0b785a099abeb90b3476205ae35d8bca35a2cb6c6c2afd970ff7efe -->
 
 # Arkiv - Foreldrepenger pr. 30. september 2009 - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/relatert-informasjon/arkiv-foreldrepenger-pr.30.september-2009
-- **Sist oppdatert i arkivet:** 2026-10-23T07:43:48Z
+- **Sist oppdatert i arkivet:** 2026-12-08T00:25:38Z
 
 ## Innhold
 
-Publisert 29.08.2013 | Oppdatert 17.10.2019
+Publisert 29.08.2013 | Oppdatert 26.11.2026
 
 ## Arkiv - Foreldrepenger pr. 30. september 2009
 
@@ -19,7 +19,7 @@ Publisert 29.08.2013 | Oppdatert 17.10.2019
 - [Menn med foreldrepenger i løpet av 1.-3. kvartal 2000-2009, fordelt på fylke. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/tabeller/menn-med-foreldrepenger-i-lopet-av-1.3.kvartal-2000-2009-fordelt-pa-fylke.antall)
 - [Menn med foreldrepenger i løpet av 1.-3. kvartal 2000-2009. Alder. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/tabeller/menn-med-foreldrepenger-i-lopet-av-1.3.kvartal-2000-2009.alder.antall)
 - [Menn med foreldrepenger i løpet av 1.-3. kvartal 2009, fordelt på dager og alder. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/tabeller/menn-med-foreldrepenger-i-lopet-av-1.3.kvartal-2009-fordelt-pa-dager-og-alder.antall)
-- [Menn med foreldrepenger i løpet av 1.-3. kvartal 2009, fordelt på dager. Fylke. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/relatert-informasjon/219477.cms)
+- [Menn med foreldrepenger i løpet av 1.-3. kvartal 2009, fordelt på dager. Fylke. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/tabeller/menn-med-foreldrepenger-i-lopet-av-1.3.kvartal-2009-fordelt-pa-dager.fylke.antall)
 - [Menn med foreldrepenger i løpet av 1.-3. kvartal 2009, fordelt på alder. Fylke. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/tabeller/menn-med-foreldrepenger-i-lopet-av-1.3.kvartal-2009-fordelt-pa-alder.fylke.antall)
 - [Kvinner med foreldrepenger i løpet av 1.-3. kvartal 2000-2009. Dekningsgrad. Alder. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/tabeller/kvinner-med-foreldrepenger-i-lopet-av-1.3.kvartal-2000-2009.dekningsgrad.alder.antall)
 - [Kvinner med foreldrepenger i løpet av 1.-3. kvartal 2000-2009. Dekningsgrad. Alder. Prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/familie-statistikk/tabeller/kvinner-med-foreldrepenger-i-lopet-av-1.3.kvartal-2000-2009.dekningsgrad.alder.prosent)
@@ -67,3 +67,4 @@ I løpet av 1.-3. kvartal 2009 var det 2 273 kvinner som mottok svangerskapspeng
 ## Endringshistorikk
 
 - **2026-10-23** Første gang hentet
+- **2026-12-08** Innhold endret (se git-historikk for diff)

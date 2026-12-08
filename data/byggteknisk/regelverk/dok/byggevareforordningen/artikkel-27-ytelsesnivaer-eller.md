@@ -1,4 +1,4 @@
-<!-- innholds-hash: 62b2fcabbe9c8b152f0e23e33339fba4594e1673964aebbaeacaf06f898c28d4 -->
+<!-- innholds-hash: ed8b62adb6c515f578cc5af21c145c4cc947e0c748d3877e78832af756f79b69 -->
 
 # Artikkel 27 Ytelsesnivåer eller -klasser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-27-ytelsesnivaer-eller/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:48:50Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:51:49Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-27-ytelsesnivaer-eller/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-27-ytelsesnivaer-eller/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-27-ytelsesnivaer-eller/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-27-ytelsesnivaer-eller?subtype=chapter&print=true&/#autoprint)
@@ -206,3 +206,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

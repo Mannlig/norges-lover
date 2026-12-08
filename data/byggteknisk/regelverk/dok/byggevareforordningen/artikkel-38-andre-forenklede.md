@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5ff28868dfe043184c612f3593844b34aeb7ab6aa686777ded45f102ededaab0 -->
+<!-- innholds-hash: 2a1e8d189ce2c348a3f28c104ad3185fc871a832c713060b9cae8164862c25ab -->
 
 # Artikkel 38 Andre forenklede framgangsmåter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-38-andre-forenklede/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:57:23Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:02:21Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-38-andre-forenklede/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-38-andre-forenklede/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-38-andre-forenklede/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-38-andre-forenklede?subtype=chapter&print=true&/#autoprint)
@@ -201,3 +201,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3275639ab2a84fee33613d3c0b5a5c5dc7eb366a0a171861dfed0e99d4edc90d -->
+<!-- innholds-hash: be4cbe6c7cb2b7437938d31c29dda2338fcc28da0299879ffd2d2d7d81b0c501 -->
 
 # Artikkel 33 Finansieringsordninger
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-33/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:53:51Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:57:59Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-33/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-33/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-33/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-33?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

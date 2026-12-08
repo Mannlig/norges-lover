@@ -1,4 +1,4 @@
-<!-- innholds-hash: d6d6e92970c3cc11e9bd2ae17ea03c04ff26f07ce4dedc6a656d4c0ff756a012 -->
+<!-- innholds-hash: fc0e51e31fbca68256e51e548b4d0b99abcb14f54e16e6867aea5d544126b6a4 -->
 
 # Artikkel 45 Tekniske kontrollorganers datterforetak og underleverandører
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-45-tekniske/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:03:09Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:09:31Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-45-tekniske/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-45-tekniske/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-45-tekniske/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-45-tekniske?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

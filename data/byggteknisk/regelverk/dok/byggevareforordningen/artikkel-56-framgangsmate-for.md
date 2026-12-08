@@ -1,4 +1,4 @@
-<!-- innholds-hash: 11972ad45b917775349da729d48faa2caddcd163ba1d7ea068b3bb7b943fb6d1 -->
+<!-- innholds-hash: 18a9429d47b2832e929e3cb526bc46a725daffb01de5a317f9b3cc943c86b656 -->
 
 # Artikkel 56 Framgangsmåte for behandling på nasjonalt plan av byggevarer som utgjør en risiko
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-56-framgangsmate-for/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:11:33Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:20:13Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-56-framgangsmate-for/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-56-framgangsmate-for/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-56-framgangsmate-for/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-56-framgangsmate-for?subtype=chapter&print=true&/#autoprint)
@@ -209,3 +209,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

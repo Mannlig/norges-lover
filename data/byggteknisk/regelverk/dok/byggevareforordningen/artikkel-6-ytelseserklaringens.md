@@ -1,4 +1,4 @@
-<!-- innholds-hash: a8d8568a82cc359463328c160d16a42818384ee8626d3a3e575f116e6ec72580 -->
+<!-- innholds-hash: b18713f1fd00ac1e1ee33a1ecc2789ee866dac178e4cfff1bb57527b656c227c -->
 
 # Artikkel 6 Ytelseserklæringens innhold
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-6-ytelseserklaringens/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:14:21Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:23:44Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-6-ytelseserklaringens/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-6-ytelseserklaringens/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-6-ytelseserklaringens/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-6-ytelseserklaringens?subtype=chapter&print=true&/#autoprint)
@@ -215,3 +215,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

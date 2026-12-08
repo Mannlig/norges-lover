@@ -1,4 +1,4 @@
-<!-- innholds-hash: d052503120378cb161ff4c5d0956ffd5ec3e630911e7574384b3c707cef1d1ca -->
+<!-- innholds-hash: 3c702a31355b5229998d56310591dd9642f268fadd18ba454689de0f07d663be -->
 
 # Artikkel 60 Delegerte rettsakter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-60-delegerte/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:15:02Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:24:36Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-60-delegerte/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-60-delegerte/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-60-delegerte/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-60-delegerte?subtype=chapter&print=true&/#autoprint)
@@ -213,3 +213,4 @@ For å nå målene i denne forordning, særlig for å fjerne og unngå restriksj
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

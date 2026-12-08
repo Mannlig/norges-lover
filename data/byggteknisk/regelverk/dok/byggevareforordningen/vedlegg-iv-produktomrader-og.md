@@ -1,4 +1,4 @@
-<!-- innholds-hash: 629c1ba14ef94e06ad829f2843ec5be0989d806fe592586c24d776004db3d027 -->
+<!-- innholds-hash: e59b3de1d2d12c74a88965f2a1c6ae153025d72580060ea5644f497fb4887090 -->
 
 # Vedlegg IV Produktområder og krav til tekniske bedømmelsesorganer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iv-produktomrader-og/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:26:55Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:39:54Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iv-produktomrader-og/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iv-produktomrader-og/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iv-produktomrader-og/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iv-produktomrader-og?subtype=chapter&print=true&/#autoprint)
@@ -249,3 +249,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

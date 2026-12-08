@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1473851ee5b7323968e35f26923e0c6ff033f6bffee94c55e2afe9ea240b0dad -->
+<!-- innholds-hash: ca316d961c52810bc13a4c14c57aabb6e820ddb3aeda9031bc4b114dd5e9dcab -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/i/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:36:01Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:51:19Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/i/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/i/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/i/innledning/#autoprint)
 - [Skriv ut I Innledende bestemmelser](https://www.dibk.no/regelverk/dok/i/innledning?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Kapitlet inneholder fellesbestemmelser for alle produkter til byggverk.
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9fe87b9488c685ff74fc403270c7d8ac78f50250babc834909d0eca542433281 -->
+<!-- innholds-hash: b38f04db3953155834a60d90ea3f9f45b365549871203088b98fc9f7e8e11188 -->
 
 # Artikkel 8 Allmenne prinsipper og bruken av CE-merking
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-8-allmenne-prinsipper/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:22:03Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:33:37Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-8-allmenne-prinsipper/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-8-allmenne-prinsipper/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-8-allmenne-prinsipper/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-8-allmenne-prinsipper?subtype=chapter&print=true&/#autoprint)
@@ -205,3 +205,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: fb2930742dbb1008a0fae03b230c5ed70def27f66a477aea4b64d004c51eb98a -->
+<!-- innholds-hash: 42b1f2f48753e723e5bd07a96ecba09821b1ab239c86d68809da28a3ad8111e2 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/3/12/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-21T18:58:02Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:28:47Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/3/12/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/3/12/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/3/12/innledning/#autoprint)
 - [Skriv ut Kapittel 12 Ansvar](https://www.dibk.no/regelverk/sak/3/12/innledning?subtype=chapter&print=true&/#autoprint)
@@ -211,3 +211,4 @@ Det er i plan- og bygningsloven § 23-3 siste ledd en regel i forbindelse med fe
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-21** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

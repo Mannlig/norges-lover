@@ -1,4 +1,4 @@
-<!-- innholds-hash: c2308ec0727024b4d52dec1d1046d7089c8865590540daa94b8e69efc57b59c9 -->
+<!-- innholds-hash: 61a4bcfe3bb20b8384018b95b0c08e2b3ea8430b057d1cafdab4bc43a2408d7d -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/ii/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:43:01Z
+- **Sist oppdatert i arkivet:** 2026-12-07T23:00:07Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/ii/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/ii/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/ii/innledning/#autoprint)
 - [Skriv ut II Krav til byggevarer som er CE-merket](https://www.dibk.no/regelverk/dok/ii/innledning?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Kapittel II gjennomfører byggevareforordningen (forordning (EU) nr. 305/2011) i
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

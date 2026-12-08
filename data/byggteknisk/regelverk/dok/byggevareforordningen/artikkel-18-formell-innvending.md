@@ -1,4 +1,4 @@
-<!-- innholds-hash: 15ee6c77ec53e5d4c6d5467c7410adb29df35854e2109bd0d58a6f5f020c0c13 -->
+<!-- innholds-hash: be1b5e8381002d33e299bc243481b671f53dbf102004897c603a42173bb6a459 -->
 
 # Artikkel 18 Formell innvending mot harmoniserte standarder
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-18-formell-innvending/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:41:52Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:42:56Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-18-formell-innvending/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-18-formell-innvending/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-18-formell-innvending/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-18-formell-innvending?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

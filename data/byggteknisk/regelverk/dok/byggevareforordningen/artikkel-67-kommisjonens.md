@@ -1,4 +1,4 @@
-<!-- innholds-hash: 15efb193e12a8c9b3ad96e600b8230c3e4ba9204e6ce20c22ac61ddeafe98035 -->
+<!-- innholds-hash: 022060b5a20d98ca59e4ccb61bbe8e741b5140b5275fa084ff6b736f3531b910 -->
 
 # Artikkel 67 Kommisjonens rapportering
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-67-kommisjonens/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:19:52Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:30:54Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-67-kommisjonens/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-67-kommisjonens/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-67-kommisjonens/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-67-kommisjonens?subtype=chapter&print=true&/#autoprint)
@@ -201,3 +201,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9c3024ec5bf97648b8fd01c62e6151370467ab46181237b581c27f10ab550e16 -->
+<!-- innholds-hash: 9bc1bfc56f8745f741e5ea4d8d85e6d6c1bbdc4945c1e7e2a3533bba0e6636cd -->
 
 # Artikkel 41 Krav til utpekende myndigheter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-41-krav-til-utpekende/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:00:18Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:05:55Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-41-krav-til-utpekende/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-41-krav-til-utpekende/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-41-krav-til-utpekende/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-41-krav-til-utpekende?subtype=chapter&print=true&/#autoprint)
@@ -205,3 +205,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

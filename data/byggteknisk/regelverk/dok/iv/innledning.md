@@ -1,4 +1,4 @@
-<!-- innholds-hash: acaf90160b568174d981b9e43a1190b3c653e1128601de820f69c437191b32b4 -->
+<!-- innholds-hash: 482d3001e865f87c5c315663599091d771bed6b75a16bc8fa98005f573872718 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/iv/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:52:09Z
+- **Sist oppdatert i arkivet:** 2026-12-07T23:11:44Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/iv/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/iv/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/iv/innledning/#autoprint)
 - [Skriv ut IV Løfteinnretning og varmtvannskjel](https://www.dibk.no/regelverk/dok/iv/innledning?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Reglene for produktdokumentasjon av varmeproduserende enheter i TEK10 kapittel 3
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

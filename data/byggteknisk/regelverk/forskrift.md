@@ -1,4 +1,4 @@
-<!-- innholds-hash: b7fe08992f73fd245bd5b633e52d650b1a84e6d8a0962a014e31f049f77e5ba4 -->
+<!-- innholds-hash: 8db23d07ff3c168b260f9394fc94cbeec5703bc03c6a619d8717bca1ebca708e -->
 
 # Forskrift om omsetning og dokumentasjon av heiser mv.
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T12:18:48Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:13:43Z
 
 ## Innhold
 
@@ -99,9 +99,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/#autoprint)
 - [Skriv ut hele forskriften med veiledning](https://www.dibk.no/regelverk/forskrift?subtype=root&print=true&/#autoprint)
@@ -117,3 +117,4 @@ Veiledning om omsetning og dokumentasjon av heiser og sikkerhetskomponenter for 
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

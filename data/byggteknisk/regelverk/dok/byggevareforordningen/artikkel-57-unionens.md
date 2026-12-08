@@ -1,4 +1,4 @@
-<!-- innholds-hash: 84c7d91ac7235a44ce62939886a4ad84859e558bef82ddb1335adf86e2875c66 -->
+<!-- innholds-hash: ce80b15849341a7707ed26669452e57b3a2529af19062e4c08c5980904825f06 -->
 
 # Artikkel 57 Unionens framgangsmåte ved beslutninger om beskyttelsestiltak
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-57-unionens/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:12:15Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:21:04Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-57-unionens/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-57-unionens/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-57-unionens/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-57-unionens?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

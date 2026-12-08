@@ -1,4 +1,4 @@
-<!-- innholds-hash: ba4ba9ba9456e906eed69e2bad3b720cf89434c6862ca3e77bc348361a8bfa83 -->
+<!-- innholds-hash: e489cec6441fbda2757f388f3f3de8c295ba759be9a6fb92c4a18ff3244fa827 -->
 
 # Artikkel 61 Utøvelse av delegeringen
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-61-utovelse-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:15:43Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:25:31Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-61-utovelse-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-61-utovelse-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-61-utovelse-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-61-utovelse-av?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

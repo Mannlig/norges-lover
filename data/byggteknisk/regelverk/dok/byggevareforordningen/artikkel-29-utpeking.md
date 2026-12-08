@@ -1,4 +1,4 @@
-<!-- innholds-hash: 36ce9be92a7d0f8cf2ebd6b587fa781e13751da47acddea584f585d3043f320a -->
+<!-- innholds-hash: e14803d5f501426bd97048161321f24d7a88d7b1bd333eff5d9543fc76cbe9bf -->
 
 # Artikkel 29 Utpeking, overvåking og evaluering av tekniske bedømmelsesorganer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-29-utpeking/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:50:15Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:53:34Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-29-utpeking/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-29-utpeking/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-29-utpeking/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-29-utpeking?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

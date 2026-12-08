@@ -1,4 +1,4 @@
-<!-- innholds-hash: ee1e056987ac08a1687aa6779d944038dec8af2180daaf6c3d550aba67a03bde -->
+<!-- innholds-hash: 376349d9da79ac6b74c53e3808545504faab9272005eac6d5bddcc367426249e -->
 
 # Artikkel 50 Endringer av underretningen
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-50-endringer-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:07:20Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:14:53Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-50-endringer-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-50-endringer-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-50-endringer-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-50-endringer-av?subtype=chapter&print=true&/#autoprint)
@@ -201,3 +201,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

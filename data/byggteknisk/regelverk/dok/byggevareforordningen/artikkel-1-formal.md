@@ -1,4 +1,4 @@
-<!-- innholds-hash: dd14cc9516c6d356825cc3985049da984c804a0ae573564b6221f49f173699bd -->
+<!-- innholds-hash: 4d1d8cd61ee2042757b22f4c00c73351c9553848dd81f3eab0a4493794a36a89 -->
 
 # Artikkel 1 Formål
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-1-formal/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:35:35Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:34:56Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-1-formal/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-1-formal/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-1-formal/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-1-formal?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Denne forordning fastsetter vilkårene for å bringe i omsetning eller gjøre by
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

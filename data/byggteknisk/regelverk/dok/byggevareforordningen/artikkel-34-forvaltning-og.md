@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5635f9af135603ade85c530fd5adf22f37dc900071030026452db5fb914f4543 -->
+<!-- innholds-hash: e3248dfbd0d196cebf239892a09c75ab85b81ea4e328eb50d2d0c4c6156d27a3 -->
 
 # Artikkel 34 Forvaltning og overvåking
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-34-forvaltning-og/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:54:31Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:58:53Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-34-forvaltning-og/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-34-forvaltning-og/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-34-forvaltning-og/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-34-forvaltning-og?subtype=chapter&print=true&/#autoprint)
@@ -201,3 +201,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0b2e676a993f225b6d84fd07bdf5b0fa72648eb11bf4c80f48fde3c24c83e7cc -->
+<!-- innholds-hash: 47fcb60e0d40d8325841a14c3a55c5882142c58c3c1d09fca05b96f6321f897f -->
 
 # Artikkel 54 Erfaringsutveksling
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-54-erfaringsutveksling/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:10:08Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:18:29Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-54-erfaringsutveksling/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-54-erfaringsutveksling/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-54-erfaringsutveksling/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-54-erfaringsutveksling?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Kommisjonen skal sørge for at det organiseres erfaringsutveksling mellom medlem
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6e0b67a4bf33e301d185864399c0542fefb8d9fa3c8422496cde93eda42a4e8a -->
+<!-- innholds-hash: 5fa7bf356ebcf7a168182a7a4050ee78389797c3d1094947aaca7219fc314218 -->
 
 # Artikkel 59 Formelt manglende samsvar
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-59-formelt-manglende/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:13:39Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:22:53Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-59-formelt-manglende/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-59-formelt-manglende/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-59-formelt-manglende/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-59-formelt-manglende?subtype=chapter&print=true&/#autoprint)
@@ -206,3 +206,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

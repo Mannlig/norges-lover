@@ -1,4 +1,4 @@
-<!-- innholds-hash: 20dce479b2d27d984774317d49487c8555f62f81b47011475d89c0154bb37598 -->
+<!-- innholds-hash: d1e3ac7e3197f7b2178644987c9911464315bc6425ff0fd1213034cc96acd53c -->
 
 # Artikkel 58 Byggevarer som oppfyller kravene, men som likevel utgjør en risiko for helse og sikkerhet
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-58-byggevarer-som/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:12:57Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:21:59Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-58-byggevarer-som/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-58-byggevarer-som/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-58-byggevarer-som/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-58-byggevarer-som?subtype=chapter&print=true&/#autoprint)
@@ -204,3 +204,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

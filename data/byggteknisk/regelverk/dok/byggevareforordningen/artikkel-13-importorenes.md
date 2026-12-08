@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5b18b6acae87193f79156e54a122b70d372c808291648c74c63e5dccdbd07d63 -->
+<!-- innholds-hash: 089ba99bfeb57c09b0b90a4f29ab65123345bc45877b52ba7b866c014d653980 -->
 
 # Artikkel 13 Importørenes forpliktelser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-13-importorenes/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:38:21Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:38:25Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-13-importorenes/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-13-importorenes/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-13-importorenes/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-13-importorenes?subtype=chapter&print=true&/#autoprint)
@@ -208,3 +208,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

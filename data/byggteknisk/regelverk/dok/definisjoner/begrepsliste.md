@@ -1,4 +1,4 @@
-<!-- innholds-hash: 433a7fcccd021c72f2b4f5d210d81fc1c76742b8d62e03cf3142e1bb744a3c9a -->
+<!-- innholds-hash: 93d7890b8c455e312e97826bd0c64a637e619fab80b557c73bb1bfd86e940558 -->
 
 # Begrepsliste
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/definisjoner/begrepsliste/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:28:20Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:41:39Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/definisjoner/begrepsliste/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/definisjoner/begrepsliste/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/definisjoner/begrepsliste/#autoprint)
 - [Skriv ut Definisjoner](https://www.dibk.no/regelverk/dok/definisjoner/begrepsliste?subtype=chapter&print=true&/#autoprint)
@@ -248,3 +248,4 @@ Definisjoner
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

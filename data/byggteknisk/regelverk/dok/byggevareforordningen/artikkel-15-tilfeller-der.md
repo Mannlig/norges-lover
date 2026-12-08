@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0b3b41ae9918f4412f76b95059a3fb0c269c460c23f94f63b2f42de7b786a52e -->
+<!-- innholds-hash: ea0f359dc796091194da6a2521bd98d1c128a834c9813556770c2096b32e9b05 -->
 
 # Artikkel 15 Tilfeller der produsentenes forpliktelser gjelder for importører og distributører
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-15-tilfeller-der/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:39:48Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:40:15Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-15-tilfeller-der/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-15-tilfeller-der/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-15-tilfeller-der/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-15-tilfeller-der?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ En importør eller distributør skal i denne forordning anses som produsent og s
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

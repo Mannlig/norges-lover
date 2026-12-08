@@ -1,4 +1,4 @@
-<!-- innholds-hash: be7cb497bab55c74f2e88cb9042cf5b17bbd8868c18645c208aaf3bb9d181094 -->
+<!-- innholds-hash: 806ac85ef8843c3944718a04033843f0c50cdaf224dffc5d22522117faddbb9e -->
 
 # Artikkel 20 Prinsipper for utarbeidelse og vedtakelse av europeiske bedømmelsesdokumenter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-20-prinsipper-for/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:44:00Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:45:33Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-20-prinsipper-for/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-20-prinsipper-for/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-20-prinsipper-for/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-20-prinsipper-for?subtype=chapter&print=true&/#autoprint)
@@ -207,3 +207,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

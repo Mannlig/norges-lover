@@ -1,4 +1,4 @@
-<!-- innholds-hash: 53f6eed90828569a52e13e29e29ef398d11b7f4b741a840fd15224f01d26ac73 -->
+<!-- innholds-hash: 4b9b5955c323af9bf544a69e7b8f3b91a3d8dfa4822015a5bd4e403ff9185150 -->
 
 # Artikkel 46 Bruk av anlegg utenfor det teknisk kontrollorgans prøvingslaboratorium
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-46-bruk-av-anlegg/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:03:52Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:10:26Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-46-bruk-av-anlegg/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-46-bruk-av-anlegg/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-46-bruk-av-anlegg/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-46-bruk-av-anlegg?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

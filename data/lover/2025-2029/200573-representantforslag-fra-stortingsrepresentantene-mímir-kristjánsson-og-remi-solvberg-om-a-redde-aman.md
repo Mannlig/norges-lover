@@ -1,0 +1,88 @@
+<!-- innholds-hash: ec3f89c770f555e68b228de9934a363a0e6a21003263a76bcb636eb772835a2c -->
+
+# Representantforslag fra stortingsrepresentantene Mímir Kristjánsson og Remi Sølvberg om å redde Amandaprisen
+
+## Metadata
+
+- **Kilde:** Stortingets åpne API – https://data.stortinget.no
+- **Sak-ID:** 200573
+- **Type:** 2
+- **Korttittel:** Representantforslag om å redde Amandaprisen
+- **Status:** 3
+- **Henvisning:** Dokument 8:69 S (2026–2027)
+- **Komité:** 
+- **Emner:** 
+- **Behandlet i sesjon:** 
+- **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
+- **Sist oppdatert i arkivet:** 2026-12-07T18:36:11Z
+- **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573
+
+> Dette er saksmetadata fra Stortinget, ikke lovtekst.
+
+## Rådata (JSON fra API)
+
+```json
+{
+  "behandlet_sesjon_id": null,
+  "dokumentgruppe": 4,
+  "emne_liste": [],
+  "forslagstiller_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Kristjánsson",
+      "foedselsdato": "/Date(524613600000+0200)/",
+      "fornavn": "Mímir",
+      "id": "MMIKRI",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ro",
+        "navn": "Rogaland"
+      },
+      "parti": {
+        "id": "R",
+        "navn": "Rødt",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    },
+    {
+      "doedsdato": null,
+      "etternavn": "Sølvberg",
+      "foedselsdato": "/Date(208044000000+0200)/",
+      "fornavn": "Remi",
+      "id": "REMSLV",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Øs",
+        "navn": "Østfold"
+      },
+      "parti": {
+        "id": "R",
+        "navn": "Rødt",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
+  "henvisning": "Dokument 8:69 S (2026–2027)",
+  "id": 200573,
+  "innstilling_id": -1,
+  "innstilling_kode": 0,
+  "komite": null,
+  "korttittel": "Representantforslag om å redde Amandaprisen",
+  "sak_fremmet_id": 200573,
+  "saksordfoerer_liste": [],
+  "sist_oppdatert_dato": "/Date(1796598000000+0100)/",
+  "status": 3,
+  "tittel": "Representantforslag fra stortingsrepresentantene Mímir Kristjánsson og Remi Sølvberg om å redde Amandaprisen",
+  "type": 2
+}
+```
+
+*Automatisk hentet fra https://data.stortinget.no av norges-lover-bot.*
+
+## Endringshistorikk
+
+- **2026-12-07** Første gang hentet

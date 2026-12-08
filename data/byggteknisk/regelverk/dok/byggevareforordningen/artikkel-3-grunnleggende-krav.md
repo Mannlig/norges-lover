@@ -1,4 +1,4 @@
-<!-- innholds-hash: a63fca11fa03bd0f6b0f01f0e47259c13da2db7338ecc302e2fbb4ec4bd61605 -->
+<!-- innholds-hash: 9c767b8cb345dbe94cc05efcd4137101d924d3a24c9b42482bcb3b4694e53d00 -->
 
 # Artikkel 3 Grunnleggende krav til byggverk og byggevarers vesentlige egenskaper
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-3-grunnleggende-krav/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:50:58Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:54:26Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-3-grunnleggende-krav/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-3-grunnleggende-krav/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-3-grunnleggende-krav/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-3-grunnleggende-krav?subtype=chapter&print=true&/#autoprint)
@@ -204,3 +204,4 @@ Der dette er hensiktsmessig, skal Kommisjonen også fastsette, gjennom delegerte
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

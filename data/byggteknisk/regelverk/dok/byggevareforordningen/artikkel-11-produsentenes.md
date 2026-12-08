@@ -1,4 +1,4 @@
-<!-- innholds-hash: ad88b1d373edc073c1949d87a64c92e5fbbb7466c279adcd120cfff036d539aa -->
+<!-- innholds-hash: f2d9e92722ab74bc7cc2f968e981645749ef63aab5dab3bd208b285945eaf688 -->
 
 # Artikkel 11 Produsentenes forpliktelser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-11-produsentenes/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:36:58Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:36:40Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-11-produsentenes/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-11-produsentenes/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-11-produsentenes/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-11-produsentenes?subtype=chapter&print=true&/#autoprint)
@@ -207,3 +207,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

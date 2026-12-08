@@ -1,4 +1,4 @@
-<!-- innholds-hash: d8c29774d8ae23963dd72a150491542a55e6a7c07f34bf2051343853d7d160d8 -->
+<!-- innholds-hash: 36ab8f2ede27801bd2a2425d096f9feaf7301a9c533750f163eb3d271224bf83 -->
 
 # Artikkel 55 Samordning av tekniske kontrollorganer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-55-samordning-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:10:51Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:19:22Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-55-samordning-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-55-samordning-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-55-samordning-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-55-samordning-av?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Medlemsstatene skal sørge for at de organer de har utpekt, deltar i denne grupp
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

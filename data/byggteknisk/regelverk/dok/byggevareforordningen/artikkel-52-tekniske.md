@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2592ce8c35501890ad86e6895f64030e145d473cadb972d11e2d12bed969f6e7 -->
+<!-- innholds-hash: 76d40914892511136650913f851b833dbc76506134ecc58031cd3bbd33c961b0 -->
 
 # Artikkel 52 Tekniske kontrollorganers driftsmessige forpliktelser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-52-tekniske/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:08:43Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:16:39Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-52-tekniske/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-52-tekniske/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-52-tekniske/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-52-tekniske?subtype=chapter&print=true&/#autoprint)
@@ -204,3 +204,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

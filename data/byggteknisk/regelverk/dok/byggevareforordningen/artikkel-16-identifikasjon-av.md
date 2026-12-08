@@ -1,4 +1,4 @@
-<!-- innholds-hash: 098ae16934eb75bbe47017c096310e55d8b1da02227b1e2a3f9ae4900b10e7d0 -->
+<!-- innholds-hash: fde4ae1f3db943dce2153e729ce7a0eeac5392baa198205da19a048c27f1bd79 -->
 
 # Artikkel 16 Identifikasjon av markedsdeltakere
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-16-identifikasjon-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:40:30Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:41:09Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-16-identifikasjon-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-16-identifikasjon-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-16-identifikasjon-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-16-identifikasjon-av?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Markedsdeltakerne skal i tidsrommet nevnt i artikkel 11 nr. 2 på anmodning angi
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: c3ffc8809baaf50d09f80f7040d6793a2e57422986113477a248d2f3e9688b6a -->
+<!-- innholds-hash: 936e9624d6b5f6123f4d362eefaee1270ddf8aa032c56573029ca31e25cae1a3 -->
 
 # Artikkel 25 Formelle innvendinger mot europeiske bedømmelsesdokumenter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-25-formelle/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:47:29Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:50:03Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-25-formelle/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-25-formelle/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-25-formelle/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-25-formelle?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

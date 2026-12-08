@@ -1,4 +1,4 @@
-<!-- innholds-hash: 055576d0ecda50b14809c27a6b74526a1be45ce47f42ba90df422626b0a95df9 -->
+<!-- innholds-hash: 2428c6f7578175bc9cee1534fe143c2703171d5e1eac164604734418f1e4a09e -->
 
 # Vedlegg I
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/i1/vedlegg-i/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:36:43Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:52:15Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/i1/vedlegg-i/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/i1/vedlegg-i/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/i1/vedlegg-i/#autoprint)
 - [Skriv ut Vedlegg](https://www.dibk.no/regelverk/dok/i1/vedlegg-i?subtype=chapter&print=true&/#autoprint)
@@ -287,3 +287,4 @@ Vedlegg
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

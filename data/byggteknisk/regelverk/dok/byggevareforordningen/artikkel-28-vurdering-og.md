@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4138f16ff1883b829159c972b178a8df2749f506491433541a2c8a3c4113e6c8 -->
+<!-- innholds-hash: 620955bed4b556120b8e94025c1f313419858237a4c3c41f60d59177ad716703 -->
 
 # Artikkel 28 Vurdering og verifikasjon av ytelse
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-28-vurdering-og/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:49:31Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:52:42Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-28-vurdering-og/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-28-vurdering-og/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-28-vurdering-og/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-28-vurdering-og?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

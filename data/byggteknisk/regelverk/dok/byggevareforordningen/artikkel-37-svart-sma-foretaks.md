@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0169755543d585f3f33f78b79091569a50a4f4777d82280e4d1ac26aab44c350 -->
+<!-- innholds-hash: db30f38e358784e6320851a15dfd90b43ac26fda2c42459a29a3da7dd5062669 -->
 
 # Artikkel 37 Svært små foretaks bruk av forenklede framgangsmåter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-37-svart-sma-foretaks/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:56:43Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:01:27Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-37-svart-sma-foretaks/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-37-svart-sma-foretaks/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-37-svart-sma-foretaks/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-37-svart-sma-foretaks?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Svært små foretak som produserer byggevarer som omfattes av en harmonisert sta
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9f64f86ac48184f38061b8708e97d79f706e5da154abbac2acbd9399fb9c2025 -->
+<!-- innholds-hash: df601a5d02672b19d4b54f6bd8462e5fa2840b36b2152dbf0ec1bf2ceb5f60c7 -->
 
 # Artikkel 17 Harmoniserte standarder
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-17-harmoniserte/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:41:11Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:42:03Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-17-harmoniserte/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-17-harmoniserte/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-17-harmoniserte/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-17-harmoniserte?subtype=chapter&print=true&/#autoprint)
@@ -207,3 +207,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

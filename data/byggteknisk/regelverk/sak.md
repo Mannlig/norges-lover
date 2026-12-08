@@ -1,4 +1,4 @@
-<!-- innholds-hash: e6120fc8ea5401ba574ddc96bf96a1a7b4cc4f232d77aa9abd80ca7a4fc5970a -->
+<!-- innholds-hash: 7593710f9641407073ff9de5320684f8f900eca291276a075d6cfcb6a091e066 -->
 
 # Byggesaksforskriften (SAK10) med veiledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-21T18:47:31Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:15:27Z
 
 ## Innhold
 
@@ -174,9 +174,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/#autoprint)
 - [Skriv ut hele forskriften med veiledning](https://www.dibk.no/regelverk/sak?subtype=root&print=true&/#autoprint)
@@ -193,3 +193,4 @@ Veiledning om byggesak Forskrift om byggesak utfyller plan- og bygningslovens re
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-21** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

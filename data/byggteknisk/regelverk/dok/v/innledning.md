@@ -1,4 +1,4 @@
-<!-- innholds-hash: d9341641190233b74353b52c88ced6148a1e97f1b7a2b95b829b2c66b6b78a29 -->
+<!-- innholds-hash: 4d23cf951ffc7de9571adb60f9b34bd8cd7f4d7f31f437f52f9f1ed7ce76dc07 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/v/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:58:25Z
+- **Sist oppdatert i arkivet:** 2026-12-07T23:19:44Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/v/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/v/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/v/innledning/#autoprint)
 - [Skriv ut V Fellesbestemmelser](https://www.dibk.no/regelverk/dok/v/innledning?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Kapittel V inneholder fellesbestemmelser som gjelder for alle produkter til bygg
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2ee5a7eeaa140e6db50b0b5a12b2984c68c976c1f181ec8c7f0db465f3b7a8ac -->
+<!-- innholds-hash: 865c1e4451c2d3c722ad73b37afe908214bd7d15bf1a2a98625102c18446fee1 -->
 
 # Artikkel 49 Identifikasjonsnumre og lister over tekniske kontrollorganer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-49/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:05:59Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:13:07Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-49/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-49/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-49/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-49?subtype=chapter&print=true&/#autoprint)
@@ -201,3 +201,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

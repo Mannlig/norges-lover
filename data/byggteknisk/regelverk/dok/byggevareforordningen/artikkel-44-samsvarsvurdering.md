@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6a2823f0d2acdd5d79bce703b6093c625bea967b8b1dfb20b85e1422a3f0639a -->
+<!-- innholds-hash: 30a705e6db7c0d54f88783996a1ef849edcf61e5e23d79ab98563c8383349562 -->
 
 # Artikkel 44 Samsvarsvurdering
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-44-samsvarsvurdering/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:08:37Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-44-samsvarsvurdering/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-44-samsvarsvurdering/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-44-samsvarsvurdering/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-44-samsvarsvurdering?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Et teknisk kontrollorgan som skal få myndighet til å utføre tredjemannsoppgav
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

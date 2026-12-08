@@ -1,4 +1,4 @@
-<!-- innholds-hash: 565191679e77773876944e0ebca6d505b024cf0808d28c97ce9e6b7a0a85e1fd -->
+<!-- innholds-hash: 4502b6659f2bbfcd206227460c5aa58aa4ce1a3061d42c34a59c6ff5a7118185 -->
 
 # Forskrift om dokumentasjon av byggevarer (DOK)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T12:16:42Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:10:57Z
 
 ## Innhold
 
@@ -176,9 +176,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/#autoprint)
 - [Skriv ut hele forskriften med veiledning](https://www.dibk.no/regelverk/dok?subtype=root&print=true&/#autoprint)
@@ -194,3 +194,4 @@ Veiledning om omsetning og dokumentasjon av produkter til byggverk Forskriften e
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

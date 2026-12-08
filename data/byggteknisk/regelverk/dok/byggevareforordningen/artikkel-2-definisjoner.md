@@ -1,4 +1,4 @@
-<!-- innholds-hash: 92c3d315dff88da9fd6a1cc523197410c2ea5c6f02228ee132a42c8fc05012e6 -->
+<!-- innholds-hash: 33b0027dd17a3b86af99ed941369c13281ff9978d358c572992340336e71b9fc -->
 
 # Artikkel 2 Definisjoner
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-2-definisjoner/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:43:17Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:44:41Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-2-definisjoner/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-2-definisjoner/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-2-definisjoner/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-2-definisjoner?subtype=chapter&print=true&/#autoprint)
@@ -231,3 +231,4 @@ I denne forordning menes med
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

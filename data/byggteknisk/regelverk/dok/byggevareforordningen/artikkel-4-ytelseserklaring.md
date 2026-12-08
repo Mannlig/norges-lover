@@ -1,4 +1,4 @@
-<!-- innholds-hash: 729be4d9720d0622d99df16285102a68c84354b605afc9b8efbb69d3373d9276 -->
+<!-- innholds-hash: d24f531c14f287892c758062d09b6b6f8aa99217db90f99ac5f2a5e07de7bbd5 -->
 
 # Artikkel 4 Ytelseserklæring
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-4-ytelseserklaring/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:58:51Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:04:08Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-4-ytelseserklaring/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-4-ytelseserklaring/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-4-ytelseserklaring/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-4-ytelseserklaring?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

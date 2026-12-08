@@ -1,4 +1,4 @@
-<!-- innholds-hash: 18532dbc2b4236338f031b530ea81eab288f9f5f76830f94b9149a9641df5b67 -->
+<!-- innholds-hash: d09a7e21fb1b8a33b564a24c588701c5c0321094b7b5386631eda385238a2eef -->
 
 # Artikkel 19 Europeisk bedømmelsesdokument
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-19-europeisk/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:42:35Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:43:48Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-19-europeisk/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-19-europeisk/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-19-europeisk/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-19-europeisk?subtype=chapter&print=true&/#autoprint)
@@ -206,3 +206,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

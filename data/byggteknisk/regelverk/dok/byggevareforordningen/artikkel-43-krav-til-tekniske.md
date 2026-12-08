@@ -1,4 +1,4 @@
-<!-- innholds-hash: 10ef1b7bdddc10967c2564c9ea8ff0fc5771ee9d4d8e0dd7e29edc90440919f7 -->
+<!-- innholds-hash: ca521e5dc9b6526a16bdc98778b9e8cd4ad5ff848d5b350fc0b4464584f04143 -->
 
 # Artikkel 43 Krav til tekniske kontrollorganer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-43-krav-til-tekniske/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:01:45Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:07:42Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-43-krav-til-tekniske/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-43-krav-til-tekniske/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-43-krav-til-tekniske/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-43-krav-til-tekniske?subtype=chapter&print=true&/#autoprint)
@@ -217,3 +217,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: e06fbb0878cb23e71720e744cf78fbc988bd8f482da20d3903c71b24faaa55ea -->
+<!-- innholds-hash: fe16362f02a0ae4cdbe3d0d69183e89e774df30cf2cbe8a02543e265b6c9b6d7 -->
 
 # Artikkel 68 Ikrafttredelse
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-68-ikrafttredelse/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:20:36Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:31:50Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-68-ikrafttredelse/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-68-ikrafttredelse/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-68-ikrafttredelse/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-68-ikrafttredelse?subtype=chapter&print=true&/#autoprint)
@@ -212,3 +212,4 @@ Utferdiget i Strasbourg, 9. mars 2011.
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

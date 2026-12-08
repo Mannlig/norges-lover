@@ -1,4 +1,4 @@
-<!-- innholds-hash: 28dfdaa95566644c66b5face8e32340a75afe21e7a7d4fa512ef73f9adbefc0c -->
+<!-- innholds-hash: 622a9f81b6124cffc9965dd8a73f8a17eaecf365956ed6d0f03ea01ede87a3dc -->
 
 # Artikkel 9 Regler og vilkår for påføring av CE merking
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-9-regler-og-vilkar-for/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:22:46Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:34:30Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-9-regler-og-vilkar-for/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-9-regler-og-vilkar-for/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-9-regler-og-vilkar-for/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-9-regler-og-vilkar-for?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 65e4a730d27f958547550ad1071e30feb4a394a205bccef88da018ace73b8f0a -->
+<!-- innholds-hash: e78c3144dda29c91c8f24f8e5bd44d32375d77c14e337dddb953a4e118b52d59 -->
 
 # Artikkel 12 Representanter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-12-representanter/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:37:40Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:37:33Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-12-representanter/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-12-representanter/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-12-representanter/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-12-representanter?subtype=chapter&print=true&/#autoprint)
@@ -204,3 +204,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

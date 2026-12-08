@@ -1,4 +1,4 @@
-<!-- innholds-hash: b56dd6ca1b0a23c9db66f8468d52d3e38aebfeb2ac8e92bafa0a6d6863ac5706 -->
+<!-- innholds-hash: 724a0964b6832315fa1eb83a2c7f8abb3bd8ae9f110e5600e42ecf02c40e5668 -->
 
 # Artikkel 48 Framgangsmåte for utpeking
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-48-framgangsmate-for/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:05:16Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:12:13Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-48-framgangsmate-for/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-48-framgangsmate-for/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-48-framgangsmate-for/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-48-framgangsmate-for?subtype=chapter&print=true&/#autoprint)
@@ -205,3 +205,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

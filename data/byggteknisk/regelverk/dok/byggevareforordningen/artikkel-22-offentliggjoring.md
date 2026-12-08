@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1ab2725503471f96885d6783ce5ef04e4d7fd93411db71a7c29ff3abe7ac952f -->
+<!-- innholds-hash: e06b17fece653fb86d2bc6f1a3b406304e17e0ab7b73688d9c1002d378559052 -->
 
 # Artikkel 22 Offentliggjøring
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-22-offentliggjoring/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:45:23Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:47:19Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-22-offentliggjoring/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-22-offentliggjoring/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-22-offentliggjoring/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-22-offentliggjoring?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Kommisjonen skal offentliggjøre eventuelle ajourføringer av denne listen.
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

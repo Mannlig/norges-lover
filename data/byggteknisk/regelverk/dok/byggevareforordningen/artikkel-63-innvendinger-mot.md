@@ -1,4 +1,4 @@
-<!-- innholds-hash: 06b29edd7a41295a22570bae848f309c22db069c19d3f658ec31cf2e26864640 -->
+<!-- innholds-hash: 7b75a3484fd4fd8a60fe3dea9815e861c0d9443f5316da0a6a46f2582f12ef9e -->
 
 # Artikkel 63 Innvendinger mot delegerte rettsakter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-63-innvendinger-mot/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:17:05Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:27:17Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-63-innvendinger-mot/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-63-innvendinger-mot/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-63-innvendinger-mot/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-63-innvendinger-mot?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

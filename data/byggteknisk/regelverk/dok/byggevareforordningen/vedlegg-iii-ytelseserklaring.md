@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7a4a62552e3ab6c196f9f5c54c6e801dd013dbef4f3e9ae578030de72b33304d -->
+<!-- innholds-hash: f15e0aa0965c21b58118626f72bc39e0cdc1819d943e1ee9797f4399f69aaaa8 -->
 
 # Vedlegg III Ytelseserklæring
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iii-ytelseserklaring/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:26:13Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:39:00Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iii-ytelseserklaring/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iii-ytelseserklaring/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iii-ytelseserklaring/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-iii-ytelseserklaring?subtype=chapter&print=true&/#autoprint)
@@ -262,3 +262,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 92030044ec76ff1350f7355ce4c44111521f9641246e56c01309dac02d483f6f -->
+<!-- innholds-hash: 5e8aabbbb496912d02709cc37ab3ff4718a79adfb42c689f1b4d3c93e37bed91 -->
 
 # Artikkel 32 Unionsfinansiering
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-32-unionsfinansiering/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:53:07Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:57:05Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-32-unionsfinansiering/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-32-unionsfinansiering/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-32-unionsfinansiering/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-32-unionsfinansiering?subtype=chapter&print=true&/#autoprint)
@@ -201,3 +201,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

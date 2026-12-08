@@ -1,4 +1,4 @@
-<!-- innholds-hash: c60d91c49589fb4aa86f952f6422c38ad24eaf76eb2c5bc3f59a1a5a0f2d8e6b -->
+<!-- innholds-hash: 744f5327fc404aa65e4ed1c940ad13f200370a46b94e1149c24b0b17dd48a60c -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/iii/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:47:55Z
+- **Sist oppdatert i arkivet:** 2026-12-07T23:06:23Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/iii/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/iii/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/iii/innledning/#autoprint)
 - [Skriv ut III Krav til byggevarer som ikke er CE-merket](https://www.dibk.no/regelverk/dok/iii/innledning?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Kapittel III inneholder krav om dokumentasjon også for byggevarer som ikke er C
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

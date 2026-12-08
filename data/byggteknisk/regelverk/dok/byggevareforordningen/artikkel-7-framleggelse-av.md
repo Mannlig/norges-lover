@@ -1,4 +1,4 @@
-<!-- innholds-hash: a6b29b5ce79f54b0562d3e2e6bf85ecddb6e9e16868fdabe11d70940d3702e56 -->
+<!-- innholds-hash: dd9587b0155dcf8d1db56939bcd515eec794c898894c70d4596b8f5d560419cb -->
 
 # Artikkel 7 Framleggelse av ytelseserklæring
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-7-framleggelse-av/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:21:20Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:32:43Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-7-framleggelse-av/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-7-framleggelse-av/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-7-framleggelse-av/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-7-framleggelse-av?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

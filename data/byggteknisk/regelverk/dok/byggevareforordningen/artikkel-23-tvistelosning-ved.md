@@ -1,4 +1,4 @@
-<!-- innholds-hash: 097f05fee4b3d7e1fbf8c709790a9c85e4b3392215f36b899c42b6683c8fe1a2 -->
+<!-- innholds-hash: 651d2de759842fe9eae1ca545bb6b1b902f023e2222debc70ffa1a1370b3d95d -->
 
 # Artikkel 23 Tvisteløsning ved uenighet mellom de tekniske bedømmelsesorganer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-23-tvistelosning-ved/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:46:06Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:48:14Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-23-tvistelosning-ved/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-23-tvistelosning-ved/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-23-tvistelosning-ved/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-23-tvistelosning-ved?subtype=chapter&print=true&/#autoprint)
@@ -200,3 +200,4 @@ Dersom de tekniske bedømmelsesorganer ikke blir enige om det europeiske bedømm
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

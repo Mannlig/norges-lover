@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0f9b190e39c0bebf116273ba50e1252e458a1748d22c1c170fe0bfcf2706d765 -->
+<!-- innholds-hash: b94e1a71e4438257a3efad3f520519cb2ffb35bd61ccc1ca839c0f6b90d285ea -->
 
 # Artikkel 24 Innholdet i det europeiske bedømmelsesdokumentet
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-24-innholdet-i-det/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:46:49Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:49:08Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-24-innholdet-i-det/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-24-innholdet-i-det/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-24-innholdet-i-det/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-24-innholdet-i-det?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

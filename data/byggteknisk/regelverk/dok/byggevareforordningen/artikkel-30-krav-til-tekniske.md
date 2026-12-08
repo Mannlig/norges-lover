@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8ab79b644e7460bff258c0fa2ea9200c37e384ed8199bfce9fa49c0765de06df -->
+<!-- innholds-hash: 057b878942fd2c4110b22f81796ce8780884ba5f91a1f9b334aa03ba14a66b1e -->
 
 # Artikkel 30 Krav til tekniske bedømmelsesorganer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-30-krav-til-tekniske/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:51:42Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:55:20Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-30-krav-til-tekniske/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-30-krav-til-tekniske/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-30-krav-til-tekniske/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-30-krav-til-tekniske?subtype=chapter&print=true&/#autoprint)
@@ -202,3 +202,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

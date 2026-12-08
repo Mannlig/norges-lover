@@ -1,4 +1,4 @@
-<!-- innholds-hash: f6eb72b8d03482b288db87b7b364e9488681816732d565f2ca8d9b297da6baee -->
+<!-- innholds-hash: 29b23144fef2412b4ace43ca084e9280446e8a750dce479bb2a946b86337e8cd -->
 
 # Vedlegg I Grunnleggende krav til byggverk
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-i-grunnleggende-krav/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T22:24:53Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:37:10Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-i-grunnleggende-krav/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-i-grunnleggende-krav/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-i-grunnleggende-krav/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/vedlegg-i-grunnleggende-krav?subtype=chapter&print=true&/#autoprint)
@@ -227,3 +227,4 @@ Byggverk skal i sin helhet og sine ulike deler være egnet for sin tilsiktede br
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

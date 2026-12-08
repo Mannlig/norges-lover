@@ -1,4 +1,4 @@
-<!-- innholds-hash: e4da29db42417fb4c6c28c808c87c9298b0fc494cb63a50524003541b822282d -->
+<!-- innholds-hash: 9516e9219d9524dc3a8c5ba956cfd1cbd7a35be4655bd3df7a7c4365f5d2037f -->
 
 # Artikkel 10 Kontaktpunkter for byggevarer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-10-kontaktpunkter-for/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:36:16Z
+- **Sist oppdatert i arkivet:** 2026-12-07T21:35:48Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-10-kontaktpunkter-for/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-10-kontaktpunkter-for/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-10-kontaktpunkter-for/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-10-kontaktpunkter-for?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Byggevareforordningen
 
 - **2026-05-17** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)

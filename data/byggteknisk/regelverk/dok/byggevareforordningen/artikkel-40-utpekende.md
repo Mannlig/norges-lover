@@ -1,4 +1,4 @@
-<!-- innholds-hash: d63e0de7e2bc8fe10e72a62bb649766ce7ef3d55e28ae9b5e96fb5f5af9344ee -->
+<!-- innholds-hash: 8f3a131e67168b38a7da8000af75535ccb3c3c5b62dc4e158abc5b892a1535e7 -->
 
 # Artikkel 40 Utpekende myndigheter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-40-utpekende/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-06T21:59:34Z
+- **Sist oppdatert i arkivet:** 2026-12-07T22:05:01Z
 
 ## Innhold
 
@@ -177,9 +177,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-40-utpekende/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-40-utpekende/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-40-utpekende/#autoprint)
 - [Skriv ut Byggevareforordningen](https://www.dibk.no/regelverk/dok/byggevareforordningen/artikkel-40-utpekende?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Byggevareforordningen
 
 - **2026-05-18** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
+- **2026-12-07** Innhold endret (se git-historikk for diff)
