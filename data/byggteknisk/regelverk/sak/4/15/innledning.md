@@ -1,4 +1,4 @@
-<!-- innholds-hash: 74f1c8b997524e561a8044eba525a7632f468d86641472fd78121ba2366f0034 -->
+<!-- innholds-hash: 4af59ac9b58df5d004a9f071cec3b585e787054965880abbb203516959251d0f -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/4/15/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-23T15:22:27Z
+- **Sist oppdatert i arkivet:** 2026-12-09T11:23:59Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/4/15/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/4/15/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/4/15/innledning/#autoprint)
 - [Skriv ut Kapittel 15 Kommunens tilsyn](https://www.dibk.no/regelverk/sak/4/15/innledning?subtype=chapter&print=true&/#autoprint)
@@ -199,3 +199,4 @@ Plan- og bygningsloven har regler om tilsyn i [kapittel 25](http://www.lovdata.n
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

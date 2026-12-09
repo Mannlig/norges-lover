@@ -1,4 +1,4 @@
-<!-- innholds-hash: eceabe2caa7ded5f524c2cd11b6ea57905f72225cffad276d4c3e635d8e6fb3c -->
+<!-- innholds-hash: 261a3c52d90a6aeeeb551205ab831b8ee291f2a15fc5801e5cf1bd49c5673582 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/5/20/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-23T15:43:15Z
+- **Sist oppdatert i arkivet:** 2026-12-09T11:50:26Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/5/20/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/5/20/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/5/20/innledning/#autoprint)
 - [Skriv ut Kapittel 20 Ikrafttreden og overgangsbestemmelser](https://www.dibk.no/regelverk/sak/5/20/innledning?subtype=chapter&print=true&/#autoprint)
@@ -215,3 +215,4 @@ I overgangsbestemmelsen heter det: «Søknad om tillatelse i medhold av plan- og
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

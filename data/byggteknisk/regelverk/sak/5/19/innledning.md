@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0e3fd013b9e5f7157c2180e180c4be9426c0b4ccf6b459e8e95346441f778cc6 -->
+<!-- innholds-hash: f1ee65dabc705eafa7d6e5e0efe1bbc9b25bc3f40300eafdfa81133a3980ad66 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/5/19/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-23T15:39:51Z
+- **Sist oppdatert i arkivet:** 2026-12-09T11:46:00Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/5/19/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/5/19/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/5/19/innledning/#autoprint)
 - [Skriv ut Kapittel 19 Kommunenes adgang til å gi pålegg om utbedring av bevaringsverdige bygninger](https://www.dibk.no/regelverk/sak/5/19/innledning?subtype=chapter&print=true&/#autoprint)
@@ -241,3 +241,4 @@ Overordnet bygningsmyndighet har samme adgang til å gi pålegg, kreve dokumenta
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

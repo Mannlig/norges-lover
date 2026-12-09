@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7069c44a9aaf78ff399aef414dcc8d5528ddd1143752542d01fd1dca35de19bc -->
+<!-- innholds-hash: 08b453c09bfb1a958442b2acb05c44562196d9ff1b73e7a27da75d645aede82f -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Sysselsetting, Sosiale tjenester, Personvern, Forurensning, Internasjonalt samarbeid, Fylker, Boligsaker, Barnevern, Forskning, Omsorgstjenester, Funksjonshemmede, Departementer, Helsevesen, Helseinstitusjoner, Sykehus, Helsepersonell, Svangerskap, Sykdommer, Merverdiavgift, Statslån, Fylkeskommunenes økonomi, Kommunenes økonomi, Husbanken, Høyere utdanning, Eu/eøs, Kommunikasjonsteknologi, Samfunnssikkerhet, Statsbudsjettet, Trygder, Folkehelse, Rusmidler, Psykisk helse, Frivillighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200442
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -261,7 +261,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 11 S (2026-2027)",
   "id": 200442,
-  "innstilling_id": -1,
+  "innstilling_id": 17569,
   "innstilling_kode": 0,
   "komite": {
     "id": "HELSEOMS",
@@ -290,7 +290,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -305,3 +305,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

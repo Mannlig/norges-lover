@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5e2f391827ac1407de4821ee3ee30ef0867b34a4671699eabd561cb931bce8e5 -->
+<!-- innholds-hash: 95dadd92232f30449adcecf0ca832aa05b1885d01716bc7432e04e236e348eaa -->
 
 # Skatte- og avgiftsinntekter 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Samferdsel, Post, Energi, Fiskerier, Sivilrett, Handel, Forurensning, Naturvern, Forskning, Vegtrafikk, Forsikring, Skattefradrag, Skatter, Helsevesen, Kunst, Landbruksprodukter, Elektrisitet, Vassdragsregulering, Olje og gass, Avgifter, Merverdiavgift, Toll, Banker, Havbruk, Utenrikshandel, Luftfart, Næringsliv, Bergverk, Jordbruk, Fylkeskommunenes økonomi, Kommunenes økonomi, Lotteri og spill, Sjøfart, Sikkerhet til sjøs, Svalbard, Kommunikasjonsteknologi, Lokalforvaltning, Statsbudsjettet, Trygder, Finanser, Folkehelse, Arbeidsmiljø, Rusmidler, Distriktspolitikk, Industri
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200435
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -345,7 +345,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 3 S (2026-2027)",
   "id": 200435,
-  "innstilling_id": -1,
+  "innstilling_id": 17561,
   "innstilling_kode": 0,
   "komite": {
     "id": "FINANS",
@@ -374,7 +374,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791324000000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Skatte- og avgiftsinntekter 2027",
   "type": 1
@@ -389,3 +389,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

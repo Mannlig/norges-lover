@@ -1,4 +1,4 @@
-<!-- innholds-hash: 03edc58cfcfb4bb711063ed88ea0ce0fc10c251ba7eda9abf2ba3436bf2e8780 -->
+<!-- innholds-hash: 1a0d334c2e50bf2f7d630feeebb0a64ac40eba14693ca5e07dda1f0ce2e13f59 -->
 
 # Representantforslag fra stortingsrepresentantene Frøya Skjold Sjursæther, Oda Indgaard og Ingrid Liland om å skattelegge ekstraordinære overskudd i olje- og gasselskaper
 
@@ -6,15 +6,15 @@
 
 - **Kilde:** Stortingets åpne API – https://data.stortinget.no
 - **Sak-ID:** 200430
-- **Type:** 2
+- **Type:** 1
 - **Korttittel:** Representantforslag om å skattelegge ekstraordinære overskudd i olje- og gasselskaper
 - **Status:** 2
-- **Henvisning:** Dokument 8:11 S (2026–2027)
+- **Henvisning:** Dokument 8:11 S (2026–2027), Innst. 3 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Skatter, Olje og gass
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-03T20:34:28Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200430
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -100,9 +100,9 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:11 S (2026–2027)",
+  "henvisning": "Dokument 8:11 S (2026–2027), Innst. 3 S (2026-2027)",
   "id": 200430,
-  "innstilling_id": -1,
+  "innstilling_id": 17561,
   "innstilling_kode": 0,
   "komite": {
     "id": "FINANS",
@@ -131,10 +131,10 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Frøya Skjold Sjursæther, Oda Indgaard og Ingrid Liland om å skattelegge ekstraordinære overskudd i olje- og gasselskaper",
-  "type": 2
+  "type": 1
 }
 ```
 
@@ -147,3 +147,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 668a36e135de00070734b7540eaf4a3a27b0cf4c51f603a074be8c7460acf67b -->
+<!-- innholds-hash: 011cc20a9c8819f466866c75c744899cafe6170cb92de9ceb5b63bdba1561d3d -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Samferdsel, Kultur, Sysselsetting, Sosiale tjenester, Sivilrett, Personvern, Innvandrere, Internasjonalt samarbeid, Regjeringen, Valg, Fylker, Boligsaker, Samer, Barnehager, Barnevern, Statens personalpolitikk, Forskning, Omsorgstjenester, Funksjonshemmede, Departementer, Helsevesen, Statslån, Arbeidsvilkår, Lønn og inntekt, Varehandel, Trossamfunn, Ferger, Næringsliv, Næringsutvikling, Kulturvern, Språk, Naturskader, Reindrift, Fylkeskommunenes økonomi, Kommunenes økonomi, Bygningsvesen, Husbanken, Kartverk, Politiske partier, Statsforvaltning, Statseiendommer, Videregående skoler, Menneskerettigheter, Eu/eøs, Utviklingssamarbeid, Polarområder, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Kongen, Grunnskole, Lokalforvaltning, Statsbudsjettet, Vegvesen, Rusmidler, Voksenopplæring, Distriktspolitikk, Industri, Frivillighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200447
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -443,7 +443,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 16 S (2026-2027)",
   "id": 200447,
-  "innstilling_id": -1,
+  "innstilling_id": 17572,
   "innstilling_kode": 0,
   "komite": {
     "id": "KOMMFORV",
@@ -472,7 +472,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -487,3 +487,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

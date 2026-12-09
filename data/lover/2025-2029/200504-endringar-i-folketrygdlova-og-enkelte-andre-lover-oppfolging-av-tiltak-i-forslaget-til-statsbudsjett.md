@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3505742dfbd28a1aaf2f3f5efa6a5783e3239abd0e15e35bf522096852bc3afd -->
+<!-- innholds-hash: b3b702d8f9fd8dc168b05a60f278fa524872a83bc5d1408db62eaacc5edf68bf -->
 
 # Endringar i folketrygdlova og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringar i folketrygdlova og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)
 - **Status:** 2
-- **Henvisning:** Prop. 9 L (2026–2027)
+- **Henvisning:** Prop. 9 L (2026–2027), Innst. 109 L (2026-2027)
 - **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** Trygder
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-20T12:13:16Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200504
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -35,10 +35,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 9 L (2026–2027)",
+  "henvisning": "Prop. 9 L (2026–2027), Innst. 109 L (2026-2027)",
   "id": 200504,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17664,
+  "innstilling_kode": 2,
   "komite": {
     "id": "ARBSOS",
     "navn": "Arbeids- og sosialkomiteen"
@@ -66,7 +66,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1794265200000+0100)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Endringar i folketrygdlova og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)",
   "type": 3
@@ -81,3 +81,4 @@
 - **2026-11-10** Innhold endret (se git-historikk for diff)
 - **2026-11-11** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

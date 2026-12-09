@@ -1,4 +1,4 @@
-<!-- innholds-hash: b3474c24753d8b104c4443cfe3ce63d1899c174b7d8064cf9a2f3458c2af3565 -->
+<!-- innholds-hash: 89b525f9a35896bbf67b44c1e8e735f1930e865ac70f5e880b95ecf1a66a6ab6 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Energi, Sysselsetting, Fiskerier, Fangst, Handel, Forurensning, Internasjonalt samarbeid, Naturvern, Forskning, Landbruk, Departementer, Kunst, Landbruksprodukter, Elektrisitet, Priser og konkurranseforhold, Statslån, Fiskeomsetning, Havbruk, Varehandel, Forbrukersaker, Utenrikshandel, Reiselivsnæring, Næringsliv, Næringsutvikling, Bergverk, Statlig eierskap, Kulturvern, Jordbruk, Husdyr, Naturskader, Reindrift, Veterinærvesen, Fylkeskommunenes økonomi, Kommunenes økonomi, Miljøvern, Kartverk, Sjøfart, Sikkerhet til sjøs, Statsforvaltning, Statseiendommer, Eu/eøs, Utviklingssamarbeid, Polarområder, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Statsbudsjettet, Folkehelse, Verftsindustri, Skogbruk, Distriktspolitikk, Industri, Frivillighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200439
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -401,7 +401,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 8 S (2026-2027)",
   "id": 200439,
-  "innstilling_id": -1,
+  "innstilling_id": 17566,
   "innstilling_kode": 0,
   "komite": {
     "id": "NÆRING",
@@ -410,7 +410,7 @@
   "korttittel": "Statsbudsjettet 2027 (kapitler fordelt til næringskomiteen)",
   "sak_fremmet_id": 200439,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -424,3 +424,4 @@
 - **2026-10-07** Første gang hentet
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: e2c5182ff6c06aa547412a20821f2b3dd9606f12d9018402e549de8e2b37c8bb -->
+<!-- innholds-hash: 66c57c3a81321c450f48536a0ab7c2b655912c4afc26a4b265aa296520a52955 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/5/17/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-23T15:33:42Z
+- **Sist oppdatert i arkivet:** 2026-12-09T11:38:03Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/5/17/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/5/17/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/5/17/innledning/#autoprint)
 - [Skriv ut Kapittel 17 Refusjon](https://www.dibk.no/regelverk/sak/5/17/innledning?subtype=chapter&print=true&/#autoprint)
@@ -205,3 +205,4 @@ Forskriftsbestemmelsene retter seg bare mot dokumentasjonen i refusjonssaken og 
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

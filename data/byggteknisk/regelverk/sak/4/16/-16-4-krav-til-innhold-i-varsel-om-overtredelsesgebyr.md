@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4a0ed6726f937563ca679c9e90bd5186371d91e3a261cf41ae6171c217781e70 -->
+<!-- innholds-hash: 30abe38ee56bd1d15dbca1bc7cb07a945066bb257df516dfb94ef03f154606a9 -->
 
 # § 16-4 Krav til innhold i varsel om overtredelsesgebyr
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/4/16/-16-4-krav-til-innhold-i-varsel-om-overtredelsesgebyr/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-23T15:23:08Z
+- **Sist oppdatert i arkivet:** 2026-12-09T11:24:51Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/4/16/-16-4-krav-til-innhold-i-varsel-om-overtredelsesgebyr/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/4/16/-16-4-krav-til-innhold-i-varsel-om-overtredelsesgebyr/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/4/16/-16-4-krav-til-innhold-i-varsel-om-overtredelsesgebyr/#autoprint)
 - [Skriv ut Kapittel 16 Overtredelsesgebyr](https://www.dibk.no/regelverk/sak/4/16/-16-4-krav-til-innhold-i-varsel-om-overtredelsesgebyr?subtype=chapter&print=true&/#autoprint)
@@ -203,3 +203,4 @@ Test
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

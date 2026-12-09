@@ -1,4 +1,4 @@
-<!-- innholds-hash: 95fc04aa1986eb40929009f6d353f074bb39ee67b7abc4d6530ab851ddd5ffdf -->
+<!-- innholds-hash: 4542b6596718459ea5edbb041a4891391b4005a4005ede37dec5877ef21f5284 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Riksrevisjonen, Forsvar, Politi og påtalemyndighet, Sivilombudet, Menneskerettigheter, Utviklingssamarbeid, Samfunnssikkerhet, Statsbudsjettet, Stortinget
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200441
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -93,7 +93,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 10 S (2026-2027)",
   "id": 200441,
-  "innstilling_id": -1,
+  "innstilling_id": 17568,
   "innstilling_kode": 0,
   "komite": {
     "id": "KONTROLL",
@@ -122,7 +122,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -136,3 +136,4 @@
 - **2026-10-07** Første gang hentet
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

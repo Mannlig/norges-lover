@@ -1,4 +1,4 @@
-<!-- innholds-hash: a8af0bb14a3c3f98fd760f99aacaccd5d0f3feef1df514b1bfe1d6630e48a621 -->
+<!-- innholds-hash: dcb4cec58181841285da26244f5dee76b437a5f7590be5413cb7719fc5832948 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/4/16/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-23T15:26:00Z
+- **Sist oppdatert i arkivet:** 2026-12-09T11:28:24Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/4/16/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/4/16/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/4/16/innledning/#autoprint)
 - [Skriv ut Kapittel 16 Overtredelsesgebyr](https://www.dibk.no/regelverk/sak/4/16/innledning?subtype=chapter&print=true&/#autoprint)
@@ -264,3 +264,4 @@ Vi viser til vedlagte skjema/sjekkliste til hjelp ved ileggelse av overtredelses
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

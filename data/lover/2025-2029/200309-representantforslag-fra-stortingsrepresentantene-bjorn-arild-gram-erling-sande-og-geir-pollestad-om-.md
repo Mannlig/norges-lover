@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2919f70e716183251c6c3a5b5526a0ca7ffecb9329dbf2ee3798ef6a0a841f93 -->
+<!-- innholds-hash: 1c22c500dd92dc18b4d3f1835b8769c07c31439a49dd9d8b9717061d469a53d9 -->
 
 # Representantforslag fra stortingsrepresentantene Bjørn Arild Gram, Erling Sande og Geir Pollestad om forenklinger i SkatteFUNN-ordningen
 
@@ -6,15 +6,15 @@
 
 - **Kilde:** Stortingets åpne API – https://data.stortinget.no
 - **Sak-ID:** 200309
-- **Type:** 2
+- **Type:** 1
 - **Korttittel:** Representantforslag om forenklinger i SkatteFUNN-ordningen
 - **Status:** 2
-- **Henvisning:** Dokument 8:289 S (2025-2026)
+- **Henvisning:** Dokument 8:289 S (2025-2026), Innst. 3 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Forskning, Skattefradrag, Næringsutvikling
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200309
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -107,9 +107,9 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:289 S (2025-2026)",
+  "henvisning": "Dokument 8:289 S (2025-2026), Innst. 3 S (2026-2027)",
   "id": 200309,
-  "innstilling_id": -1,
+  "innstilling_id": 17561,
   "innstilling_kode": 0,
   "komite": {
     "id": "FINANS",
@@ -138,10 +138,10 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1779141600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bjørn Arild Gram, Erling Sande og Geir Pollestad om forenklinger i SkatteFUNN-ordningen",
-  "type": 2
+  "type": 1
 }
 ```
 
@@ -176,3 +176,4 @@
 - **2026-06-03** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

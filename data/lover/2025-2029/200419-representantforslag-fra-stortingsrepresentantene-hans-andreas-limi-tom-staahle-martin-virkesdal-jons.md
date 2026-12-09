@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5bd2a04023fc7e7c1f3d087028ec9b4214744250eaf669b12e56755e7af78c75 -->
+<!-- innholds-hash: 18b09d28321e9e91332afce6f6826cc069fe33f9ca39e762f7553fc98834f3cc -->
 
 # Representantforslag fra stortingsrepresentantene Hans Andreas Limi, Tom Staahle, Martin Virkesdal Jonsterhaug, Hilde Grande, Bengt Rune Strifeldt og Sylvi Listhaug om permanent fritak for CO2-avgift for fiskeflåten
 
@@ -6,15 +6,15 @@
 
 - **Kilde:** Stortingets åpne API – https://data.stortinget.no
 - **Sak-ID:** 200419
-- **Type:** 2
+- **Type:** 1
 - **Korttittel:** Representantforslag om permanent fritak for CO2-avgift for fiskeflåten
 - **Status:** 2
-- **Henvisning:** Dokument 8:1 S (2026–2027)
+- **Henvisning:** Dokument 8:1 S (2026–2027), Innst. 3 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Fangst, Avgifter
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-19T11:00:32Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200419
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -157,9 +157,9 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:1 S (2026–2027)",
+  "henvisning": "Dokument 8:1 S (2026–2027), Innst. 3 S (2026-2027)",
   "id": 200419,
-  "innstilling_id": -1,
+  "innstilling_id": 17561,
   "innstilling_kode": 0,
   "komite": {
     "id": "FINANS",
@@ -188,10 +188,10 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791237600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Hans Andreas Limi, Tom Staahle, Martin Virkesdal Jonsterhaug, Hilde Grande, Bengt Rune Strifeldt og Sylvi Listhaug om permanent fritak for CO2-avgift for fiskeflåten",
-  "type": 2
+  "type": 1
 }
 ```
 
@@ -203,3 +203,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-19** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

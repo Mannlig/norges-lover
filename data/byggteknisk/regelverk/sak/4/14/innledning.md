@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1718fd11b4478395dc93823375870ba14cfae6feb52ccf14732e7bbf5db4322c -->
+<!-- innholds-hash: 49b9170e9f494dcc11a36bf3749f470098473931fcac140f6b67d3e2be1d2252 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/4/14/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-23T15:19:39Z
+- **Sist oppdatert i arkivet:** 2026-12-09T11:20:14Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/4/14/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/4/14/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/4/14/innledning/#autoprint)
 - [Skriv ut Kapittel 14 Kontroll av tiltak](https://www.dibk.no/regelverk/sak/4/14/innledning?subtype=chapter&print=true&/#autoprint)
@@ -230,3 +230,4 @@ Måten kontrollen skal gjennomføres på, må fremgå av kontrollforetakets ruti
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

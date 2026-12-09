@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6d84c99e2d3c5f02a3a6285caf00edef077eed74a9a41ce8fb974419d4a79da6 -->
+<!-- innholds-hash: 48715d050d068d51edffae2842a32b49ca9c90e0ef47d26e9726451e40ed171f -->
 
 # Statsrådets protokoller for tidsrommet 1. januar-30. juni 2026
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Statsrådets protokoller for tidsrommet 1. januar-30. juni 2026
 - **Status:** 2
-- **Henvisning:** None
-- **Komité:** Kommunal- og forvaltningskomiteen
+- **Henvisning:** Innst. 108 S (2026-2027)
+- **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** Regjeringen, Departementer
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
+- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200458
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -24,7 +24,7 @@
 ```json
 {
   "behandlet_sesjon_id": null,
-  "dokumentgruppe": 0,
+  "dokumentgruppe": 7,
   "emne_liste": [
     {
       "er_hovedemne": false,
@@ -42,13 +42,13 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": null,
+  "henvisning": "Innst. 108 S (2026-2027)",
   "id": 200458,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17665,
+  "innstilling_kode": 1,
   "komite": {
-    "id": "KOMMFORV",
-    "navn": "Kommunal- og forvaltningskomiteen"
+    "id": "KONTROLL",
+    "navn": "Kontroll- og konstitusjonskomiteen"
   },
   "korttittel": "Statsrådets protokoller for tidsrommet 1. januar-30. juni 2026",
   "sak_fremmet_id": 200458,
@@ -320,7 +320,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Statsrådets protokoller for tidsrommet 1. januar-30. juni 2026",
   "type": 2
@@ -335,3 +335,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-12-08** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)
