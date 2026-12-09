@@ -1,4 +1,4 @@
-<!-- innholds-hash: 89b525f9a35896bbf67b44c1e8e735f1930e865ac70f5e880b95ecf1a66a6ab6 -->
+<!-- innholds-hash: 758d565a912b56c74ee7b3ef9f7e432b23833b722ed5ccd26fee17b459ccac63 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Energi, Sysselsetting, Fiskerier, Fangst, Handel, Forurensning, Internasjonalt samarbeid, Naturvern, Forskning, Landbruk, Departementer, Kunst, Landbruksprodukter, Elektrisitet, Priser og konkurranseforhold, Statslån, Fiskeomsetning, Havbruk, Varehandel, Forbrukersaker, Utenrikshandel, Reiselivsnæring, Næringsliv, Næringsutvikling, Bergverk, Statlig eierskap, Kulturvern, Jordbruk, Husdyr, Naturskader, Reindrift, Veterinærvesen, Fylkeskommunenes økonomi, Kommunenes økonomi, Miljøvern, Kartverk, Sjøfart, Sikkerhet til sjøs, Statsforvaltning, Statseiendommer, Eu/eøs, Utviklingssamarbeid, Polarområder, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Statsbudsjettet, Folkehelse, Verftsindustri, Skogbruk, Distriktspolitikk, Industri, Frivillighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
+- **Sist oppdatert i arkivet:** 2026-12-09T15:54:39Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200439
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -409,7 +409,27 @@
   },
   "korttittel": "Statsbudsjettet 2027 (kapitler fordelt til næringskomiteen)",
   "sak_fremmet_id": 200439,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Støstad",
+      "foedselsdato": "/Date(63673200000+0100)/",
+      "fornavn": "Rune",
+      "id": "RUNSTS",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Op",
+        "navn": "Oppland"
+      },
+      "parti": {
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
@@ -424,4 +444,5 @@
 - **2026-10-07** Første gang hentet
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)

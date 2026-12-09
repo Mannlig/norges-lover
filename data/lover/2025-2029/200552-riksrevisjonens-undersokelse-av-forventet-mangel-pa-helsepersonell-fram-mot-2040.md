@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9b70a42f241f7c86231ff2fc18721ca3bea43ec521d36f2d383041dd953e98b7 -->
+<!-- innholds-hash: f642414edc9f16e26580f5e76b11fdc970707ddc1ea4daf2c8ba8301b310a5e9 -->
 
 # Riksrevisjonens undersøkelse av forventet mangel på helsepersonell fram mot 2040
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 3:6 (2026–2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Riksrevisjonen, Helsepersonell
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
+- **Sist oppdatert i arkivet:** 2026-12-09T15:54:39Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200552
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 6,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 29,
+      "navn": "Riksrevisjonen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 61,
+      "id": 64,
+      "navn": "Helsepersonell",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Dokument 3:6 (2026–2027)",
   "id": 200552,
@@ -71,3 +86,4 @@
 
 - **2026-11-26** Første gang hentet
 - **2026-12-01** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

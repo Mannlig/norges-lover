@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7ec2465212e7a2a5a489fe2e556e2e5e6dfe2c717764b0ed2d8600c331ca3023 -->
+<!-- innholds-hash: 93af307333067e2d626b3830eb294934efd4fe431f5374fac387b9df2c656c8f -->
 
 # Riksrevisjonen si undersøking av dei næringsretta innovasjonsverkemidla til Innovasjon Noreg og Noregs forskingsråd
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 3:7 (2026–2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Riksrevisjonen, Forskning, Næringsutvikling
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
+- **Sist oppdatert i arkivet:** 2026-12-09T15:54:39Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200572
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 6,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 29,
+      "navn": "Riksrevisjonen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 45,
+      "id": 45,
+      "navn": "Forskning",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 113,
+      "id": 114,
+      "navn": "Næringsutvikling",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Dokument 3:7 (2026–2027)",
   "id": 200572,
@@ -50,3 +72,4 @@
 ## Endringshistorikk
 
 - **2026-12-08** Første gang hentet
+- **2026-12-09** Innhold endret (se git-historikk for diff)

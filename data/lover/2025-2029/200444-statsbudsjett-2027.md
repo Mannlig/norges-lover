@@ -1,4 +1,4 @@
-<!-- innholds-hash: bed3b0d36fd121476bf41082bcbe55f72df86703551d9191b43b2261e2d4cb8f -->
+<!-- innholds-hash: f5507e7b8901f58ce6c9c6524afa15cb58c8574739e94bd77987abb28b301c72 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Samferdsel, Post, Forurensning, Internasjonalt samarbeid, Forskning, Vegtrafikk, Funksjonshemmede, Departementer, Forsvar, Priser og konkurranseforhold, Statslån, Banker, Jernbaner, Luftfart, Ferger, Reiselivsnæring, Statlig eierskap, Kulturvern, Fylkeskommunenes økonomi, Kommunenes økonomi, Sjøfart, Sikkerhet til sjøs, Havner, Statsforvaltning, Eu/eøs, Polarområder, Kommunikasjonsteknologi, Samfunnssikkerhet, Statsbudsjettet, Vegvesen, Distriktspolitikk, Frivillighet, Fagskoler
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-09T15:54:39Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200444
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -261,7 +261,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 13 S (2026-2027)",
   "id": 200444,
-  "innstilling_id": -1,
+  "innstilling_id": 17574,
   "innstilling_kode": 0,
   "komite": {
     "id": "SAM",
@@ -290,7 +290,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796770800000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -305,3 +305,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

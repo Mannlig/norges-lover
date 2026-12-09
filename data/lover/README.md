@@ -2,7 +2,7 @@
 
 Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger. **Dette er saksmetadata, ikke lovtekst.**
 
-**Antall dokumenter:** 2003
+**Antall dokumenter:** 2005
 
 ## Innhold
 
@@ -1472,6 +1472,7 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Samtykke til godkjennelse av EØS-komiteens beslutning nr. 228/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2023/588 om opprettelse av EUs program for sikker konnektivitet for perioden 2023–2027 og GOVSATCOM-komponenten i forordning (EU) 2021/696 om opprettelse av EUs romprogram samt inngåelse av avtale mellom Norge og EU om regler for Norges deltakelse i GOVSATCOM-komponenten av EUs romprogram og i EUs program for sikker konnektivitet, samt for tilgang til GOVSATCOM-tjenester og til offentlige tjenester i EUs program for sikker konnektivitet, undertegnet i Brussel 26. mars 2026](2025-2029/110123-samtykke-til-godkjennelse-av-eos-komiteens-beslutning-nr-2282026-om-innlemmelse-i-eos-avtalen-av-for.md)
 - [Spørsmål til skriftlig besvarelse med svar](2025-2029/110288-sporsmal-til-skriftlig-besvarelse-med-svar.md)
 - [Fordeling til komiteene av rammeområder med budsjettkapitler og utkast til romertallsvedtak vedrørende forslaget til statsbudsjett for 2027](2025-2029/110536-fordeling-til-komiteene-av-rammeomrader-med-budsjettkapitler-og-utkast-til-romertallsvedtak-vedroren.md)
+- [Valg av medlemmer og varamedlemmer til Nobelkomiteen](2025-2029/111694-valg-av-medlemmer-og-varamedlemmer-til-nobelkomiteen.md)
 - [Endringer i statsbudsjettet 2026 under Justis- og beredskapsdepartementet (operatør av redningshelikopterbasen i Tromsø mv.)](2025-2029/200002-endringer-i-statsbudsjettet-2026-under-justis-og-beredskapsdepartementet-operator-av-redningshelikop.md)
 - [Representantforslag fra stortingsrepresentantene Haagen Poppe og Anna Molberg om mer åpenhet og demokrati i kultursektoren](2025-2029/200003-representantforslag-fra-stortingsrepresentantene-haagen-poppe-og-anna-molberg-om-mer-apenhet-og-demo.md)
 - [Representantforslag fra stortingsrepresentantene Sofie Marhaug, Synne Høyforsslett og Mímir Kristjánsson om å avvikle Nysnø](2025-2029/200004-representantforslag-fra-stortingsrepresentantene-sofie-marhaug-synne-hoyforsslett-og-mímir-kristjáns.md)
@@ -2009,6 +2010,7 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Redegjørelse til Stortinget om A-krim-rapporten – Presiseringer (vedr. barne- og familieministerens redegjørelse holdt i Stortinget den 15. oktober 2026)](2025-2029/200574-redegjorelse-til-stortinget-om-a-krim-rapporten-presiseringer-vedr-barne-og-familieministerens-redeg.md)
 - [Representantforslag fra stortingsrepresentantene Sunniva Holmås Eidsvoll, Anne Lise Gjerstad Fredlund og Marian Hussein om lovfestet rett til barnehageplass for barn født i desember](2025-2029/200575-representantforslag-fra-stortingsrepresentantene-sunniva-holmas-eidsvoll-anne-lise-gjerstad-fredlund.md)
 - [Representantforslag fra stortingsrepresentantene Mari Holm Lønseth, Mahmoud Farahmand, Haagen Poppe og Anna Molberg om kraftfulle grep mot kriminelle nettverk](2025-2029/200576-representantforslag-fra-stortingsrepresentantene-mari-holm-lonseth-mahmoud-farahmand-haagen-poppe-og.md)
+- [Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen, Ingunn Skogmo-Nordvang og Erlend Wiborg om å oppheve aldersgrense for kjøreseddel](2025-2029/200577-representantforslag-fra-stortingsrepresentantene-bard-hoksrud-frank-edvard-sve-may-helen-hetland-erv.md)
 - [Grunnlovsforslag fra Ingvild Wetrhus Thorsvik, Guri Melby, Grunde Almeland, Ane Breivik, Abid Raja og Alfred Jens Bjørlo om ny § 103 (om rett til frivillig å avbryte eget svangerskap)](2025-2029/93233-grunnlovsforslag-fra-ingvild-wetrhus-thorsvik-guri-melby-grunde-almeland-ane-breivik-abid-raja-og-al.md)
 - [Grunnlovsforslag fra Michael Tetzschner om § 95 nytt tredje ledd (om at staten ikke skal kunne skatte- og avgiftsbelegge rettslig arbeid som utføres i forbindelse med saker som skal behandles av domstolene)](2025-2029/99311-grunnlovsforslag-fra-michael-tetzschner-om-95-nytt-tredje-ledd-om-at-staten-ikke-skal-kunne-skatte-o.md)
 - [Grunnlovsforslag fra Michael Tetzschner og Morten Wold om endring i § 98 (om forbud mot uforholdsmessig inngrep overfor den enkelte)](2025-2029/99312-grunnlovsforslag-fra-michael-tetzschner-og-morten-wold-om-endring-i-98-om-forbud-mot-uforholdsmessig.md)
