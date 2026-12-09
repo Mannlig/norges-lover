@@ -1,4 +1,4 @@
-<!-- innholds-hash: c438e1a2a649fb1ab6697889be6032886a04d2db5bbeae3f0afc6e1f7ab45503 -->
+<!-- innholds-hash: 1f3ca167acd63d36335cf830be4d5cabbd820c69571f7ede08c37aa71ecec6f4 -->
 
 # A Innhold i EU-samsvarserklæringen for sikkerhetskomponenter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/a-innhold-i-eu-samsvarserklaringen-for-sikkerhetskomponenter/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:30:39Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:43:55Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/a-innhold-i-eu-samsvarserklaringen-for-sikkerhetskomponenter/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/a-innhold-i-eu-samsvarserklaringen-for-sikkerhetskomponenter/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/a-innhold-i-eu-samsvarserklaringen-for-sikkerhetskomponenter/#autoprint)
 - [Skriv ut Vedlegg II. EU-samsvarserklæring](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/a-innhold-i-eu-samsvarserklaringen-for-sikkerhetskomponenter?subtype=chapter&print=true&/#autoprint)
@@ -155,3 +155,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

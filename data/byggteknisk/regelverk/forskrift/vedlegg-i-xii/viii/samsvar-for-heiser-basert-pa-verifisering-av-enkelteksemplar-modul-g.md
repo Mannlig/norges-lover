@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2fd02b196f91d6cc668cb6a87060f97c395c9b4d14953f51a70d97295fe5d7a4 -->
+<!-- innholds-hash: 71f88967af76349260207b7ee2c0004cac6b8cdc8fe54851a78f5e492b275c33 -->
 
 # Samsvar for heiser basert på verifisering av enkelteksemplar (modul G)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/viii/samsvar-for-heiser-basert-pa-verifisering-av-enkelteksemplar-modul-g/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:36:57Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:51:55Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/viii/samsvar-for-heiser-basert-pa-verifisering-av-enkelteksemplar-modul-g/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/viii/samsvar-for-heiser-basert-pa-verifisering-av-enkelteksemplar-modul-g/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/viii/samsvar-for-heiser-basert-pa-verifisering-av-enkelteksemplar-modul-g/#autoprint)
 - [Skriv ut Vedlegg VIII. Samsvar for heiser basert på verifisering av enkelteksemplar (modul G)](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/viii/samsvar-for-heiser-basert-pa-verifisering-av-enkelteksemplar-modul-g?subtype=chapter&print=true&/#autoprint)
@@ -173,3 +173,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0352fa6d56887f25e06aa0b032bdcfd0bff94191dcff73a0a48ca78a0f92c87d -->
+<!-- innholds-hash: 5383524b4566f0c2d1716f86babea41e217672a205f449ce89e222056006e942 -->
 
 # Sluttkontroll av heiser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/v2/sluttkontroll-av-heiser/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:34:50Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:49:15Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/v2/sluttkontroll-av-heiser/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/v2/sluttkontroll-av-heiser/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/v2/sluttkontroll-av-heiser/#autoprint)
 - [Skriv ut Vedlegg V. Sluttkontroll av heiser](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/v2/sluttkontroll-av-heiser?subtype=chapter&print=true&/#autoprint)
@@ -171,3 +171,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

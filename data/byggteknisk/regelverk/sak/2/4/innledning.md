@@ -1,4 +1,4 @@
-<!-- innholds-hash: 02fffbbf3ff29975ac46f87088b239768b75f8162777ab55e2c91700969cc372 -->
+<!-- innholds-hash: 454d19fd61657bcf39f1f6f32d343987865f2aefaafda5b1f5772334056b0e1d -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/2/4/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:25:40Z
+- **Sist oppdatert i arkivet:** 2026-12-09T03:37:23Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/2/4/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/2/4/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/2/4/innledning/#autoprint)
 - [Skriv ut Kapittel 4 Tiltak som er unntatt fra byggesaksbehandling](https://www.dibk.no/regelverk/sak/2/4/innledning?subtype=chapter&print=true&/#autoprint)
@@ -216,3 +216,4 @@ Unntaket i pbl. § 20-8 må også ses i sammenheng med pbl. § 1-6 tredje som gi
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

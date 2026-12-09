@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9dcb7d4833f1ab634c57e45c2a9bce615de82d0d7baa363e22bebcd4614ee49c -->
+<!-- innholds-hash: 759fd7854397006ffa4516a310ab0e9ba3ae559af50c2e0566c5dadcdbd34838 -->
 
 # Typesamsvar for heiser basert på kvalitetssikring av produktet (modul E)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/x/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produktet-modul-e/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:37:39Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:52:50Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/x/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produktet-modul-e/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/x/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produktet-modul-e/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/x/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produktet-modul-e/#autoprint)
 - [Skriv ut Vedlegg X. Typesamsvar for heiser basert på kvalitetssikring av produktet (modul E)](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/x/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produktet-modul-e?subtype=chapter&print=true&/#autoprint)
@@ -199,3 +199,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

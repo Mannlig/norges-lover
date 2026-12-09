@@ -1,4 +1,4 @@
-<!-- innholds-hash: 583ecb2eead724a0de8b44b056d6c17ac70167b1d1ec9721d81f681742894af0 -->
+<!-- innholds-hash: 54d0ceb5b4959ba1b6fdf4b9e6ca77a28fde7a90b92177d234698123bfaed168 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/2/5/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:28:28Z
+- **Sist oppdatert i arkivet:** 2026-12-09T03:40:51Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/2/5/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/2/5/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/2/5/innledning/#autoprint)
 - [Skriv ut Kapittel 5 Søknad og dokumentasjon](https://www.dibk.no/regelverk/sak/2/5/innledning?subtype=chapter&print=true&/#autoprint)
@@ -225,3 +225,4 @@ Pbl. § 21-2 sjette ledd angir hvem som kan søke om opprettelse av ny grunneien
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 486beb8fb1b257a6e7af95c85fcac719c259dfc160258e4d882bbc9d3b1769b9 -->
+<!-- innholds-hash: 1420bff99a84f5991eee275ab7ca4e0694dbf29a512e4d2c1ee75b6991e9935e -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/3/13/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:59:15Z
+- **Sist oppdatert i arkivet:** 2026-12-09T04:19:53Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/3/13/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/3/13/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/3/13/innledning/#autoprint)
 - [Skriv ut Kapittel 13 Sentral godkjenning for ansvarsrett](https://www.dibk.no/regelverk/sak/3/13/innledning?subtype=chapter&print=true&/#autoprint)
@@ -213,3 +213,4 @@ Klage på eventuell avslag på sentral godkjenning og/eller tilbaketrekking av s
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

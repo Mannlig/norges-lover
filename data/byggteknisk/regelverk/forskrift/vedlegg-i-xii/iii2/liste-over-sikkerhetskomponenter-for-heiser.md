@@ -1,4 +1,4 @@
-<!-- innholds-hash: a23f4d3e745ed976a63d29fd6933197ab2ae50fc8bf5e2992da140143ae59dd6 -->
+<!-- innholds-hash: 918ed6c350c7942593e91181ea95df618a40fa98c7f1d3e47d2ad8b4a605f65e -->
 
 # Liste over sikkerhetskomponenter for heiser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iii2/liste-over-sikkerhetskomponenter-for-heiser/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:32:03Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:45:41Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iii2/liste-over-sikkerhetskomponenter-for-heiser/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iii2/liste-over-sikkerhetskomponenter-for-heiser/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iii2/liste-over-sikkerhetskomponenter-for-heiser/#autoprint)
 - [Skriv ut Vedlegg III. Liste over sikkerhetskomponenter for heiser](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iii2/liste-over-sikkerhetskomponenter-for-heiser?subtype=chapter&print=true&/#autoprint)
@@ -145,3 +145,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

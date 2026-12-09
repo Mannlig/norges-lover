@@ -1,4 +1,4 @@
-<!-- innholds-hash: 72f3db35d7f8dea6f859a61de973b1a55ea1dd28c0795a62c9d3323688d7f85b -->
+<!-- innholds-hash: a725e0454fc250bb3dec24d4e134066bacf2e5508c0a380e2825a1b03cabee02 -->
 
 # Bruk av organisatoriske sikringstiltak for flom, stormflo og skred
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/horinger/hoyringar/bruk-av-organisatoriske-sikringstiltak-for-flom-stormflo-og-skred/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-12-01T05:00:36Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:56:25Z
 
 ## Innhold
 
@@ -17,7 +17,7 @@
 
 ## Bruk av organisatoriske sikringstiltak for flom, stormflo og skred
 
-- Høring åpnet 06.06.2025 Høringsbrev På oppdrag fra Kommunal- og distriktsdepartementet (KDD) sender Direktoratet for byggkvalitet på høring forslag om endring av byggteknisk forskrift (TEK17) kapittel 7 Sikkerhet mot naturpåkjenninger, når det gjelder bruk av organisatoriske sikringstiltak. Høringsforslaget innebærer at det i særskilte tilfeller åpnes for å oppfylle kravene til sikkerhet mot flom, stormflo og skred ved bruk av organisatoriske tiltak, som et supplement til permanente sikringstiltak. Formålet med endringene er å legge til rette for utvikling av lokalsamfunn og å tilrettelegge for verdiskaping i områder med naturfarer. Høringssvar ønskes mottatt i [direktoratets elektroniske høringsløsning](https://hoering.dibk.no/hoering/3507). Vi ber om at høringsinstansene bare gir innspill til forslagene som er på høring. Alle som ønsker kan sende inn høringsuttalelse selv om de ikke står [oppført i høringslisten.](https://www.dibk.no/regelverk/horinger/hoyringar/bruk-av-organisatoriske-sikringstiltak-for-flom-stormflo-og-skred/_/error/404?message=Not+Found.+31rvfa5ate8d0r12s3jcv8iopd) Høringsfrist Høringsfristen er 3. oktober 2025. Spørsmål til høringen kan rettes til fagdirektør Marit Langen. Med hilsen Per-Arne Horne direktør Hanne Kofstadmoen enhetsdirektør [Les høringsdokumentene](https://hoering.dibk.no/hoering/3507)
+- Høring åpnet 06.06.2025 Høringsbrev På oppdrag fra Kommunal- og distriktsdepartementet (KDD) sender Direktoratet for byggkvalitet på høring forslag om endring av byggteknisk forskrift (TEK17) kapittel 7 Sikkerhet mot naturpåkjenninger, når det gjelder bruk av organisatoriske sikringstiltak. Høringsforslaget innebærer at det i særskilte tilfeller åpnes for å oppfylle kravene til sikkerhet mot flom, stormflo og skred ved bruk av organisatoriske tiltak, som et supplement til permanente sikringstiltak. Formålet med endringene er å legge til rette for utvikling av lokalsamfunn og å tilrettelegge for verdiskaping i områder med naturfarer. Høringssvar ønskes mottatt i [direktoratets elektroniske høringsløsning](https://hoering.dibk.no/hoering/3507). Vi ber om at høringsinstansene bare gir innspill til forslagene som er på høring. Alle som ønsker kan sende inn høringsuttalelse selv om de ikke står [oppført i høringslisten.](https://www.dibk.no/regelverk/horinger/hoyringar/bruk-av-organisatoriske-sikringstiltak-for-flom-stormflo-og-skred/_/error/404?message=Not+Found.+4d87jto0fi9848qmhdgme5v2i2) Høringsfrist Høringsfristen er 3. oktober 2025. Spørsmål til høringen kan rettes til fagdirektør Marit Langen. Med hilsen Per-Arne Horne direktør Hanne Kofstadmoen enhetsdirektør [Les høringsdokumentene](https://hoering.dibk.no/hoering/3507)
 - Høringsfrist 03.10.2025 Vi har mottatt 36 svar. Høringen er nå avsluttet. Les svarene Lukk svarene Offentlig instans 28 svar Svar med merknader Svar uten merknader Organisasjon/virksomhet 8 svar Svar med merknader
   - 10.11.2025 [Akershus fylkesting](https://hoering.dibk.no/hoering/3507/uttalelse/e47e0f2a-382c-4f1a-883b-26d8cf1c036d)
   - 23.10.2025 [Trondheim kommune](https://hoering.dibk.no/hoering/3507/uttalelse/700af4ed-2400-4a83-af3b-f323a9b2575e)
@@ -71,3 +71,4 @@
 - **2026-11-15** Innhold endret (se git-historikk for diff)
 - **2026-11-23** Innhold endret (se git-historikk for diff)
 - **2026-12-01** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

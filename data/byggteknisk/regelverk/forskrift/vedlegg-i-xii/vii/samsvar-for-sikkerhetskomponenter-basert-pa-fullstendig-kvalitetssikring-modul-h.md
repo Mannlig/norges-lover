@@ -1,4 +1,4 @@
-<!-- innholds-hash: e761bd07f0d0b8e3d53b7c8bde5d1395a89389204401fcfbdead8a59aa82a76f -->
+<!-- innholds-hash: af08f735360fe52fc391360f4a78d4bae410eb439ffcc76046e1e4433b57e805 -->
 
 # Samsvar for sikkerhetskomponenter basert på fullstendig kvalitetssikring (modul H)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vii/samsvar-for-sikkerhetskomponenter-basert-pa-fullstendig-kvalitetssikring-modul-h/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:36:17Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:50:59Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vii/samsvar-for-sikkerhetskomponenter-basert-pa-fullstendig-kvalitetssikring-modul-h/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vii/samsvar-for-sikkerhetskomponenter-basert-pa-fullstendig-kvalitetssikring-modul-h/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vii/samsvar-for-sikkerhetskomponenter-basert-pa-fullstendig-kvalitetssikring-modul-h/#autoprint)
 - [Skriv ut Vedlegg VII. Samsvar for sikkerhetskomponenter basert på fullstendig kvalitetssikring (modul H)](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vii/samsvar-for-sikkerhetskomponenter-basert-pa-fullstendig-kvalitetssikring-modul-h?subtype=chapter&print=true&/#autoprint)
@@ -205,3 +205,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

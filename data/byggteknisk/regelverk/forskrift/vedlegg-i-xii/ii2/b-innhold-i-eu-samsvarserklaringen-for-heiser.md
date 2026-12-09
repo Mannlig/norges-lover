@@ -1,4 +1,4 @@
-<!-- innholds-hash: b1b30a7eff45c7fd9f8ece76808ccc1ae5e4a27da3d4198a779681de70693380 -->
+<!-- innholds-hash: a9b17130af7a32f3b26d5caa8d7b1c5d77f312d53e54f368250b1ddf3bcb8b31 -->
 
 # B Innhold i EU-samsvarserklæringen for heiser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/b-innhold-i-eu-samsvarserklaringen-for-heiser/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:31:20Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:44:49Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/b-innhold-i-eu-samsvarserklaringen-for-heiser/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/b-innhold-i-eu-samsvarserklaringen-for-heiser/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/b-innhold-i-eu-samsvarserklaringen-for-heiser/#autoprint)
 - [Skriv ut Vedlegg II. EU-samsvarserklæring](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ii2/b-innhold-i-eu-samsvarserklaringen-for-heiser?subtype=chapter&print=true&/#autoprint)
@@ -155,3 +155,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

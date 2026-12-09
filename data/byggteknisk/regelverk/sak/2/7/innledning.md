@@ -1,4 +1,4 @@
-<!-- innholds-hash: d1d8c27b9011a987e8d16cf4f85421eea5b22a88b1845a7365bf30127a7f9da2 -->
+<!-- innholds-hash: b897df6e610792e49e85690617a1f7276a77a78dd7ba85353379f89835a6fb08 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/2/7/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:39:46Z
+- **Sist oppdatert i arkivet:** 2026-12-09T03:55:09Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/2/7/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/2/7/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/2/7/innledning/#autoprint)
 - [Skriv ut Kapittel 7 Tidsfrister for saksbehandling](https://www.dibk.no/regelverk/sak/2/7/innledning?subtype=chapter&print=true&/#autoprint)
@@ -218,3 +218,4 @@ Det følger av pbl. § 19-2 og § 21-7 første ledd annet punktum at det kan bli
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

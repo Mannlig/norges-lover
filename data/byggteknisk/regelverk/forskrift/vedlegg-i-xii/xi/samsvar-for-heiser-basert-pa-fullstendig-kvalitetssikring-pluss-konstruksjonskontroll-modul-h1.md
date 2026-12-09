@@ -1,4 +1,4 @@
-<!-- innholds-hash: c21e939a276892784b19949fa4d4e084d836ee1d827d29f5bff4d981575b6bc5 -->
+<!-- innholds-hash: f46c59c2ddfd669c1671dd82a135be62e2359bfdc7fe0f04a7e0563e26a7c581 -->
 
 # Samsvar for heiser basert på fullstendig kvalitetssikring pluss konstruksjonskontroll (modul H1)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xi/samsvar-for-heiser-basert-pa-fullstendig-kvalitetssikring-pluss-konstruksjonskontroll-modul-h1/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:38:20Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:53:44Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xi/samsvar-for-heiser-basert-pa-fullstendig-kvalitetssikring-pluss-konstruksjonskontroll-modul-h1/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xi/samsvar-for-heiser-basert-pa-fullstendig-kvalitetssikring-pluss-konstruksjonskontroll-modul-h1/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xi/samsvar-for-heiser-basert-pa-fullstendig-kvalitetssikring-pluss-konstruksjonskontroll-modul-h1/#autoprint)
 - [Skriv ut Vedlegg XI. Samsvar for heiser basert på fullstendig kvalitetssikring pluss konstruksjonskontroll (modul H1)](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xi/samsvar-for-heiser-basert-pa-fullstendig-kvalitetssikring-pluss-konstruksjonskontroll-modul-h1?subtype=chapter&print=true&/#autoprint)
@@ -213,3 +213,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

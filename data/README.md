@@ -5,7 +5,7 @@ Hver mappe har sin egen README.md med full innholdsliste.
 | Mappe | Innhold | Dokumenter |
 |---|---|---|
 | [`lover/`](lover/) | Stortinget | 2003 |
-| [`skatt/`](skatt/) | Skatteetaten | 28575 |
+| [`skatt/`](skatt/) | Skatteetaten | 28684 |
 | [`byggteknisk/`](byggteknisk/) | DiBK (byggteknisk) | 738 |
 | [`nav/`](nav/) | NAV | 12180 |
 | [`arbeidstilsynet/`](arbeidstilsynet/) | Arbeidstilsynet | 173 |

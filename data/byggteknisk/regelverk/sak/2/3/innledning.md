@@ -1,4 +1,4 @@
-<!-- innholds-hash: ab7d5d1d14cf493110c09b4ea52cbdd05f65a2b95fece269fc65270814c9b635 -->
+<!-- innholds-hash: 6f561ba996151fc711c71df63baf39d54bb1f943f70811696ac3947dfe421791 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/2/3/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:20:02Z
+- **Sist oppdatert i arkivet:** 2026-12-09T03:31:03Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/2/3/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/2/3/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/2/3/innledning/#autoprint)
 - [Skriv ut Kapittel 3 Tiltak som krever søknad og tillatelse og som kan forestås av tiltakshaver](https://www.dibk.no/regelverk/sak/2/3/innledning?subtype=chapter&print=true&/#autoprint)
@@ -239,3 +239,4 @@ Kommunens avgjørelse etter dette alternativet anses som prosessledende og kan i
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

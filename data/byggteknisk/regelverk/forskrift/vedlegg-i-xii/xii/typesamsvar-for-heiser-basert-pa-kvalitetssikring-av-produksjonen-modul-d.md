@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8e0c9285d78b6076aeeda2a56a995917286af78494f54a6d5c836bcad13e0a0e -->
+<!-- innholds-hash: e2d39fc73be8387698510a10ef77409a3a8c0311f79fe13510b57aaaefd62129 -->
 
 # Typesamsvar for heiser basert på kvalitetssikring av produksjonen (modul D)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xii/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produksjonen-modul-d/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:39:03Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:54:38Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xii/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produksjonen-modul-d/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xii/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produksjonen-modul-d/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xii/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produksjonen-modul-d/#autoprint)
 - [Skriv ut Vedlegg XII. Typesamsvar for heiser basert på kvalitetssikring av produksjonen (modul D)](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/xii/typesamsvar-for-heiser-basert-pa-kvalitetssikring-av-produksjonen-modul-d?subtype=chapter&print=true&/#autoprint)
@@ -199,3 +199,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

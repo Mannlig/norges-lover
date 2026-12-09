@@ -1,4 +1,4 @@
-<!-- innholds-hash: 72a35c7859fda75f2dc6976428405d416a985b1d814117f340173dd0f6077808 -->
+<!-- innholds-hash: 00b553a1316bbf95452e104dde7626a0dda547fd3be6cbd95514c9c0ed6fc081 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/1/1/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:15:51Z
+- **Sist oppdatert i arkivet:** 2026-12-09T03:25:41Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/1/1/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/1/1/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/1/1/innledning/#autoprint)
 - [Skriv ut Kapittel 1 Generelle bestemmelser](https://www.dibk.no/regelverk/sak/1/1/innledning?subtype=chapter&print=true&/#autoprint)
@@ -210,3 +210,4 @@ Det er også gitt en generell bestemmelse om opplysningsplikt. Det er i forskrif
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

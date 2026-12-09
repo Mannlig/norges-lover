@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9595ff12fbdcee7fc20a110ded14830989584aec9a1b9140e06be2e70c002ddd -->
+<!-- innholds-hash: b89bd24e52b1b6a055e4e63455b9b1d1637c85b9aacca2f9f5a4a646beee4e27 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/3/9/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-23T00:02:43Z
+- **Sist oppdatert i arkivet:** 2026-12-09T04:24:24Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/3/9/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/3/9/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/3/9/innledning/#autoprint)
 - [Skriv ut Kapittel 9 Foretak og tiltaksklasser](https://www.dibk.no/regelverk/sak/3/9/innledning?subtype=chapter&print=true&/#autoprint)
@@ -209,3 +209,4 @@ Krav til kvalitetssikring er derimot forskjellige. Kvalitetssikringsrutiner skal
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

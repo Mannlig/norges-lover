@@ -1,4 +1,4 @@
-<!-- innholds-hash: d5f0c2939c1ca9a6988d18e34837fac20badc8afa692077c30382f64c4da7537 -->
+<!-- innholds-hash: bf6abcf13634588e9b2ae19f06f3cacd04dc83e0de643696666a0c54058ad8c4 -->
 
 # Typesamsvar basert på stikkprøvekontroll for sikkerhetskomponenter (modul C 2)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ix/typesamsvar-basert-pa-stikkprovekontroll-for-sikkerhetskomponenter-modul-c-2/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:34:08Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:48:19Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ix/typesamsvar-basert-pa-stikkprovekontroll-for-sikkerhetskomponenter-modul-c-2/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ix/typesamsvar-basert-pa-stikkprovekontroll-for-sikkerhetskomponenter-modul-c-2/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ix/typesamsvar-basert-pa-stikkprovekontroll-for-sikkerhetskomponenter-modul-c-2/#autoprint)
 - [Skriv ut Vedlegg IX. Typesamsvar basert på stikkprøvekontroll for sikkerhetskomponenter (modul C 2)](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/ix/typesamsvar-basert-pa-stikkprovekontroll-for-sikkerhetskomponenter-modul-c-2?subtype=chapter&print=true&/#autoprint)
@@ -149,3 +149,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

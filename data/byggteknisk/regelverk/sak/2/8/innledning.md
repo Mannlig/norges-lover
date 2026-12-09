@@ -1,4 +1,4 @@
-<!-- innholds-hash: 95cd8a21bd05414d275ea08a4a7a0244f61773894cb0afbb73efca2ea07401e2 -->
+<!-- innholds-hash: ed3931f20af2108fea22349bcfdd1eb6568f5a328fb53de56ef1b926c61ebe56 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/2/8/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:40:26Z
+- **Sist oppdatert i arkivet:** 2026-12-09T03:56:01Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/2/8/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/2/8/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/2/8/innledning/#autoprint)
 - [Skriv ut Kapittel 8 Ferdigstillelse](https://www.dibk.no/regelverk/sak/2/8/innledning?subtype=chapter&print=true&/#autoprint)
@@ -214,3 +214,4 @@ Ansvar for ansvarlige foretak opphører formelt ved ferdigattest. I pbl. § 23-3
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

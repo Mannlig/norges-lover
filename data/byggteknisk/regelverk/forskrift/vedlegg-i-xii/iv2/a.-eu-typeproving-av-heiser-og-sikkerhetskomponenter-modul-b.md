@@ -1,4 +1,4 @@
-<!-- innholds-hash: 475dfeb5d203495f2bff8d063ebc3baabdb32d21193dcc45c47af768eb11bc78 -->
+<!-- innholds-hash: c6af8e5bdacb59e8d6abe4cf88e61e28df33391a7175fcaf6238765fecfff992 -->
 
 # A. EU-typeprøving av sikkerhetskomponenter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iv2/a.-eu-typeproving-av-heiser-og-sikkerhetskomponenter-modul-b/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:32:45Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:46:36Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iv2/a.-eu-typeproving-av-heiser-og-sikkerhetskomponenter-modul-b/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iv2/a.-eu-typeproving-av-heiser-og-sikkerhetskomponenter-modul-b/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iv2/a.-eu-typeproving-av-heiser-og-sikkerhetskomponenter-modul-b/#autoprint)
 - [Skriv ut Vedlegg IV. EU-typeprøving av heiser og sikkerhetskomponenter (modul B)](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/iv2/a.-eu-typeproving-av-heiser-og-sikkerhetskomponenter-modul-b?subtype=chapter&print=true&/#autoprint)
@@ -183,3 +183,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

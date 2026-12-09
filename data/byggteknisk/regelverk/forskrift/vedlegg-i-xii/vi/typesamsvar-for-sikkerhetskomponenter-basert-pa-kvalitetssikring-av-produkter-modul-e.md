@@ -1,4 +1,4 @@
-<!-- innholds-hash: a5bb5457d5ad8aea7e6c02636b4dfcb1c67a1589008fdbc1cd2fc337af7f72ee -->
+<!-- innholds-hash: 4052a7a08248302f82367b945e306d517032e9f0e05d2c3147efd22e0f657559 -->
 
 # Typesamsvar for sikkerhetskomponenter basert på kvalitetssikring av produkter (modul E)
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vi/typesamsvar-for-sikkerhetskomponenter-basert-pa-kvalitetssikring-av-produkter-modul-e/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T07:35:33Z
+- **Sist oppdatert i arkivet:** 2026-12-09T02:50:07Z
 
 ## Innhold
 
@@ -100,9 +100,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vi/typesamsvar-for-sikkerhetskomponenter-basert-pa-kvalitetssikring-av-produkter-modul-e/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vi/typesamsvar-for-sikkerhetskomponenter-basert-pa-kvalitetssikring-av-produkter-modul-e/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vi/typesamsvar-for-sikkerhetskomponenter-basert-pa-kvalitetssikring-av-produkter-modul-e/#autoprint)
 - [Skriv ut Vedlegg VI. Typesamsvar for sikkerhetskomponenter basert på kvalitetssikring av produkter (modul E)](https://www.dibk.no/regelverk/forskrift/vedlegg-i-xii/vi/typesamsvar-for-sikkerhetskomponenter-basert-pa-kvalitetssikring-av-produkter-modul-e?subtype=chapter&print=true&/#autoprint)
@@ -199,3 +199,4 @@ Test
 
 - **2026-05-18** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: cfefff4803557bd76d46300d73e278c4fb1e32138145b54d6fd4d368cc6f6f13 -->
+<!-- innholds-hash: a5f913b7b65e91755590319c903744ec18497468f9234fc187b8b1609e924fe0 -->
 
 # Innledning
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/sak/3/10/innledning/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-22T23:42:31Z
+- **Sist oppdatert i arkivet:** 2026-12-09T03:58:37Z
 
 ## Innhold
 
@@ -175,9 +175,9 @@ Søk
 
 Lenke kopiert til utklippstavlen
 
-Forrige
+[Forrige](https://www.dibk.no/regelverk/sak/3/10/innledning/)
 
-Neste
+[Neste](https://www.dibk.no/regelverk/sak/3/10/innledning/)
 
 - [Skriv ut denne siden](https://www.dibk.no/regelverk/sak/3/10/innledning/#autoprint)
 - [Skriv ut Kapittel 10 Krav til kvalitetssikring](https://www.dibk.no/regelverk/sak/3/10/innledning?subtype=chapter&print=true&/#autoprint)
@@ -205,3 +205,4 @@ Tidligere krav om styringssystem er erstattet av krav om kvalitetssikringsrutine
 - **2026-05-19** Første gang hentet
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
+- **2026-12-09** Innhold endret (se git-historikk for diff)
