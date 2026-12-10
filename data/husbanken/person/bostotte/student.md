@@ -1,4 +1,4 @@
-<!-- innholds-hash: b262bbf2dd9c285dc5442ead174cf5d667a28d02b69fe917102d4f93b8025acb -->
+<!-- innholds-hash: da71aa60cd8179bead16a172e8e53dd3f7bda565ed970e690b162a8c17cbd0f4 -->
 
 # Om studenter, elever og lærlinger
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/student/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:43:44Z
+- **Sist oppdatert i arkivet:** 2026-12-10T03:04:05Z
 
 ## Innhold
 
@@ -30,7 +30,7 @@ Du kan klage hvis det er brukt feil opplysninger om studentstatus i vedtaket dit
 
 ### Unntaksregler for studenter, elever og lærlinger
 
-Sist oppdatert: 07.08.2026
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/student/) av norges-lover-bot.*
@@ -38,3 +38,4 @@ Sist oppdatert: 07.08.2026
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

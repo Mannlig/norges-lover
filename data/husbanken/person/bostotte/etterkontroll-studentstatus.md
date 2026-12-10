@@ -1,4 +1,4 @@
-<!-- innholds-hash: e8c25aff3356f4b6cb9ee595e43bdcf83f024ad37713b1ea459e3e8403981049 -->
+<!-- innholds-hash: 1f9d19c3ce37840dd3970dd02c5dc5783c4cec796d4361f05eea0f6458b08cf5 -->
 
 # Etterkontroll av studentstatus
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/etterkontroll-studentstatus/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:39:38Z
+- **Sist oppdatert i arkivet:** 2026-12-10T03:00:01Z
 
 ## Innhold
 
@@ -22,7 +22,7 @@ Hvis den årlige kontrollen viser at du eller andre i husstanden var student og 
 
 ### Saksgang ved etterkontroll av studentstatus
 
-Sist oppdatert: 23.04.2025
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/etterkontroll-studentstatus/) av norges-lover-bot.*
@@ -30,3 +30,4 @@ Sist oppdatert: 23.04.2025
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

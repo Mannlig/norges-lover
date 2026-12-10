@@ -1,4 +1,4 @@
-<!-- innholds-hash: b6cc80f87d20218b8bbb562a7f8660759e34366c1a5c098eaad65adaca3c676d -->
+<!-- innholds-hash: 0d0e115e6ce4ed9db2d6490717df0c47a2d273a4056d80ebfecd7bdf1184b9c1 -->
 
 # Om personvern for deg som søker bostøtte
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/taushetsplikt-og-personvern/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:44:13Z
+- **Sist oppdatert i arkivet:** 2026-12-10T03:04:35Z
 
 ## Innhold
 
@@ -24,7 +24,7 @@ Har du spørsmål om hvordan Husbanken behandler personopplysninger om deg, kan 
 
 Vær oppmerksom på at vanlig e-post er usikret og ukryptert. Vi oppfordrer deg derfor til ikke å sende taushetsbelagte og sensitive opplysninger på e-post.
 
-Sist oppdatert: 19.09.2025
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/taushetsplikt-og-personvern/) av norges-lover-bot.*
@@ -32,3 +32,4 @@ Sist oppdatert: 19.09.2025
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

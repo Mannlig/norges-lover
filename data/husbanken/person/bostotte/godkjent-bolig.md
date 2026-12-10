@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2eb1c3e88feac01290b9956fb9430e89acf97ad1c081bbb3a40db47f181b1d46 -->
+<!-- innholds-hash: 9b395eec42a36882d8276453b2fb0ca94a0bd51b9337f29d413f6d7430bd073a -->
 
 # Hva slags bolig kan du få bostøtte til?
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/godkjent-bolig/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:42:39Z
+- **Sist oppdatert i arkivet:** 2026-12-10T03:03:04Z
 
 ## Innhold
 
@@ -48,7 +48,7 @@ Det er ikke krav om eget kjøkken, men du må ha en kjøkkenkrok, hybelkjøkken 
 
 Boligen skal ha plass til seng og sittegruppe. Det er ikke krav om eget soverom.
 
-Sist oppdatert: 11.08.2025
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/godkjent-bolig/) av norges-lover-bot.*
@@ -56,3 +56,4 @@ Sist oppdatert: 11.08.2025
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

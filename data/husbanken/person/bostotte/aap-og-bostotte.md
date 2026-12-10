@@ -1,4 +1,4 @@
-<!-- innholds-hash: 71488305ba8ab4737bdac860965ac93fe8cb5df42f1a350c7409162761f4e8b4 -->
+<!-- innholds-hash: 78c14bb7abaab5061dcbd5b5d352fb0fcb823056d74d96f5f79256097b9822a3 -->
 
 # AAP, dagpenger og bostøtte
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/aap-og-bostotte/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:38:40Z
+- **Sist oppdatert i arkivet:** 2026-12-10T02:58:59Z
 
 ## Innhold
 
@@ -20,7 +20,7 @@ Når det skjer, regner vi med to tredjedeler av den samlede utbetalingen som inn
 
 [Les mer om inntektene vi bruker i beregningen](https://www.husbanken.no/person/bostotte/inntektsgrunnlaget/)
 
-Sist oppdatert: 21.05.2025
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/aap-og-bostotte/) av norges-lover-bot.*
@@ -28,3 +28,4 @@ Sist oppdatert: 21.05.2025
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

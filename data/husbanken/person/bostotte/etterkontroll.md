@@ -1,4 +1,4 @@
-<!-- innholds-hash: b98b31a008b7f0cdc7e6b09c555687ca7297cd7a2769fa75c703d911f264f128 -->
+<!-- innholds-hash: a84221ef2530112de10ddadb655d743b2a9cd0efbebacccb21e8a131bd654f5c -->
 
 # Etterkontroll av inntekt
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/etterkontroll/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:40:07Z
+- **Sist oppdatert i arkivet:** 2026-12-10T03:00:33Z
 
 ## Innhold
 
@@ -18,7 +18,7 @@ Hvis du har spørsmål om brevene du har fått i forbindelse med etterkontroll k
 
 ### Saksgang ved etterkontroll av inntekt
 
-Sist oppdatert: 23.04.2025
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/etterkontroll/) av norges-lover-bot.*
@@ -26,3 +26,4 @@ Sist oppdatert: 23.04.2025
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

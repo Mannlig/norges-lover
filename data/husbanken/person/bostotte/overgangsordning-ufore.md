@@ -1,4 +1,4 @@
-<!-- innholds-hash: ccc3dccf5b0bff5233b7dc72a0f3ddcc78ecd2394d7912a5ee7102d7697f426d -->
+<!-- innholds-hash: e8f3940ab5f67f7e35168b215827e492258b6ce2beee04e4b58cb31d67c1f340 -->
 
 # Overgangsordning for uføre
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/overgangsordning-ufore/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:38:09Z
+- **Sist oppdatert i arkivet:** 2026-12-10T02:58:28Z
 
 ## Innhold
 
@@ -24,7 +24,7 @@ Overgangsordningen gjelder kun uføretrygdede som mottok bostøtte i desember 20
 
 Uføre i overgangsordningen får ett trekk i inntekten før beregningen av bostøtte. Trekket er differansen mellom brutto uførepensjon i desember 2014 og brutto uføretrygd i januar 2015. Trekket ble oppjustert med 3,43 i 2017.
 
-Sist oppdatert: 20.12.2021
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/overgangsordning-ufore/) av norges-lover-bot.*
@@ -32,3 +32,4 @@ Sist oppdatert: 20.12.2021
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

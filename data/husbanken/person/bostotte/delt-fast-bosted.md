@@ -1,4 +1,4 @@
-<!-- innholds-hash: 14ee139a6ad9ae31a16bfc39bdfde7d525e801551e8492cac0fa7ad8be644f61 -->
+<!-- innholds-hash: 87fa22b168d07249085f4c4d89e57a9d6672ce5b06f2cc39ea4226a5c7c5ab84 -->
 
 # Begge foreldre til barn med delt fast bosted kan få bostøtte
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/delt-fast-bosted/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:39:10Z
+- **Sist oppdatert i arkivet:** 2026-12-10T02:59:30Z
 
 ## Innhold
 
@@ -37,7 +37,7 @@ Du kan endre søknaden din ved å [logge inn i Min bostøtte](https://kundeforho
 
 [Les mer om delt fast bosted på skatteetaten.no](https://www.skatteetaten.no/person/folkeregister/fodsel-og-navnevalg/delt-fast-bosted-for-felles-barn/).
 
-Sist oppdatert: 08.10.2025
+Sist oppdatert: 04.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/bostotte/delt-fast-bosted/) av norges-lover-bot.*
@@ -45,3 +45,4 @@ Sist oppdatert: 08.10.2025
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

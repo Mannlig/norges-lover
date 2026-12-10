@@ -1,4 +1,4 @@
-<!-- innholds-hash: c6e38cad0d074189ebfbb295f35ffaf266bccbf3646c440e7655686c6d7cb762 -->
+<!-- innholds-hash: 0f35dc34c985e51c614f9aebcff34660108f83404314cc4520275dfeeeb637f2 -->
 
 # Bumiljøet si betydning for livskvalitet
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/boligsosialt-arbeid/bomiljo/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:59:33Z
+- **Sist oppdatert i arkivet:** 2026-12-10T03:17:51Z
 
 ## Innhold
 
@@ -74,8 +74,6 @@ Mange kommunar arbeider aktivt med [FN sine berekraftsmål](https://www.regjerin
 
 I Noreg har SSB fått ansvaret for det nasjonale arbeidet med indikatorar for berekraftsmåla, og jobbar no med å utvikle lokalt relevante indikatorar. KS har samla nyttig informasjon som viser KS og kommunesektoren sitt arbeid med berekraftsmåla. [Les meir om Berekraftsmåla på ks.no](https://www.ks.no/fagomrader/barekraftsmalene/).
 
-Her kan du lese om korleis [Husbanken sine verkemidlar bidreg til å nå berekraftsmåla](https://www.husbanken.no/om-husbanken/barekraft/)
-
 ### Kommunen sine verkemidlar
 
 Kommunen kan legge til rette for eigna bustader og helsefremjande bumiljø gjennom rolla si som tomteeigar og tenesteytar, og gjennom ei overordna og langsiktig samfunns- og arealplanlegging. Samfunnstrendar som urbanisering, større skilnadar i befolkninga og fleire eldre, gjer det viktigare å planlegge for bustader til alle i åra framover. Eit viktig utgangspunkt for planlegginga vil vere å skaffe oversikt over befolkningssamansetting, bustadsamansetting og ein bustadmarknad som kan møte alle innbyggarane sine bustadbehov. Les meir om å [ta bustadsosiale omsyn i planlegging](https://www.husbanken.no/kommune/boligsosial-planlegging/)
@@ -84,7 +82,7 @@ Som nemnt, vil det for mange vere utfordrande å skaffe og behalde ein eigna bus
 
 [Les om korleis kommunen også kan drive bustadrådgiving](https://www.husbanken.no/boligsosialt-arbeid/boligradgivning-i-kommunen/)
 
-Sist oppdatert: 14.08.2026
+Sist oppdatert: 09.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/boligsosialt-arbeid/bomiljo/) av norges-lover-bot.*
@@ -92,3 +90,4 @@ Sist oppdatert: 14.08.2026
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

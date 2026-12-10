@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3d7f80c7cd1f5f132e4be2af4c86a426ce04a85f4482c6be34020d8ad705cc24 -->
+<!-- innholds-hash: 638a2ff08f6a0977e3fcda42a101c13787939f246cf48d52b2aa2c7cabc3eaf3 -->
 
 # Historisk renteutvikling
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/rente/renteutvikling/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-07T19:34:14Z
+- **Sist oppdatert i arkivet:** 2026-12-10T02:56:30Z
 
 ## Innhold
 
@@ -20,7 +20,30 @@ Særrenten vil til enhver tid være 1 prosent lavere enn den ordinære renten. S
 
 Diagram over historisk renteutvikling for fast og flytende rente
 
-### Rentesatser i 2026
+### Rentesatser 2027
+
+**Terminlengde måned 2027**
+
+| Periode | Fast 3 år | Fast 5 år | Fast 10 år | Fast 20 år | Flytende |
+| --- | --- | --- | --- | --- | --- |
+| Januar | 4,908 | 4,736 | 4,544 | 4,832 | 4,208 |
+| Februar |  |  |  |  | 4,208 |
+
+**Terminlengde kvartal 2027**
+
+| Periode | Fast 3 år | Fast 5 år | Fast 10 år | Fast 20 år | Flytende |
+| --- | --- | --- | --- | --- | --- |
+| Januar | 4,928 | 4,755 | 4,561 | 4,851 | 4,223 |
+| Februar |  |  |  |  | 4,223 |
+
+**Terminlengde halvår 2027**
+
+| Periode | Fast 3 år | Fast 5 år | Fast 10 år | Fast 20 år | Flytende |
+| --- | --- | --- | --- | --- | --- |
+| Januar | 4,959 | 4,783 | 4,587 | 4,880 | 4,245 |
+| Ferbuar |  |  |  |  | 4,245 |
+
+### Rentesatser 2026
 
 **Terminlengde måned 2026**
 
@@ -128,7 +151,7 @@ Diagram over historisk renteutvikling for fast og flytende rente
 
 ### Eldre rentesatser
 
-Sist oppdatert: 07.09.2026
+Sist oppdatert: 07.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/rente/renteutvikling/) av norges-lover-bot.*
@@ -137,3 +160,4 @@ Sist oppdatert: 07.09.2026
 
 - **2026-10-07** Første gang hentet
 - **2026-11-07** Innhold endret (se git-historikk for diff)
+- **2026-12-10** Innhold endret (se git-historikk for diff)
