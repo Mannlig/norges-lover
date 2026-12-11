@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4d5d2ece0f81ef789978c16145da648c6c5623f20408dfbeff9f7f502f10790d -->
+<!-- innholds-hash: bd5e8a6f02cf13f7c2c471764156e20d9e6b10af9de06a12b13b3829fa437e90 -->
 
 # Endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)
 - **Status:** 1
-- **Henvisning:** Prop. 2 L (2026–2027), Innst. 88 L (2026-2027)
+- **Henvisning:** Prop. 2 L (2026–2027), Innst. 88 L (2026-2027), Lovvedtak 15 (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** Kriminalomsorg, Innvandrere, Politi og påtalemyndighet
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-11T04:17:10Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200417
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -49,7 +49,7 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 2 L (2026–2027), Innst. 88 L (2026-2027)",
+  "henvisning": "Prop. 2 L (2026–2027), Innst. 88 L (2026-2027), Lovvedtak 15 (2026-2027)",
   "id": 200417,
   "innstilling_id": 17652,
   "innstilling_kode": 2,
@@ -98,3 +98,4 @@
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

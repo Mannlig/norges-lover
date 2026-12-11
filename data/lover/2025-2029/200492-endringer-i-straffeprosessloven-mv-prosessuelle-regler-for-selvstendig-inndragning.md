@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9a3eff65740409d137f885bca0e9117f2961f0706c5faa7d6a5562494cf86af4 -->
+<!-- innholds-hash: f38e9133ebc978b3de62655832e9325b89fbb22addcb8f3cba7558971dc5875e -->
 
 # Endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning)
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning)
 - **Status:** 1
-- **Henvisning:** Prop. 4 L (2026–2027), Innst. 62 L (2026-2027)
+- **Henvisning:** Prop. 4 L (2026–2027), Innst. 62 L (2026-2027), Lovvedtak 16 (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** Rettsvesen, Domstoler
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-11T04:17:10Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200492
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -42,7 +42,7 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 4 L (2026–2027), Innst. 62 L (2026-2027)",
+  "henvisning": "Prop. 4 L (2026–2027), Innst. 62 L (2026-2027), Lovvedtak 16 (2026-2027)",
   "id": 200492,
   "innstilling_id": 17642,
   "innstilling_kode": 2,
@@ -90,3 +90,4 @@
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)
