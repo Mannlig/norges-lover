@@ -2,7 +2,7 @@
 
 Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger. **Dette er saksmetadata, ikke lovtekst.**
 
-**Antall dokumenter:** 2009
+**Antall dokumenter:** 2015
 
 ## Innhold
 
@@ -2015,6 +2015,12 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Representantforslag frå stortingsrepresentantane Ove Trellevik, Erling Sande, Hans Edvard Askjer og Stig Even Lillestøl om å stogge prosessen med marint vern av Sognefjorden og sikre ei målretta forvaltning](2025-2029/200579-representantforslag-fra-stortingsrepresentantane-ove-trellevik-erling-sande-hans-edvard-askjer-og-st.md)
 - [Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets, Morten Stordalen, Pål Morten Borgli, Rune Midtun, May Helen Hetland Ervik, Sylvi Listhaug og Marius Arion Nilsen om en trygg kraftbalanse og nasjonal prioritering av kraft og nettkapasitet](2025-2029/200580-representantforslag-fra-stortingsrepresentantene-kristoffer-sivertsen-tor-mikkel-wara-rikard-spets-m.md)
 - [Representantforslag frå stortingsrepresentantane Kjersti Toppe, Bent-Joacim Bentzen og Ole Herman Sveian om tid og omsorg til barselkvinnene](2025-2029/200581-representantforslag-fra-stortingsrepresentantane-kjersti-toppe-bent-joacim-bentzen-og-ole-herman-sve.md)
+- [Endringer i hvitvaskingsloven, finansavtaleloven og finansforetaksloven (forenklinger, samordning av kontantgrenser mv.)](2025-2029/200582-endringer-i-hvitvaskingsloven-finansavtaleloven-og-finansforetaksloven-forenklinger-samordning-av-ko.md)
+- [Endringer i plan- og bygningsloven  (tidsfrister i byggesaker)](2025-2029/200583-endringer-i-plan-og-bygningsloven-tidsfrister-i-byggesaker.md)
+- [Endringer i politiloven  (skjulte tvangsmidler i forebyggende øyemed)](2025-2029/200584-endringer-i-politiloven-skjulte-tvangsmidler-i-forebyggende-oyemed.md)
+- [Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)](2025-2029/200585-endringer-i-lov-om-helligdager-og-helligdagsfred-unntak-for-kinoforestillinger.md)
+- [Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](2025-2029/200586-endringer-i-jordlova-og-skogbrukslova-omdisponering-fra-skog-til-innmarksbeite-overtredelsesgebyr-mv.md)
+- [Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten](2025-2029/200587-lov-om-lonnsnemndbehandling-av-arbeidstvisten-mellom-fagforbundetlo-og-nho-geneonho-i-forbindelse-me.md)
 - [Grunnlovsforslag fra Ingvild Wetrhus Thorsvik, Guri Melby, Grunde Almeland, Ane Breivik, Abid Raja og Alfred Jens Bjørlo om ny § 103 (om rett til frivillig å avbryte eget svangerskap)](2025-2029/93233-grunnlovsforslag-fra-ingvild-wetrhus-thorsvik-guri-melby-grunde-almeland-ane-breivik-abid-raja-og-al.md)
 - [Grunnlovsforslag fra Michael Tetzschner om § 95 nytt tredje ledd (om at staten ikke skal kunne skatte- og avgiftsbelegge rettslig arbeid som utføres i forbindelse med saker som skal behandles av domstolene)](2025-2029/99311-grunnlovsforslag-fra-michael-tetzschner-om-95-nytt-tredje-ledd-om-at-staten-ikke-skal-kunne-skatte-o.md)
 - [Grunnlovsforslag fra Michael Tetzschner og Morten Wold om endring i § 98 (om forbud mot uforholdsmessig inngrep overfor den enkelte)](2025-2029/99312-grunnlovsforslag-fra-michael-tetzschner-og-morten-wold-om-endring-i-98-om-forbud-mot-uforholdsmessig.md)

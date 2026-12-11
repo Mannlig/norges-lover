@@ -1,4 +1,4 @@
-<!-- innholds-hash: 37adbdb9fc149c164e078b06c47b5c4b9100651ecd6464c643a06dd40c15de85 -->
+<!-- innholds-hash: 439ee28033ecc8235111aff0f3cfc1865ddc670727d4c8e8c7a2b670041f8b20 -->
 
 # Representantforslag fra stortingsrepresentantene Sunniva Holmås Eidsvoll, Anne Lise Gjerstad Fredlund og Marian Hussein om lovfestet rett til barnehageplass for barn født i desember
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Representantforslag om lovfestet rett til barnehageplass for barn født i desember
 - **Status:** 3
-- **Henvisning:** Dokument 8:70 L (2026–2027)
+- **Henvisning:** Dokument 8:70 L (2026-2027)
 - **Komité:** 
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-08T10:13:25Z
+- **Sist oppdatert i arkivet:** 2026-12-11T11:03:56Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -85,7 +85,7 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:70 L (2026–2027)",
+  "henvisning": "Dokument 8:70 L (2026-2027)",
   "id": 200575,
   "innstilling_id": -1,
   "innstilling_kode": 0,
@@ -105,3 +105,4 @@
 ## Endringshistorikk
 
 - **2026-12-08** Første gang hentet
+- **2026-12-11** Innhold endret (se git-historikk for diff)
