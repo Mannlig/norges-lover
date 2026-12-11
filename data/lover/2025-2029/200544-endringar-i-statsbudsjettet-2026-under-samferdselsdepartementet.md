@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6c409bc8ea1646e63608040b3f5f46b1199b9a3b7f499056b91840f0c2016869 -->
+<!-- innholds-hash: a00d9f8a87d39531aad13d584b0953fa2ae0da3474f3a8c94d2092938158de64 -->
 
 # Endringar i statsbudsjettet 2026 under Samferdselsdepartementet
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Prop. 19 S (2026–2027)
 - **Komité:** Finanskomiteen
-- **Emner:** 
+- **Emner:** Samferdsel, Post, Forurensning, Internasjonalt samarbeid, Forskning, Funksjonshemmede, Departementer, Statslån, Jernbaner, Luftfart, Ferger, Statlig eierskap, Naturskader, Fylkeskommunenes økonomi, Kommunenes økonomi, Samfunnssikkerhet, Vegvesen
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200544
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,127 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 2,
+      "id": 2,
+      "navn": "Samferdsel",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 3,
+      "navn": "Post",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 139,
+      "id": 21,
+      "navn": "Forurensning",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 22,
+      "navn": "Internasjonalt samarbeid",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 45,
+      "id": 45,
+      "navn": "Forskning",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 24,
+      "id": 49,
+      "navn": "Funksjonshemmede",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 155,
+      "id": 51,
+      "navn": "Departementer",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 86,
+      "navn": "Statslån",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 107,
+      "navn": "Jernbaner",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 109,
+      "navn": "Luftfart",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 111,
+      "navn": "Ferger",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 113,
+      "id": 119,
+      "navn": "Statlig eierskap",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 139,
+      "id": 131,
+      "navn": "Naturskader",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 184,
+      "id": 134,
+      "navn": "Fylkeskommunenes økonomi",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 184,
+      "id": 135,
+      "navn": "Kommunenes økonomi",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 181,
+      "id": 181,
+      "navn": "Samfunnssikkerhet",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 189,
+      "navn": "Vegvesen",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 19 S (2026–2027)",
   "id": 200544,
@@ -51,3 +171,4 @@
 
 - **2026-11-20** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

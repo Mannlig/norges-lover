@@ -1,4 +1,4 @@
-<!-- innholds-hash: c8ba24c4f2a18e41d8ca2234c0c30cc909abaf528a64e33fa92cd147a72711e8 -->
+<!-- innholds-hash: d48bde1517ae8c4d42e01840151421228688ad55a84340eb811161afbd5786be -->
 
 # Representantforslag fra stortingsrepresentantene Margit Bye, Julie E. Stuestøl og Marius Langballe Dalin om bedre oppfølging av overlevende og etterlatte etter katastrofer
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200383
 - **Type:** 2
 - **Korttittel:** Representantforslag om bedre oppfølging av overlevende og etterlatte etter katastrofer
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 8:323 S (2025–2026), Dokument 8:323 S (2025-2026), Innst. 98 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Psykisk helse
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200383
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -125,7 +125,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Margit Bye, Julie E. Stuestøl og Marius Langballe Dalin om bedre oppfølging av overlevende og etterlatte etter katastrofer",
   "type": 2
 }
@@ -142,3 +142,4 @@
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

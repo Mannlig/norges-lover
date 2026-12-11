@@ -1,4 +1,4 @@
-<!-- innholds-hash: 253e05d2540922061f55d4dd28c33dc1535a2c731bc0401d6d6612169cedb6ea -->
+<!-- innholds-hash: fd67a08f3bcb762e9829ee8a595789e456437bff71f2cc6ff08bb34ba344620f -->
 
 # Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal strategi for datasenterindustrien
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200381
 - **Type:** 2
 - **Korttittel:** Representantforslag om en nasjonal strategi for datasenterindustrien
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:321 S (2025–2026), Innst. 91 S (2026-2027)
 - **Komité:** Næringskomiteen
 - **Emner:** Elektrisitet, Næringsutvikling, Kommunikasjonsteknologi
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200381
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -196,7 +196,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal strategi for datasenterindustrien",
   "type": 2
 }
@@ -211,3 +211,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

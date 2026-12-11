@@ -1,4 +1,4 @@
-<!-- innholds-hash: 791edc535e53673a0344f5b2bab5afd932ef9c6b1fc60e0a1280f6cea5ecf8d1 -->
+<!-- innholds-hash: 59b687526937390ccb16e53a751d22f632078d560f8d78adfa43636b0fd30838 -->
 
 # Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Terje Kollbotn om organisasjonsfrihet og arbeiderrettigheter på statsstøttede private skoler
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200476
 - **Type:** 2
 - **Korttittel:** Representantforslag om organisasjonsfrihet og arbeiderrettigheter på statsstøttede private skoler
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:22 S (2026–2027), Innst. 85 S (2026-2027)
 - **Komité:** Utdannings- og forskningskomiteen
 - **Emner:** Arbeidsliv, Grunnskole
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200476
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -132,7 +132,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Terje Kollbotn om organisasjonsfrihet og arbeiderrettigheter på statsstøttede private skoler",
   "type": 2
 }
@@ -147,3 +147,4 @@
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
 - **2026-12-01** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2d2bfa18c201d88e317b58fb4c6ec695d724ab33ef1e058db25c19bb3089260a -->
+<!-- innholds-hash: 7673c5a923ae25affe0d378082d55b00c205bc8fd5dc882f768cb2bf676f8578 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Sosiale tjenester, Rettsvesen, Domstoler, Sivilrett, Redningstjeneste, Kriminalomsorg, Personvern, Innvandrere, Fengsler, Internasjonalt samarbeid, Rettferdsvederlag, Forskning, Landbruk, Departementer, Forsvar, Helsevesen, Kommunenes økonomi, Politi og påtalemyndighet, Sikkerhet til sjøs, Statsforvaltning, Høgskoler, Grensespørsmål, Menneskerettigheter, Eu/eøs, Utviklingssamarbeid, Kommunikasjonsteknologi, Samfunnssikkerhet, Statsbudsjettet, Internasjonal rett, Frivillighet, Fagskoler
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200437
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -247,7 +247,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 6 S (2026-2027)",
   "id": 200437,
-  "innstilling_id": -1,
+  "innstilling_id": 17564,
   "innstilling_kode": 0,
   "komite": {
     "id": "JUSTIS",
@@ -276,7 +276,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796943600000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -291,3 +291,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-22** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

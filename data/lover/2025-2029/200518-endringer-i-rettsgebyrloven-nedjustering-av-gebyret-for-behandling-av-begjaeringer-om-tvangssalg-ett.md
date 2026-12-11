@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8fcbf7c6e2333c1f021e4e5fa2721d97fbe10c56a6f7bb441ae98039a5f0d3c9 -->
+<!-- innholds-hash: 78259ace4f67d4c48d3483cb726a9b153364d9e2141c6285522f0dbc177b4c38 -->
 
 # Endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)
 - **Status:** 2
-- **Henvisning:** Prop. 10 L (2026–2027)
+- **Henvisning:** Prop. 10 L (2026–2027), Innst. 110 L (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** Domstoler, Avgifter
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200518
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -42,10 +42,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 10 L (2026–2027)",
+  "henvisning": "Prop. 10 L (2026–2027), Innst. 110 L (2026-2027)",
   "id": 200518,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17667,
+  "innstilling_kode": 2,
   "komite": {
     "id": "JUSTIS",
     "navn": "Justiskomiteen"
@@ -73,7 +73,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1794870000000+0100)/",
+  "sist_oppdatert_dato": "/Date(1796943600000+0100)/",
   "status": 2,
   "tittel": "Endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)",
   "type": 3
@@ -88,3 +88,4 @@
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

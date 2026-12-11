@@ -1,4 +1,4 @@
-<!-- innholds-hash: 20ca022cce676d3719726e87133b7f8e48d37265060c21d4346862c200a5f113 -->
+<!-- innholds-hash: 857bb12c173f2a7a828c3085ee2e27d75fbd46e26b9d5be194fe7d26b173a385 -->
 
 # Representantforslag fra stortingsrepresentantene Marthe Hammer, Ingrid Fiskaa, Kathy Lie og Anne Lise Gjerstad Fredlund om digital suverenitet og nasjonal kontroll over digital helseinfrastruktur
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200368
 - **Type:** 2
 - **Korttittel:** Representantforslag om digital suverenitet og nasjonal kontroll over digital helseinfrastruktur
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 8:317 S (2025–2026), Innst. 93 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Personvern, Helsevesen, Kommunikasjonsteknologi
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200368
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -158,7 +158,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Marthe Hammer, Ingrid Fiskaa, Kathy Lie og Anne Lise Gjerstad Fredlund om digital suverenitet og nasjonal kontroll over digital helseinfrastruktur",
   "type": 2
 }
@@ -174,3 +174,4 @@
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

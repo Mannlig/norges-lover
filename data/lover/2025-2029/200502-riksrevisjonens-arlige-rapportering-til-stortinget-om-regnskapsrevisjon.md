@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8543270e9e17c5b027eab98ce87bd731a13905317b28e0f4695948f65ebe570e -->
+<!-- innholds-hash: 8ff47b5743dba0a4dd14fd85869f8c47aa16a3ede52b906fe3b4db9d30aa4354 -->
 
 # Riksrevisjonens årlige rapportering til Stortinget om regnskapsrevisjon
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 1 (2026–2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** 
+- **Emner:** Riksrevisjonen, Departementer, Statsbudsjettet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200502
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,29 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 6,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 151,
+      "id": 29,
+      "navn": "Riksrevisjonen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 155,
+      "id": 51,
+      "navn": "Departementer",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 185,
+      "navn": "Statsbudsjettet",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Dokument 1 (2026–2027)",
   "id": 200502,
@@ -319,3 +341,4 @@
 - **2026-11-10** Første gang hentet
 - **2026-11-10** Innhold endret (se git-historikk for diff)
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

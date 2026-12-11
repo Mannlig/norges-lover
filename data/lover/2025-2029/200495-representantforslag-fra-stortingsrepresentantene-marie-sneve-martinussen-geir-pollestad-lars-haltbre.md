@@ -1,4 +1,4 @@
-<!-- innholds-hash: a1aa84b1cb43e65f764fd3bc55cc13b26b2a4537a459715a95935f1d95522741 -->
+<!-- innholds-hash: 10c238cd96293fcbf1d65ef3926d077b6e6035a9f3b3435c6fb8f959cb4f6821 -->
 
 # Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Geir Pollestad, Lars Haltbrekken, Hans Edvard Askjer og Frøya Skjold Sjursæther om midlertidig stans av økt strømforbruk til datasentre
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200495
 - **Type:** 3
 - **Korttittel:** Representantforslag om midlertidig stans av økt strømforbruk til datasentre (Lov-delen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:34 LS (2026-2027), Innst. 99 L (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** Elektrisitet, Næringsliv
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T05:03:06Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200495
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -170,7 +170,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Geir Pollestad, Lars Haltbrekken, Hans Edvard Askjer og Frøya Skjold Sjursæther om midlertidig stans av økt strømforbruk til datasentre",
   "type": 3
 }
@@ -185,3 +185,4 @@
 - **2026-11-06** Innhold endret (se git-historikk for diff)
 - **2026-11-16** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

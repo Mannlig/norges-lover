@@ -1,4 +1,4 @@
-<!-- innholds-hash: e3dc314229e4f15575aeff429db56be6070594c8ebb662c3b2fbfde59482f29a -->
+<!-- innholds-hash: 7e7376375744dbbcd513adfb664f38ecc756d642ed4b8ae06673b4dff6981115 -->
 
 # Representantforslag fra stortingsrepresentantene Lars Haltbrekken, Kirsti Bergstø, Marthe Hammer, Anne Lise Gjerstad Fredlund, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen, Ingrid Fiskaa, Audun Hammer Hovda og Marian Hussein om konsesjonssystem for etablering av datasentre
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200427
 - **Type:** 2
 - **Korttittel:** Representantforslag om konsesjonssystem for etablering av datasentre
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:9 S (2026–2027), Innst. 99 L (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** Næringsutvikling, Kommunikasjonsteknologi
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T05:03:06Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200427
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -246,7 +246,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Lars Haltbrekken, Kirsti Bergstø, Marthe Hammer, Anne Lise Gjerstad Fredlund, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen, Ingrid Fiskaa, Audun Hammer Hovda og Marian Hussein om konsesjonssystem for etablering av datasentre",
   "type": 2
 }
@@ -262,3 +262,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

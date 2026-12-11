@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6d64c856734b18f4990311ca77d57c55f9fbe85a2ca452d91206840c9795d8fa -->
+<!-- innholds-hash: fd9bac7d6d1a83b4f5472ca3a58de4f9415d63e8a80405b7b2a1c0f54648e5cd -->
 
 # Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200519
 - **Type:** 3
 - **Korttittel:** Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.
-- **Status:** 2
-- **Henvisning:** Prop. 12 L (2026–2027), Innst. 101 L (2026-2027)
+- **Status:** 1
+- **Henvisning:** Prop. 12 L (2026–2027), Innst. 101 L (2026-2027), Lovvedtak 19 (2026-2027)
 - **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** Arbeidsliv, Arbeidsvilkår, Lønn og inntekt
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200519
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -49,7 +49,7 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 12 L (2026–2027), Innst. 101 L (2026-2027)",
+  "henvisning": "Prop. 12 L (2026–2027), Innst. 101 L (2026-2027), Lovvedtak 19 (2026-2027)",
   "id": 200519,
   "innstilling_id": 17637,
   "innstilling_kode": 2,
@@ -81,7 +81,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.",
   "type": 3
 }
@@ -95,3 +95,4 @@
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-01** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: f8d7ab1613fce8dadcf41ddfe36032bbe7d07967f016eba0ba56caddf1257dcc -->
+<!-- innholds-hash: 45f53cb810afa4b5d85d717d194024574da9834f5bc0f891634eac1d8588c85e -->
 
 # Endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200405
 - **Type:** 3
 - **Korttittel:** Endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)
-- **Status:** 2
-- **Henvisning:** Prop. 112 L (2025–2026), Innst. 89 L (2026-2027)
+- **Status:** 1
+- **Henvisning:** Prop. 112 L (2025–2026), Innst. 89 L (2026-2027), Lovvedtak 18 (2026-2027)
 - **Komité:** Næringskomiteen
 - **Emner:** Priser og konkurranseforhold, Varehandel, Forbrukersaker
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200405
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -49,7 +49,7 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 112 L (2025–2026), Innst. 89 L (2026-2027)",
+  "henvisning": "Prop. 112 L (2025–2026), Innst. 89 L (2026-2027), Lovvedtak 18 (2026-2027)",
   "id": 200405,
   "innstilling_id": 17648,
   "innstilling_kode": 2,
@@ -81,7 +81,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)",
   "type": 3
 }
@@ -97,3 +97,4 @@
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

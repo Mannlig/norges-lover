@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0d4856ee7c0d54d66b5c2a9de2a9872937c57cedf76df3d0c618745a283fa2b3 -->
+<!-- innholds-hash: d88c0e5475c0aaa09758b9fdb6c0fd00aca23907716435f8af73aca14040e090 -->
 
 # Representantforslag fra stortingsrepresentantene Jon Engen-Helgheim, Finn Krokeide, Stian Storbukås, Mats Henriksen og Anette Carnarius Elseth om å forby koranskoler med overnatting og innføre nytt straffebud mot negativ sosial kontroll
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200425
 - **Type:** 2
 - **Korttittel:** Representantforslag om å forby koranskoler med overnatting og innføre nytt straffebud mot negativ sosial kontroll
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 8:7 S (2026–2027), Innst. 90 S (2026-2027)
 - **Komité:** Justiskomiteen
 - **Emner:** Trossamfunn
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200425
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -163,7 +163,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796079600000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Jon Engen-Helgheim, Finn Krokeide, Stian Storbukås, Mats Henriksen og Anette Carnarius Elseth om å forby koranskoler med overnatting og innføre nytt straffebud mot negativ sosial kontroll",
   "type": 2
 }
@@ -179,3 +179,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 05b2d73af2eea40ef73ec71e8aeb4224dffc9a2823b901d6d08af96dd21994ff -->
+<!-- innholds-hash: 98f709ca1895b0612ea361e1f5c73e7d3972fe8ed74391d501faf58285d67f5c -->
 
 # Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Ida Lindtveit Røse og Jonas Andersen Sayed om å bruke apotekenes kompetanse bedre for å styrke helse- og omsorgsvesenet
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200113
 - **Type:** 2
 - **Korttittel:** Representantforslag om å bruke apotekenes kompetanse bedre for å styrke helse- og omsorgsvesenet
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 8:182 S (2025-2026), Innst. 100 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Helsevesen, Helseinstitusjoner, Helsepersonell
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200113
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -139,7 +139,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Ida Lindtveit Røse og Jonas Andersen Sayed om å bruke apotekenes kompetanse bedre for å styrke helse- og omsorgsvesenet",
   "type": 2
 }
@@ -153,3 +153,4 @@
 - **2026-12-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

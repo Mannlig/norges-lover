@@ -1,4 +1,4 @@
-<!-- innholds-hash: 44e9abf3e2b5bc1dd0ec23c1dbf82dd51d25ea61d69f277314cdac83dd18a74a -->
+<!-- innholds-hash: 4ab62e7ca9ba5e36a28dc63168ab78d14b67a68f3cd34604b4103d9e8157caeb -->
 
 # Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke  til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen  av forordning (EU) 2019/1238
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Prop. 31 LS (2026–2027)
 - **Komité:** Finanskomiteen
-- **Emner:** 
+- **Emner:** Eu/eøs, Trygder
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200559
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 1,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 163,
+      "id": 173,
+      "navn": "Eu/eøs",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 186,
+      "id": 186,
+      "navn": "Trygder",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [],
   "henvisning": "Prop. 31 LS (2026–2027)",
   "id": 200559,
@@ -71,3 +86,4 @@
 
 - **2026-11-27** Første gang hentet
 - **2026-12-01** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

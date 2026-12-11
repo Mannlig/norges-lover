@@ -1,4 +1,4 @@
-<!-- innholds-hash: fd633cf30bde1dc68b79192c3a2681b2fdcb74feee33c1dde3afbd23dc348289 -->
+<!-- innholds-hash: c81e5a65e2266b4e4415fc6cbc46d8737f7a477d88458e2bde54cbc8c920c3a8 -->
 
 # Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Bjørnar Moxnes, Geir Jørgensen og Terje Kollbotn om stans i datasenterutbygging og kontroll over kraft- og industripolitikken
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200424
 - **Type:** 2
 - **Korttittel:** Representantforslag om stans i datasenterutbygging og kontroll over kraft- og industripolitikken
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:6 S (2026–2027), Innst. 99 L (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** Elektrisitet, Næringsliv, Kommunikasjonsteknologi, Samfunnssikkerhet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T05:03:06Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200424
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -165,7 +165,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Bjørnar Moxnes, Geir Jørgensen og Terje Kollbotn om stans i datasenterutbygging og kontroll over kraft- og industripolitikken",
   "type": 2
 }
@@ -181,3 +181,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

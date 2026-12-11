@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5358fa7c4bce469ab1ff70f9c0d8eb52ef4f272067ef527d8c7bf3c17d2eb7f8 -->
+<!-- innholds-hash: 3731cc7671b1779a5ee8b9b57b468689a9b16f5d849d952713da99f2fed2450f -->
 
 # Representantforslag frå stortingsrepresentantane Kjersti Toppe og Erling Sande om å utdanne og rekruttere legar til den offentlige helsetenesta i heile landet
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200144
 - **Type:** 2
 - **Korttittel:** Representantforslag om å utdanne og rekruttere legar til den offentlige helsetenesta i heile landet
-- **Status:** 7
+- **Status:** 1
 - **Henvisning:** Dokument 8:207 S (2025-2026), Innst. 100 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Helsevesen, Helsepersonell, Høyere utdanning
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200144
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -120,7 +120,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Representantforslag frå stortingsrepresentantane Kjersti Toppe og Erling Sande om å utdanne og rekruttere legar til den offentlige helsetenesta i heile landet",
   "type": 2
 }
@@ -134,3 +134,4 @@
 - **2026-12-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)

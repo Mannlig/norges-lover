@@ -1,4 +1,4 @@
-<!-- innholds-hash: 987c14ae6b359dc5f4a95ef2bf7c70d15280426067e4129bd2ce166aee088655 -->
+<!-- innholds-hash: efeef8b5a74ce9426295d03ff925ae79cdcb17f248b2f2a409116ec08785d55f -->
 
 # Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200404
 - **Type:** 3
 - **Korttittel:** Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))
-- **Status:** 7
-- **Henvisning:** Prop. 111 LS (2025–2026), Innst. 102 L (2026-2027)
+- **Status:** 1
+- **Henvisning:** Prop. 111 LS (2025–2026), Innst. 102 L (2026-2027), Lovvedtak 17 (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Helsevesen, Eu/eøs
 - **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200404
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -42,7 +42,7 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 111 LS (2025–2026), Innst. 102 L (2026-2027)",
+  "henvisning": "Prop. 111 LS (2025–2026), Innst. 102 L (2026-2027), Lovvedtak 17 (2026-2027)",
   "id": 200404,
   "innstilling_id": 17659,
   "innstilling_kode": 2,
@@ -74,7 +74,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 7,
+  "status": 1,
   "tittel": "Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) og samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen",
   "type": 3
 }
@@ -90,3 +90,4 @@
 - **2026-12-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-11** Innhold endret (se git-historikk for diff)
