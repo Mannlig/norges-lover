@@ -1,4 +1,4 @@
-<!-- innholds-hash: aaf6c149d040787ffa00bbc57a258b02647f77779fcf47a0e17178ee87554bb4 -->
+<!-- innholds-hash: e444c8c0c4518f53cca4eb5bd0b660d7d863c9f726253d2c93f79238ef6d8543 -->
 
 # Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen, Ingunn Skogmo-Nordvang og Erlend Wiborg om å oppheve aldersgrense for kjøreseddel
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200577
 - **Type:** 2
 - **Korttittel:** Representantforslag om å oppheve aldersgrense for kjøreseddel
-- **Status:** 3
-- **Henvisning:** Dokument 8:72 S (2026–2027)
-- **Komité:** 
+- **Status:** 2
+- **Henvisning:** Dokument 8:72 S (2026-2027)
+- **Komité:** Samferdselskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T15:54:39Z
+- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -142,16 +142,19 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:72 S (2026–2027)",
+  "henvisning": "Dokument 8:72 S (2026-2027)",
   "id": 200577,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "SAM",
+    "navn": "Samferdselskomiteen"
+  },
   "korttittel": "Representantforslag om å oppheve aldersgrense for kjøreseddel",
   "sak_fremmet_id": 200577,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796770800000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1796857200000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen, Ingunn Skogmo-Nordvang og Erlend Wiborg om å oppheve aldersgrense for kjøreseddel",
   "type": 2
 }
@@ -162,3 +165,4 @@
 ## Endringshistorikk
 
 - **2026-12-09** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

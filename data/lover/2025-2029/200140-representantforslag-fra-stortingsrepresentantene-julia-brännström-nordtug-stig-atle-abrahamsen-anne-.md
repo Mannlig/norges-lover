@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3ca2ee177f2d07e274c83c4d4ca71a3afe9257b6addfbb5460a46afee5be0f8f -->
+<!-- innholds-hash: 384291f07cb7336e9a88a699e6cc49c403ff9c0077ecc5cadc2c5c68cfd35a30 -->
 
 # Representantforslag fra stortingsrepresentantene Julia Brännström Nordtug, Stig Atle Abrahamsen, Anne Grethe Hauan og Kristian August Eilertsen om økt bruk av optikere for å styrke øyehelsetjenesten
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200140
 - **Type:** 2
 - **Korttittel:** Representantforslag om økt bruk av optikere for å styrke øyehelsetjenesten
-- **Status:** 2
+- **Status:** 7
 - **Henvisning:** Dokument 8:210 S (2025-2026), Innst. 100 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Helsevesen, Helsepersonell
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200140
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -151,7 +151,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 2,
+  "status": 7,
   "tittel": "Representantforslag fra stortingsrepresentantene Julia Brännström Nordtug, Stig Atle Abrahamsen, Anne Grethe Hauan og Kristian August Eilertsen om økt bruk av optikere for å styrke øyehelsetjenesten",
   "type": 2
 }
@@ -164,3 +164,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-12-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-10** Innhold endret (se git-historikk for diff)

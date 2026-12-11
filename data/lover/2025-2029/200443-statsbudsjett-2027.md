@@ -1,4 +1,4 @@
-<!-- innholds-hash: be95cdcd44d128bd91b9123600f51365348f277894094e0b80af970e17b3d89d -->
+<!-- innholds-hash: ca3812b0ea1f7ed4f3c0ba836a4b6e769814d952c7b22e8a26d8b3c379ad8357 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Arbeidsliv, Fiskerier, Kriminalomsorg, Innvandrere, Forurensning, Internasjonalt samarbeid, Skoler, Utdanning, Privatskoler, Spesialundervisning, Universiteter, Studiefinansiering, Boligsaker, Samer, Barnehager, Forskning, Landbruk, Funksjonshemmede, Departementer, Landbruksprodukter, Statslån, Fiskeomsetning, Havbruk, Trossamfunn, Næringsliv, Næringsutvikling, Kulturvern, Språk, Ungdommer, Idrett, Veterinærvesen, Fylkeskommunenes økonomi, Kommunenes økonomi, Husbanken, Miljøvern, Statseiendommer, Videregående skoler, Høyere utdanning, Høgskoler, Menneskerettigheter, Eu/eøs, Utviklingssamarbeid, Polarområder, Svalbard, Kommunikasjonsteknologi, Fredsarbeid, Grunnskole, Statsbudsjettet, Folkehelse, Skogbruk, Voksenopplæring, Frivillighet, Fagskoler
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200443
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -401,7 +401,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 12 S (2026-2027)",
   "id": 200443,
-  "innstilling_id": -1,
+  "innstilling_id": 17570,
   "innstilling_kode": 0,
   "komite": {
     "id": "UFO",
@@ -430,7 +430,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796857200000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -445,3 +445,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-10** Innhold endret (se git-historikk for diff)

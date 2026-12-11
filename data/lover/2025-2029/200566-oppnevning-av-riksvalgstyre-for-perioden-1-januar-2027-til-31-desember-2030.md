@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4eb481c4509b52ddf0fcc32a5d70a961a11002efaeb2613193e338f88f06d099 -->
+<!-- innholds-hash: c627583e7d1156df995b5d2e195b8eb8442e2cce8f1b04f4c0a35405ed7e8134 -->
 
 # Oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200566
 - **Type:** 2
 - **Korttittel:** Oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Innst. 105 S (2026-2027)
 - **Komité:** Stortingets presidentskap
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T19:06:36Z
+- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200566
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 7,
   "emne_liste": [],
   "forslagstiller_liste": [],
@@ -39,7 +39,7 @@
   "sak_fremmet_id": 200566,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1796166000000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030",
   "type": 2
 }
@@ -50,3 +50,4 @@
 ## Endringshistorikk
 
 - **2026-12-02** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

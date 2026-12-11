@@ -1,4 +1,4 @@
-<!-- innholds-hash: cc7d2ffdd97b626f67b9a3f3997f973b3baac702ab7fefd6a8da6b7a53ac6a5c -->
+<!-- innholds-hash: ccab17552791820078f5fa147634eed66419ef845b838555a1f3d3b8d74efc66 -->
 
 # Oppnevning av vikar for Sivilombudet
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200565
 - **Type:** 2
 - **Korttittel:** Oppnevning av vikar for Sivilombudet
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Innst. 104 S (2026-2027)
 - **Komité:** Stortingets presidentskap
 - **Emner:** 
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T19:06:36Z
+- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200565
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 7,
   "emne_liste": [],
   "forslagstiller_liste": [],
@@ -39,7 +39,7 @@
   "sak_fremmet_id": 200565,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1796166000000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Oppnevning av vikar for Sivilombudet",
   "type": 2
 }
@@ -50,3 +50,4 @@
 ## Endringshistorikk
 
 - **2026-12-02** Første gang hentet
+- **2026-12-10** Innhold endret (se git-historikk for diff)

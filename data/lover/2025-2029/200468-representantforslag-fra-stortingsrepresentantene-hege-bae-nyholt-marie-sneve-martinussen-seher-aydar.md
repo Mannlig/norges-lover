@@ -1,4 +1,4 @@
-<!-- innholds-hash: 9bce4528709d5e034d61d42c9327f4d8f388d8eda376f707efa8fb87bb0bc2fd -->
+<!-- innholds-hash: 8fcbadd591567f16ddf803222354decd9bbc643fa684162352d242fcf80e2d4d -->
 
 # Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen, Seher Aydar og Mímir Kristjánsson om å avskaffe urimelige representantytelser
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200468
 - **Type:** 2
 - **Korttittel:** Representantforslag om å avskaffe urimelige representantytelser
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:20 S (2026–2027), Innst. 106 S (2026-2027)
 - **Komité:** Stortingets presidentskap
 - **Emner:** Stortingsrepresentanter
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200468
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -124,7 +124,7 @@
   "sak_fremmet_id": 200468,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1796166000000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen, Seher Aydar og Mímir Kristjánsson om å avskaffe urimelige representantytelser",
   "type": 2
 }
@@ -138,3 +138,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-10** Innhold endret (se git-historikk for diff)

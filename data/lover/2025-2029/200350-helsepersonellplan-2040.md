@@ -1,4 +1,4 @@
-<!-- innholds-hash: a8de3bd2b6ae105eb70f309991b25745bfa14f23da36abab722e2e16e6a7dd9d -->
+<!-- innholds-hash: baeb36a55ecc897f4042b9ac6e7da63e52d0b3b9a1b364eab890e80e6de94d2c -->
 
 # Helsepersonellplan 2040
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200350
 - **Type:** 2
 - **Korttittel:** Helsepersonellplan 2040
-- **Status:** 2
+- **Status:** 7
 - **Henvisning:** Meld. St. 11 (2025–2026), Innst. 100 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Utdanning, Omsorgstjenester, Helsevesen, Helsepersonell
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200350
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 2,
   "emne_liste": [
     {
@@ -88,7 +88,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796252400000+0100)/",
-  "status": 2,
+  "status": 7,
   "tittel": "Helsepersonellplan 2040",
   "type": 2
 }
@@ -277,3 +277,4 @@
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-03** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-10** Innhold endret (se git-historikk for diff)

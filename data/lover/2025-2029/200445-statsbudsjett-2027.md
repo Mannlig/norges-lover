@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0ec8f9020ffd879b9b2fef586399c0af9eec4fc72bba137144446167f1d53c7e -->
+<!-- innholds-hash: 45305364d444dc6bffde85b14babe9c83146ab2290be1991b4f32b227199089e -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Den norske kirke, Kultur, Sosiale tjenester, Sivilrett, Innvandrere, Internasjonalt samarbeid, Likestilling, Samer, Familie, Barn, Barnevern, Forskning, Funksjonshemmede, Departementer, Svangerskap, Bibliotek og litteratur, Kunst, Kringkasting, Merverdiavgift, Priser og konkurranseforhold, Forbrukersaker, Trossamfunn, Næringsutvikling, Kulturvern, Massemedier, Språk, Ungdommer, Idrett, Kommunenes økonomi, Lotteri og spill, Statseiendommer, Menneskerettigheter, Eu/eøs, Utviklingssamarbeid, Kommunikasjonsteknologi, Statsbudsjettet, Trygder, Rusmidler, Voksenopplæring, Industri, Psykisk helse, Frivillighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200445
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -324,7 +324,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 14 S (2026-2027)",
   "id": 200445,
-  "innstilling_id": -1,
+  "innstilling_id": 17571,
   "innstilling_kode": 0,
   "komite": {
     "id": "FAMKULT",
@@ -353,7 +353,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796857200000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -368,3 +368,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-10** Innhold endret (se git-historikk for diff)
