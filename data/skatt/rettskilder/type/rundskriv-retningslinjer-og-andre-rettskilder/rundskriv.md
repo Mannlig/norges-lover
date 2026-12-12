@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2955e7ecc60e88616b04f1c3241c241c7873887db124bab6c024464eaabba985 -->
+<!-- innholds-hash: 86aedbef5fbcb7f79d853946e580ee9912a98fdc1f893092e4025751c0ea865e -->
 
 # Rundskriv, rutiner og andre historiske rettskilder
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Skatteetaten – https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-11T15:12:59Z
+- **Sist oppdatert i arkivet:** 2026-12-12T15:37:57Z
 
 ## Innhold
 
@@ -20,8 +20,8 @@ Fra 2025 erstatter vi flere typer rettskilder med uttalelser fra Skattedirektora
 | --- | --- |
 | [Endringer i lov om merverdiavgift, innføring av avgiftsplikt på næringsmessig utleie av fritidseiendom mv](https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/endringer-i-lov-om-merverdiavgift-innforing-av-avgiftsplikt-pa-naringsmessig-utleie-av-fritidseiendom-mv/) |  |
 | [Fradragsrett for den enkelte ved anskaffelse av driftsmiddel i "sameie"](https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/fradragsrett-driftsmiddel-i-sameie/) | 29.09.1975 |
-| [Innføring av generell kompensasjonsordning for merverdiavgift](https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/innforing-av-generell-kompensasjonsordning-for-merverdiavgift/) |  |
 | [Innføring av generell kompensasjonsordning for merverdiavgift](https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/innforing-av-generell-kompensasjonsordning-for-merverdiavgift2/) |  |
+| [Innføring av generell kompensasjonsordning for merverdiavgift](https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/innforing-av-generell-kompensasjonsordning-for-merverdiavgift/) |  |
 | [Instruks om anmeldelse til påtalemyndigheten for skattesvik, regnskapsovertredelser og brudd på straffebestemmelser i skatte- og avgiftslovgivningen mv.](https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/instruks-om-anmeldelse-til-patalemyndigheten-for-skattesvik-regnskapsovertredelser-og-brudd-pa-straffebestemmelser-i-skatte--og-avgiftslovgivningen-mv/) |  |
 | [Merverdiavgift på inngangsbilletter mv. til fornøyelsesparker og opplevelsessentre](https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/merverdiavgift-pa-inngangsbilletter-mv.-til-fornoyelsesparker-og-opplevelsessentre/) |  |
 | [Merverdiavgift på inngangsbilletter til idrettsarrangmenter mv.](https://www.skatteetaten.no/rettskilder/type/rundskriv-retningslinjer-og-andre-rettskilder/rundskriv/merverdiavgift-pa-inngangsbilletter-til-idrettsarrangmenter-mv/) |  |
@@ -40,3 +40,4 @@ Fra 2025 erstatter vi flere typer rettskilder med uttalelser fra Skattedirektora
 ## Endringshistorikk
 
 - **2026-10-11** Første gang hentet
+- **2026-12-12** Innhold endret (se git-historikk for diff)

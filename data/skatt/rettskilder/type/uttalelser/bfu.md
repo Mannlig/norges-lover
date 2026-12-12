@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1eb4cfcd60c84ce761a0492e145095bc83ee6195d325cf534105dac74938f16d -->
+<!-- innholds-hash: 1a288fd2a3e66f275a06c6070f94f344cc6d19854f11c1209113c56a4f969bf2 -->
 
 # Bindende forhåndsuttalelser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Skatteetaten – https://www.skatteetaten.no/rettskilder/type/uttalelser/bfu/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-11T15:14:05Z
+- **Sist oppdatert i arkivet:** 2026-12-12T15:39:13Z
 
 ## Innhold
 
@@ -18,12 +18,13 @@ Privatpersoner, foreninger og næringsdrivende kan be om bindende forhåndsuttal
 
 ### Søk i listen
 
-958 treff
+959 treff
 
 **Liste over Bindende forhåndsuttalelser**
 
 |  | Saksnummer | Nr | År |  |  |
 | --- | --- | --- | --- | --- | --- |
+| [Anleggsbidrag - spørsmål om fradragsrett i alminnelig inntekt og grunnrenteinntekten](https://www.skatteetaten.no/rettskilder/type/uttalelser/bfu/anleggsbidrag---sporsmal-om-fradragsrett-i-alminnelig-inntekt-og-grunnrenteinntekten/) | BFU 16/2025 | 162025 | 2025 | 24.04.2025 | 17.11.2026 |
 | [Tidspunktet for fakturering av entreprisearbeider - Prosjektmodellen - Merverdiavgiftsloven § 15-10 tredje ledd, jf. bokføringsforskriften § 8-1-2a](https://www.skatteetaten.no/rettskilder/type/uttalelser/bfu/tidspunktet-for-fakturering-av-entreprisearbeider---prosjektmodellen----merverdiavgiftsloven--15-10-tredje-ledd-jf.-bokforingsforskriften--8-1-2a/) | BFU 9/2026 | 9 | 2026 | 27.04.2026 | 09.10.2026 |
 | [Foreligger det et reelt leieforhold mellom A og kantineoperatøren? – Merverdiavgiftsloven § 2-3](https://www.skatteetaten.no/rettskilder/type/uttalelser/bfu/foreligger-det-et-reelt-leieforhold-mellom-a-og-kantineoperatoren--merverdiavgiftsloven--2-3/) | 8/2026 | 8 | 2026 | 20.05.2026 | 24.09.2026 |
 | [Vilkårene for skattefritak etter overgangsreglene til avviklingen av flertrinnsmodellen](https://www.skatteetaten.no/rettskilder/type/uttalelser/bfu/vilkarene-for-skattefritak-etter-overgangsreglene-til-avviklingen-av-flertrinnsmodellen/) | 6/2026 |  | 2026 | 30.06.2026 | 21.09.2026 |
@@ -989,3 +990,4 @@ Privatpersoner, foreninger og næringsdrivende kan be om bindende forhåndsuttal
 ## Endringshistorikk
 
 - **2026-10-11** Første gang hentet
+- **2026-12-12** Innhold endret (se git-historikk for diff)

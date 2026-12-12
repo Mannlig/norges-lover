@@ -1,4 +1,4 @@
-<!-- innholds-hash: 73880f5f608abb68238dc2bd8ebf8a6b02b711a07b1005645be6dc3eae8c68f5 -->
+<!-- innholds-hash: c614bf9261b18eb9a106ea2d4e221dfae6ca36f643c32fb4b95bc61d683aced3 -->
 
 # Prinsipputtalelser
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Skatteetaten – https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-24T05:23:21Z
+- **Sist oppdatert i arkivet:** 2026-12-12T15:41:40Z
 
 ## Innhold
 
@@ -429,8 +429,8 @@ Meldingene om arbeidsgiveravgift er samlet og flyttet til en egen side om [arbei
 | [Merverdiavgiftskompensasjon for den offentlige tannhelsetjenesten mv.](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgiftskompensasjon-for-den-offentlige-tannhelsetjenesten-mv/) | 22.04.2009 | 01.04.2009 |
 | [Klagevedtak - klage på avvisning av søknad om refusjon av merverdiavgift](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/klagevedtak---klage-pa-avvisning-av-soknad-om-refusjon-av-merverdiavgift/) | 17.12.2020 | 06.02.2009 |
 | [Fellesskriv helsetjenester, alternativ behandling](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fellesskriv-helsetjenester-alternativ-behandling/) | 06.12.2020 | 09.01.2009 |
-| [Spørsmål om merverdiavgiftsplikt på NOx-avgift](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/sporsmal-om-merverdiavgiftsplikt-pa-nox-avgift/) | 06.03.2013 | 04.09.2008 |
 | [Spørsmål om merverdiavgiftsplikt på NOx-avgift](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/sporsmal-om-merverdiavgiftsplikt-pa-nox-avgift2/) | 09.12.2020 | 04.09.2008 |
+| [Spørsmål om merverdiavgiftsplikt på NOx-avgift](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/sporsmal-om-merverdiavgiftsplikt-pa-nox-avgift/) | 06.03.2013 | 04.09.2008 |
 | [Svenske spesialfond og fritaksmetoden – tolkningsuttalelse](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/svenske-spesialfond-og-fritaksmetoden--tolkningsuttalelse/) | 19.04.2017 | 15.08.2008 |
 | [Merverdiavgift - ulike tjenester for domstolene mv.](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---ulike-tjenester-for-domstolene-mv/) | 26.02.2016 | 26.06.2008 |
 | [Merverdiavgift - helseforetak](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---helseforetak2/) | 15.02.2013 | 26.06.2008 |
@@ -503,8 +503,8 @@ Meldingene om arbeidsgiveravgift er samlet og flyttet til en egen side om [arbei
 | [Fellesskriv stripping](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fellesskriv-stripping/) | 09.12.2020 | 28.02.2003 |
 | [FIN helsetjenste, skjønnhetspleie, epilasjon](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fin-helsetjenste-skjonnhetspleie-epilasjon/) | 09.12.2020 | 24.02.2003 |
 | [Merverdiavgiftsplikt for tjenester som tillitsmann, mval. (1969) § 5 B nr 4](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgiftsplikt-for-tjenester-som-tillitsmann-mval.-1969--5-b-nr-4/) | 20.01.2022 | 16.12.2002 |
-| [Inkasso kemnerens tjenester omsetning](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/inkasso-kemnerens-tjenester-omsetning/) | 04.12.2020 | 22.11.2002 |
 | [Inkasso kemnerens tjenester omsetning](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/inkasso-kemnerens-tjenester-omsetning2/) | 04.12.2020 | 22.11.2002 |
+| [Inkasso kemnerens tjenester omsetning](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/inkasso-kemnerens-tjenester-omsetning/) | 04.12.2020 | 22.11.2002 |
 | [Forholdet mellom utleie av fast eiendom og utleie av parkeringsplasser i parkeringsvirksomhet](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/forholdet-mellom-utleie-av-fast-eiendom-og-utleie-av-parkeringsplasser-i-parkeringsvirksomhet/) | 08.02.2013 | 14.11.2002 |
 | [Fellesskriv merverdiavgift og konkurs](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fellesskriv-merverdiavgift-og-konkurs/) | 04.12.2020 | 14.11.2002 |
 | [Spørsmål om norske næringsdrivendes virksomhet i utlandet](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/sporsmal-om-norske-naringsdrivendes-virksomhet-i-utlandet/) | 21.12.2023 | 13.11.2002 |
@@ -856,8 +856,8 @@ Meldingene om arbeidsgiveravgift er samlet og flyttet til en egen side om [arbei
 | [Merverdiavgift - ungdomsbedrift](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---ungdomsbedrift/) | 24.11.2011 |  |
 | [Merverdiavgift - tjenester knyttet til forsikringsmegleroppdrag](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---tjenester-knyttet-til-forsikringsmegleroppdrag/) | 13.11.2001 |  |
 | [Merverdiavgift - Kjøp av tjenester fra utlandet mv.](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---kjop-av-tjenester-fra-utlandet-mv/) | 14.08.2002 |  |
-| [Merverdiavgift - Kjøp av tjenester fra utlandet](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---kjop-av-tjenester-fra-utlandet/) | 14.08.2002 |  |
 | [Merverdiavgift - Kjøp av tjenester fra utlandet](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---kjop-av-tjenester-fra-utlandet2/) | 14.08.2002 |  |
+| [Merverdiavgift - Kjøp av tjenester fra utlandet](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---kjop-av-tjenester-fra-utlandet/) | 14.08.2002 |  |
 | [Merverdiavgift - Justeringsreglene ved kommunesammenslåinger](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift-justeringsreglene-ved-kommunesammenslainger/) | 15.11.2019 |  |
 | [Merverdiavgift - helseforetak](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---helseforetak/) | 26.06.2008 |  |
 | [Merverdiavgift - Godtgjørelse til fagkyndig meddommer](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/merverdiavgift---godtgjorelse-til-fagkyndig-meddommer/) | 13.04.2010 |  |
@@ -928,8 +928,8 @@ Meldingene om arbeidsgiveravgift er samlet og flyttet til en egen side om [arbei
 | [Grensen mellom omsetning av jaktrettigheter og næringsmidler](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/grensen-mellom-omsetning-av-jaktrettigheter-og-naringsmidler/) | 13.09.2001 |  |
 | [Gaver og tilstelninger gjennom arbeidsgiver i juletiden – hva kan mottas skattefritt?](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/gaver-og-tilstelninger-gjennom-arbeidsgiver-i-juletiden--hva-kan-mottas-skattefritt/) | 11.12.2012 |  |
 | [Frivillig registrering - virkningstidspunktet ved avvikende terminlengde – Fellesskriv 9.2.12](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/frivillig-registrering---virkningstidspunktet-ved-avvikende-terminlengde--fellesskriv-9.2.12/) | 09.02.2012 |  |
-| [Fritaksmetoden og derivater](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fritaksmetoden-og-derivater/) | 21.01.2011 |  |
 | [Fritaksmetoden og derivater](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fritaksmetoden-og-derivater2/) | 21.01.2011 |  |
+| [Fritaksmetoden og derivater](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fritaksmetoden-og-derivater/) | 21.01.2011 |  |
 | [Fritaksmetoden og dansk investeringsforening](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fritaksmetoden-og-dansk-investeringsforening/) | 13.04.2011 |  |
 | [Fritaksmetoden kom til anvendelse - forlik inngått med Sicav](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fritaksmetoden-kom-til-anvendelse---forlik-inngatt-med-sicav/) | 18.02.2010 |  |
 | [Fritaksmetoden i sktl. § 2-38 - bruk av tilleggsskatt ved uriktig fradragsføring av tap på aksjer i Crew Gold Corporation](https://www.skatteetaten.no/rettskilder/type/uttalelser/prinsipputtalelser/fritaksmetoden-i-sktl.--2-38---bruk-av-tilleggsskatt-ved-uriktig-fradragsforing-av-tap-pa-aksjer-i-crew-gold-corporation/) | 23.12.2010 |  |
@@ -1026,3 +1026,4 @@ Meldingene om arbeidsgiveravgift er samlet og flyttet til en egen side om [arbei
 
 - **2026-10-11** Første gang hentet
 - **2026-10-24** Innhold endret (se git-historikk for diff)
+- **2026-12-12** Innhold endret (se git-historikk for diff)

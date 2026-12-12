@@ -1,4 +1,4 @@
-<!-- innholds-hash: ef808618acdb4d22935595dd1ea90408f8478c7a0f5f5b59564a8b5dc2ec48fc -->
+<!-- innholds-hash: e95d7a178ce8ccad401d486ba58f40f7a4d5c07fcbad73e14f9e92c128636171 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Skatter, Svalbard, Statsbudsjettet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-12T13:22:26Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200453
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -51,7 +51,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 17 S (2026-2027)",
   "id": 200453,
-  "innstilling_id": -1,
+  "innstilling_id": 17573,
   "innstilling_kode": 0,
   "komite": {
     "id": "UFK",
@@ -60,7 +60,7 @@
   "korttittel": "Svalbardbudsjettet 2027",
   "sak_fremmet_id": 200453,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796943600000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -74,3 +74,4 @@
 - **2026-10-07** Første gang hentet
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-12** Innhold endret (se git-historikk for diff)

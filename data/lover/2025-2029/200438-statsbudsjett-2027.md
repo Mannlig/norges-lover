@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1a5a9dbc84a1f91eaf0d4f6d8a54ed45cb60aa4bb2bce619da0e299cc72a9e7a -->
+<!-- innholds-hash: 4feca8bdcfabba4719ef1a8304a66aa6f36359b27fb707c90744d704305db1c0 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Energi, Kultur, Redningstjeneste, Innvandrere, Forurensning, Internasjonalt samarbeid, Likestilling, Regjeringen, Utdanning, Forskning, Landbruk, Funksjonshemmede, Departementer, Forsvar, Forsvarsmateriell, Atomvåpen, Utenrikshandel, Næringsutvikling, Kulturvern, Miljøvern, Politi og påtalemyndighet, Sikkerhet til sjøs, Statseiendommer, Utenrikssaker, Menneskerettigheter, Fn, Fn-styrker, Europarådet, Nordisk samarbeid, Økonomisk samarbeid, Eu/eøs, Utviklingssamarbeid, Polarområder, Svalbard, Nato, Kommunikasjonsteknologi, Fredsarbeid, Samfunnssikkerhet, Kongen, Statsbudsjettet, Folkehelse, Militært personell, Internasjonal rett, Psykisk helse, Frivillighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-12T13:22:26Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200438
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -345,7 +345,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 7 S (2026-2027)",
   "id": 200438,
-  "innstilling_id": -1,
+  "innstilling_id": 17565,
   "innstilling_kode": 0,
   "komite": {
     "id": "UFK",
@@ -354,7 +354,7 @@
   "korttittel": "Statsbudsjettet 2027 (kapitler fordelt til utenriks- og forsvarskomiteen)",
   "sak_fremmet_id": 200438,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1796943600000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -368,3 +368,4 @@
 - **2026-10-07** Første gang hentet
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-12** Innhold endret (se git-historikk for diff)
