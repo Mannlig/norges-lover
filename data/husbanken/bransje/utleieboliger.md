@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7fce1b8eab0d38220da3f2638e7bc8c0ddf2a1c211a20cc834d89a343aaca76b -->
+<!-- innholds-hash: 40a2deb42bfd3c05e9d7b42258655a27000b7f8817456b595a82eb0ce122cce3 -->
 
 # Lån til utleieboliger - for bransjeaktører
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/bransje/utleieboliger/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T10:54:58Z
+- **Sist oppdatert i arkivet:** 2026-12-14T18:00:30Z
 
 ## Innhold
 
@@ -21,6 +21,10 @@ En tilvisningsavtale gir kommunen rett til å henvise leietakere til minst 40 pr
 De øvrige boligene som ikke er bebodd av leietakere utpekt av kommunen, kan virksomheten din leie ut på det private leiemarked. Leietakere som ikke er tilvist av kommunen, skal tilbys minimum fem års leiekontrakter. I prosjekt med fire boliger eller færre, har kommunen tilvisingsrett til alle boligene.
 
 [Les mer om tilvisningsavtaler på våre kommunesider](https://www.husbanken.no/kommune/lan-og-tilskudd/utleieboliger/tilvisningsavtale/)
+
+Dato for søknadsåpning i 2027
+
+### 2027: Søknad åpner 1. februar
 
 ### Se hvilke kommuner som lyser ut tilvisningsavtale
 
@@ -44,3 +48,4 @@ Sist oppdatert: 30.03.2026
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-14** Innhold endret (se git-historikk for diff)

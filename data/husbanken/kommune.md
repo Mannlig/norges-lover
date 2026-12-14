@@ -1,4 +1,4 @@
-<!-- innholds-hash: be5fff6691defdea10e85713d9a3c41ccd89eec797321643e84518c18938d61f -->
+<!-- innholds-hash: 5d37e8b769709814fb271c687f29e56bc83c69f405a28d005f4f14a30b777217 -->
 
 # Forside for kommuner
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kommune/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-12-07T15:29:43Z
+- **Sist oppdatert i arkivet:** 2026-12-14T17:38:43Z
 
 ## Innhold
 
@@ -22,6 +22,10 @@
 - [Renter](https://www.husbanken.no/rente/)
 - [Boligsosialloven](https://www.husbanken.no/boligsosialt-arbeid/boligsosial-lov/)
 - [Logg inn](https://www.husbanken.no/kommune/logg-inn/)
+
+Nytt direktorat
+
+Fra 1. januar er Husbanken og Direktoratet for byggkvalitet (DiBK) samlet i et nytt direktorat: Husbanken – Bolig- og bygningsdirektoratet. [Les mer om det nye direktoratet](https://www.husbanken.no/om-husbanken/nytt-direktorat/).
 
 ### Våre tjenester for kommunene
 
@@ -75,17 +79,17 @@ Lær og la deg bli inspirert av boligsosialt arbeid og boligprosjekter i andre k
 
 ### Aktuelt
 
+- 8. desember 2026 | Pressemelding [Nye kriterier for lån - Husbanken åpner for nye lånesøknader 1. februar](https://kommunikasjon.ntb.no/pressemelding/19169374/nye-kriterier-for-lan-husbanken-apner-for-nye-lanesoknader-1-februar?publisherId=2823375&lang=no)
 - 26. oktober 2026 | Pressemelding [Vanskeligere å bli boligeier med lav inntekt](https://kommunikasjon.ntb.no/pressemelding/19117369/vanskeligere-a-bli-boligeier-med-lav-inntekt?publisherId=2823375&lang=no)
 - 21. oktober 2026 | Pressemelding [Tromsø kommune får to millioner kroner til kontroll av korttidsutleie](https://kommunikasjon.ntb.no/pressemelding/19112228/tromso-kommune-far-to-millioner-kroner-til-kontroll-av-korttidsutleie?publisherId=2823375&lang=no)
-- 8. oktober 2026 | Pressemelding [Forslaget til statsbudsjett for 2027 på ansvarsområdet til Husbanken – bolig- og bygningsdirektoratet](https://kommunikasjon.ntb.no/pressemelding/19096870/forslaget-til-statsbudsjett-for-2027-pa-ansvarsomradet-til-husbanken-bolig-og-bygningsdirektoratet?publisherId=2823375&lang=no)
 
 [Alle saker](https://kommunikasjon.ntb.no/presserom/2823375/husbanken)
 
 ### Arrangementer
 
-- 3. desember Digitalt [Webinar: Gode boligløsninger i distriktskommuner](https://www.husbanken.no/kommune/webinar-distrikt-031226/)
-- 4. desember KS Agenda Konferansesenter, Haakon VIIs gate 9 (rett ved Nationaltheatret stasjon), Oslo [Oslo: Bransjeseminar om bolig 2026](https://www.husbanken.no/kommune/bransjeseminar-04122026/)
-- 4. desember Digitalt [Webinar: Aldersvennlig boligutvikling i Irland og Norge](https://www.husbanken.no/kommune/webinar-eldre-041226/)
+- 15. desember Digitalt [Nettmøte: Nytt om Kobo](https://www.husbanken.no/kommune/nettmote-kobo-151226/)
+- 17. – 18. mars Radisson Blu Plaza Hotel, Oslo [Bolig- og bygningskonferansen 2027](https://www.husbanken.no/bolig-og-bygningskonferansen/)
+- 27. – 28. april Quality Grand Hotel Larvik [Boligsosial konferanse i sør 2027](https://www.husbanken.no/kommune/boligsosial-konferanse-larvik-270427/)
 
 [Alle arrangementer](https://www.husbanken.no/arrangement/)
 
@@ -101,3 +105,4 @@ Lær og la deg bli inspirert av boligsosialt arbeid og boligprosjekter i andre k
 - **2026-11-21** Innhold endret (se git-historikk for diff)
 - **2026-11-29** Innhold endret (se git-historikk for diff)
 - **2026-12-07** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

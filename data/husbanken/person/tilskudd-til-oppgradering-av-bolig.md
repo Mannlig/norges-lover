@@ -1,4 +1,4 @@
-<!-- innholds-hash: f24bb8c3adb1cb0bb263c077e830b1784b15deca412bade0361cb86208c11502 -->
+<!-- innholds-hash: 62a4d7d27451021e7884e5fc67aba54900cffd4b8e39c591b5f0a94b1f16a6e4 -->
 
 # Tilskudd til aldersvennlig oppgradering av egen bolig
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-12-07T15:37:00Z
+- **Sist oppdatert i arkivet:** 2026-12-14T17:45:52Z
 
 ## Innhold
 
@@ -16,7 +16,7 @@ Du kan få tilskudd fra Husbanken til å gjøre boligen din mer aldersvennlig. M
 
 ### Du kan søke om tilskudd hvis
 
-- du er over 62 år eller bor med en som er over 62 år
+- minst én i husstanden er 62 år eller eldre
 - du bor i boligen selv og den er en eid eller leid helårsbolig. Hvis du leier må du ha samtykke fra utleier.
 - boligen er din folkeregistrerte adresse
 - du skal oppgradere for minst 40 000 kroner
@@ -133,7 +133,7 @@ Dersom du leier boligen, må utleieren samtykke til at boligen oppgraderes.
 
 Klikk på overskriftene for å lese svarene.
 
-Sist oppdatert: 29.11.2026
+Sist oppdatert: 08.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/) av norges-lover-bot.*
@@ -147,3 +147,4 @@ Sist oppdatert: 29.11.2026
 - **2026-11-14** Innhold endret (se git-historikk for diff)
 - **2026-11-29** Innhold endret (se git-historikk for diff)
 - **2026-12-07** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

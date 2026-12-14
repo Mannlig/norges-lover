@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3fb108c20539c67b82337a4e3541de2d6ba898622648c010533d7fce15bc2a6c -->
+<!-- innholds-hash: 286c4d26af8c87bdc87c86b8c722f1157384f7de7f8d4cf232010abf0bfd1dba -->
 
 # Forside for bransjeaktører
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/bransje/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-21T14:24:49Z
+- **Sist oppdatert i arkivet:** 2026-12-14T17:36:42Z
 
 ## Innhold
 
@@ -22,6 +22,10 @@
 - [Logg inn](https://www.husbanken.no/bransje/logg-inn/)
 
 Husbanken tilbyr låneordninger til profesjonelle aktører som vil kjøpe, bygge eller oppgradere boliger. Lånene skal bidra til gode boliger for ulike målgrupper, enten det gjelder boliger for salg, utleie, borettslag eller studentboliger.
+
+Nytt direktorat
+
+Fra 1. januar er Husbanken og Direktoratet for byggkvalitet (DiBK) samlet i et nytt direktorat: Husbanken – Bolig- og bygningsdirektoratet. [Les mer om det nye direktoratet](https://www.husbanken.no/om-husbanken/nytt-direktorat/).
 
 ### Hva skal du gjøre?
 
@@ -75,17 +79,17 @@ Husbanken tilbyr finansiering av boliger i distriktskommuner, der det ellers kan
 
 ### Aktuelt
 
+- 8. desember 2026 | Pressemelding [Nye kriterier for lån - Husbanken åpner for nye lånesøknader 1. februar](https://kommunikasjon.ntb.no/pressemelding/19169374/nye-kriterier-for-lan-husbanken-apner-for-nye-lanesoknader-1-februar?publisherId=2823375&lang=no)
 - 26. oktober 2026 | Pressemelding [Vanskeligere å bli boligeier med lav inntekt](https://kommunikasjon.ntb.no/pressemelding/19117369/vanskeligere-a-bli-boligeier-med-lav-inntekt?publisherId=2823375&lang=no)
 - 21. oktober 2026 | Pressemelding [Tromsø kommune får to millioner kroner til kontroll av korttidsutleie](https://kommunikasjon.ntb.no/pressemelding/19112228/tromso-kommune-far-to-millioner-kroner-til-kontroll-av-korttidsutleie?publisherId=2823375&lang=no)
-- 8. oktober 2026 | Pressemelding [Forslaget til statsbudsjett for 2027 på ansvarsområdet til Husbanken – bolig- og bygningsdirektoratet](https://kommunikasjon.ntb.no/pressemelding/19096870/forslaget-til-statsbudsjett-for-2027-pa-ansvarsomradet-til-husbanken-bolig-og-bygningsdirektoratet?publisherId=2823375&lang=no)
 
 [Alle saker](https://kommunikasjon.ntb.no/presserom/2823375/husbanken)
 
 ### Arrangementer
 
-- 3. desember Digitalt [Webinar: Gode boligløsninger i distriktskommuner](https://www.husbanken.no/kommune/webinar-distrikt-031226/)
-- 4. desember KS Agenda Konferansesenter, Haakon VIIs gate 9 (rett ved Nationaltheatret stasjon), Oslo [Oslo: Bransjeseminar om bolig 2026](https://www.husbanken.no/kommune/bransjeseminar-04122026/)
-- 4. desember Digitalt [Webinar: Aldersvennlig boligutvikling i Irland og Norge](https://www.husbanken.no/kommune/webinar-eldre-041226/)
+- 15. desember Digitalt [Nettmøte: Nytt om Kobo](https://www.husbanken.no/kommune/nettmote-kobo-151226/)
+- 17. – 18. mars Radisson Blu Plaza Hotel, Oslo [Bolig- og bygningskonferansen 2027](https://www.husbanken.no/bolig-og-bygningskonferansen/)
+- 27. – 28. april Quality Grand Hotel Larvik [Boligsosial konferanse i sør 2027](https://www.husbanken.no/kommune/boligsosial-konferanse-larvik-270427/)
 
 [Alle arrangementer](https://www.husbanken.no/arrangement/)
 
@@ -99,3 +103,4 @@ Husbanken tilbyr finansiering av boliger i distriktskommuner, der det ellers kan
 - **2026-10-23** Innhold endret (se git-historikk for diff)
 - **2026-10-30** Innhold endret (se git-historikk for diff)
 - **2026-11-21** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

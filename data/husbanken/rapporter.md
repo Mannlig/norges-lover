@@ -1,4 +1,4 @@
-<!-- innholds-hash: 81c6e9314db2c1733180513aabe0f7475bd29c575bc65198bb759e1c168fee0c -->
+<!-- innholds-hash: 5ba423ad44448c593f6e63be19a333cd86beb3fb512caf5a9ef36fd4f64cd49b -->
 
 # Rapporter
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/rapporter/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-30T14:58:07Z
+- **Sist oppdatert i arkivet:** 2026-12-14T17:46:29Z
 
 ## Innhold
 
@@ -15,6 +15,35 @@
 Her finner du resultater av boligforskning og boligsosialt utviklingsarbeid, samt masteroppgaver knyttet til utvalgte boligspørsmål. Rapportene er bestilt og finansiert av Husbanken.
 
 [Søk i hele Koha-databasen](https://husbanken.bibkat.no/cgi-bin/koha/opac-search.pl)
+
+- Bostedsløs
+
+- Boligplanlegging og -bygging
+- Boligkvalitet
+- Boligmarked og -priser
+
+- Bolig i distriktene
+- Boligmarked og -priser
+- Boligplanlegging og -bygging
+
+- Bolig i distriktene
+- Boligpolitikk
+- Leie eller eie
+- Boligplanlegging og -bygging
+
+- Bolig i distriktene
+- Boligpolitikk
+- Leie eller eie
+
+- Boligmarked og -priser
+- Bostedsløs
+- Boligsosialt arbeid
+- Husbankens rapporter
+
+- Bolig i distriktene
+- Boligplanlegging og -bygging
+- Boligpolitikk
+- Eldre
 
 - Lån og tilskudd
 
@@ -71,39 +100,6 @@ Her finner du resultater av boligforskning og boligsosialt utviklingsarbeid, sam
 - Bomiljø og områdesatsing
 - Innovasjon
 
-- Bostedsløs
-- Frivillighet
-- Innovasjon
-- Leie eller eie
-
-- Eldre
-- Boligkvalitet
-- Innovasjon
-
-- Bolig i distriktene
-- Bomiljø og områdesatsing
-- Eldre
-
-- Bolig i distriktene
-- Boligpolitikk
-- Innovasjon
-
-- Bolig i distriktene
-- Innovasjon
-- Miljø og energi
-
-- Bolig i distriktene
-- Boligplanlegging og -bygging
-- Boligpolitikk
-- Eldre
-- Universell utforming og heis
-
-- Bolig i distriktene
-- Boligmarked og -priser
-- Boligplanlegging og -bygging
-- Boligpolitikk
-- Eldre
-
 Forrige
 
 1. [1](https://www.husbanken.no/rapporter/?su=&ty=)
@@ -112,7 +108,7 @@ Forrige
 4. [4](https://www.husbanken.no/rapporter/?su=&ty=&pg=4)
 5. [5](https://www.husbanken.no/rapporter/?su=&ty=&pg=5)
 6. ...
-7. [17](https://www.husbanken.no/rapporter/?su=&ty=&pg=17)
+7. [18](https://www.husbanken.no/rapporter/?su=&ty=&pg=18)
 
 [Neste](https://www.husbanken.no/rapporter/?su=&ty=&pg=2)
 
@@ -125,3 +121,4 @@ Forrige
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
 - **2026-10-30** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

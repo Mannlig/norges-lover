@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8ea5abf40b7a6e1666b999a559b0ca9ec190d7b4d6a48f7eb8e1982fe6443e81 -->
+<!-- innholds-hash: 314134643336e01e1629b67617b19c15486ea280d8012f46af122f5340aa871b -->
 
 # Husbanken.no forside for tall og kunnskap
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kunnskap/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-30T14:53:33Z
+- **Sist oppdatert i arkivet:** 2026-12-14T17:41:48Z
 
 ## Innhold
 
@@ -55,9 +55,9 @@ Lær mer om Husbankens samfunnsoppdrag og hva vi gjør for å løse det.
 
 ### Aktuelt
 
+- 8. desember 2026 | Pressemelding [Nye kriterier for lån - Husbanken åpner for nye lånesøknader 1. februar](https://kommunikasjon.ntb.no/pressemelding/19169374/nye-kriterier-for-lan-husbanken-apner-for-nye-lanesoknader-1-februar?publisherId=2823375&lang=no)
 - 26. oktober 2026 | Pressemelding [Vanskeligere å bli boligeier med lav inntekt](https://kommunikasjon.ntb.no/pressemelding/19117369/vanskeligere-a-bli-boligeier-med-lav-inntekt?publisherId=2823375&lang=no)
 - 21. oktober 2026 | Pressemelding [Tromsø kommune får to millioner kroner til kontroll av korttidsutleie](https://kommunikasjon.ntb.no/pressemelding/19112228/tromso-kommune-far-to-millioner-kroner-til-kontroll-av-korttidsutleie?publisherId=2823375&lang=no)
-- 8. oktober 2026 | Pressemelding [Forslaget til statsbudsjett for 2027 på ansvarsområdet til Husbanken – bolig- og bygningsdirektoratet](https://kommunikasjon.ntb.no/pressemelding/19096870/forslaget-til-statsbudsjett-for-2027-pa-ansvarsomradet-til-husbanken-bolig-og-bygningsdirektoratet?publisherId=2823375&lang=no)
 
 [Alle saker](https://kommunikasjon.ntb.no/presserom/2823375/husbanken)
 
@@ -70,3 +70,4 @@ Lær mer om Husbankens samfunnsoppdrag og hva vi gjør for å løse det.
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-10-23** Innhold endret (se git-historikk for diff)
 - **2026-10-30** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

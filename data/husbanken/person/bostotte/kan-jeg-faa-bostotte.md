@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6834d0a0ba5c214b5ea6f986f7c1dd63d8a413c5a45c99ed0d2f194947835cd9 -->
+<!-- innholds-hash: 2f51adbee6d591c09f32c6643d0a0a1005fcc3678ac2b1485c261b1e80224b98 -->
 
 # Kan du få bostøtte?
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/bostotte/kan-jeg-faa-bostotte/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-12-07T15:40:54Z
+- **Sist oppdatert i arkivet:** 2026-12-14T17:49:48Z
 
 ## Innhold
 
@@ -32,15 +32,7 @@ Du kan bruke bostøttekalkulatoren for å finne ut om du har rett til bostøtte 
 
 Neste svar og utbetaling: 18. desember
 
-Next response and payment: 18 December
-
-Boahtte vástádus ja máksin: juovlamánus 18.b.
-
 Neste søknadsfrist: 25. desember
-
-Next application deadline: 25 December
-
-Boahtte ohcanáigemearri: juovlamánus 25.b.
 
 [Datoer for utbetaling](https://www.husbanken.no/person/bostotte/utbetalingsdatoer/)
 
@@ -73,3 +65,4 @@ Sist oppdatert: 04.12.2026
 - **2026-11-21** Innhold endret (se git-historikk for diff)
 - **2026-11-29** Innhold endret (se git-historikk for diff)
 - **2026-12-07** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

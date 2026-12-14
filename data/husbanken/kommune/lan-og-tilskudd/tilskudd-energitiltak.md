@@ -1,4 +1,4 @@
-<!-- innholds-hash: 00e18ed7bcd224b1c99ad58f4aa2124fb4f181ed6efae21497580e0a12c0b69f -->
+<!-- innholds-hash: 1fae4975c12925a40f6e14cdbfcd39f96fbc240d805f6efdd36f9a06242420c6 -->
 
 # Tilskot til energitiltak i kommunale bustader
 
@@ -6,37 +6,25 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-energitiltak/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-29T15:40:03Z
+- **Sist oppdatert i arkivet:** 2026-12-14T18:42:33Z
 
 ## Innhold
 
 ## Tilskot til energitiltak i kommunale bustader
 
-Tilskotet skal gå til tiltak som minskar behov for energi i kommunale utleigebustader, omsorgsbustader og sjukeheimar.
+Tilskotet skal gå til tiltak som minskar behov for energi i kommunale utleigebustader, omsorgsbustader og sjukeheimar. Tilskotet er avvikla frå 2027. På denne sida fins informasjon til kommunar som skal søke om utbetaling av tilskot.
 
-Målet er at dei som leiger bustad av kommunen skal få lågare utgifter til kjøpt energi og ei permanent forbetring av bygget dei bur i.
+Kommunar som har fått tilsegn om tilskot får pengane utbetalte når tiltaka er gjennomførte og dokumenterte. Her ser de korleis de går fram.
 
-### Tomt for tilskot til energitiltak i 2026
+### Tilskot til energitiltak blir avvikla
 
-Husbanken har brukt opp tilskotsmidla for i år, og tar difor ikkje imot fleie søknader. Regjeringa foreslår å avvikle tilskotsordninga i statsbudsjettet for 2027.
+Husbanken har brukt opp tilskotsmidla for 2026, og tar difor ikkje imot fleie søknader. Tilskotsordninga er avvikla i statsbudsjettet for 2027.
 
-### Eksempel på energitiltak i kommunane
+### Informasjon til utbetaling av tilskot
 
-Energitiltak og sal
-
-[Rindal kommune](https://www.husbanken.no/eksempler/energitiltak-rindal-kommune/)
-
-Kommunen gjorde energitiltak i seks utleigebustader og selde deretter bustadene til leigetakarane, ved hjelp av startlån. Det gav lågare utgifter og større økonomisk tryggleik for bebuarane.
-
-Oppgradering av vindauge
-
-[Oslo kommune](https://www.husbanken.no/eksempler/nordseterhjemmet-i-oslo/)
-
-Kommunen reduserte straumbruken og halverte byggekostnadene ved å gjenbruke vindauge. Arbeidet ble gjort medan sjukeheimen var i full drift, og utan store forstyrringar for bebuarane.
-
-### Mytar og mis­forståingar
-
-### Meir om tilskotet
+- Når kommunen søker om å få tilskotet utbetalt, skal tiltaka være gjennomførte og dokumenterte.
+- Kommunen skal rapportere på kva tiltak som er gjennomført, kva slags bustader det er gjort tiltak i, og forventa redusert energibehov.
+- Søknad om utbetaling må sendast innan to år frå tilsegnet er gitt.
 
 [Forskrift (lovdata.no)](https://lovdata.no/dokument/SF/forskrift/2022-12-28-2525)
 
@@ -44,7 +32,7 @@ Kommunen reduserte straumbruken og halverte byggekostnadene ved å gjenbruke vin
 
 [Rettleiar](https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-energitiltak/veileder/)
 
-Sist oppdatert: 27.11.2026
+Sist oppdatert: 14.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-energitiltak/) av norges-lover-bot.*
@@ -53,3 +41,4 @@ Sist oppdatert: 27.11.2026
 
 - **2026-10-07** Første gang hentet
 - **2026-11-29** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

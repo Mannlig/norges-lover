@@ -1,4 +1,4 @@
-<!-- innholds-hash: a37bb97977220f8fc49f9e6adcbe39a6de62bbf7d45054de539e4551f23aa90a -->
+<!-- innholds-hash: d40e47443b541d21dc5cdb56748027071668a51249f93d29051cc51c15286c63 -->
 
 # Lån til å oppgradere boliger - for bransjeaktører
 
@@ -6,13 +6,17 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/bransje/oppgradering/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T10:53:55Z
+- **Sist oppdatert i arkivet:** 2026-12-14T17:59:29Z
 
 ## Innhold
 
 ## Lån til å oppgradere boliger - for bransjeaktører
 
 Profesjonelle aktører kan søke om lån fra Husbanken til å oppgradere boliger. Hovedregelen er at oppgraderingen skal være så omfattende at den både reduserer energiforbruk og øker tilgjengeligheten betraktelig.
+
+Endringer i låneordningen
+
+### Nye lånekriterier fra 2027 – Søknad åpner 1. februar
 
 Husbanken kan gi lån til oppgradering av eide boliger (for eksempel borettslag), boliger for salg og utleie.
 
@@ -70,3 +74,4 @@ Sist oppdatert: 30.03.2026
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-14** Innhold endret (se git-historikk for diff)

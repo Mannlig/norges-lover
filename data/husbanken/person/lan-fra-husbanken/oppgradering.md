@@ -1,4 +1,4 @@
-<!-- innholds-hash: ab1ab42c340bb21ce12107068e0674445cc83fb2b83cb0f5d8cf85d4dc09673f -->
+<!-- innholds-hash: 1e244cd327d0040b1000392372f39359d9f6c84c12bad4feab3519c12a257052 -->
 
 # Lån til å oppgradere bolig
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/lan-fra-husbanken/oppgradering/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-29T14:49:14Z
+- **Sist oppdatert i arkivet:** 2026-12-14T17:52:24Z
 
 ## Innhold
 
@@ -21,7 +21,7 @@ Husbanken gir ikke lån til vanlig oppussing. Men generell oppussing kan inngå 
 Disse to lånene blir ofte forvekslet. Sjekk hvilket lån som passer for deg før du søker:
 
 - Startlån og tilskudd fra kommunen: For deg som vil tilpasse boligen på grunn av alder eller nedsatt funksjonsevne, og ikke får lån i en vanlig bank. I noen kommuner kan du kombinere lånet med et tilskudd. [Gå til startlån og tilskudd](https://www.husbanken.no/person/startlaan/soke-startlaan-og-tilskudd/).
-- Lån til å oppgradere bolig: For deg som vil gjøre større oppgraderinger som forbedrer både energiforbruk og tilgjengelighet i boligen. For eksempel bytte yttertak og yttervegger, bygge om inngangsparti eller installere heis. Hvis det er slike oppgraderinger du skal søke om lån til, er du på rett sted.
+- Lån til å oppgradere bolig: For deg som vil gjøre større oppgraderinger som forbedrer energiforbruk eller tilgjengelighet i boligen. For eksempel bytte yttertak og yttervegger, bygge om inngangsparti eller installere heis. Hvis det er slike oppgraderinger du skal søke om lån til, er du på rett sted.
 
 ### Om lånet
 
@@ -51,7 +51,7 @@ Vi behandler søknader fortløpende
 
 [Gebyrer](https://www.husbanken.no/rente/gebyr/)
 
-Sist oppdatert: 02.02.2026
+Sist oppdatert: 14.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/lan-fra-husbanken/oppgradering/) av norges-lover-bot.*
@@ -62,3 +62,4 @@ Sist oppdatert: 02.02.2026
 - **2026-11-07** Innhold endret (se git-historikk for diff)
 - **2026-11-14** Innhold endret (se git-historikk for diff)
 - **2026-11-29** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)
