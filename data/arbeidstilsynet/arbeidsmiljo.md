@@ -1,4 +1,4 @@
-<!-- innholds-hash: 8ebd126d66425d3cca7904e796ca1d984f40221d6362d1fe85ad33dd37b46b97 -->
+<!-- innholds-hash: 4676f11397f2f4cae60fe8b7b4fffcec8fdfe9b551d10015c370646fd56a5761 -->
 
 # Arbeidsmiljø
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Arbeidstilsynet – https://www.arbeidstilsynet.no/arbeidsmiljo/
 - **Kategori:** Arbeidsmiljø og HMS
-- **Sist oppdatert i arkivet:** 2026-10-13T22:07:28Z
+- **Sist oppdatert i arkivet:** 2026-12-14T09:07:27Z
 
 ## Innhold
 
@@ -45,6 +45,8 @@ Det lønner seg å investere i arbeidsmiljøet. I gode arbeidsmiljø øker produ
 [Inneklima og luftkvalitet på arbeidsplassen](https://www.arbeidstilsynet.no/arbeidsmiljo/inneklima/)
 
 [Innkvartering av arbeidstakere](https://www.arbeidstilsynet.no/arbeidsmiljo/innkvartering-av-arbeidstakere/)
+
+[Kunstig intelligens og arbeidsmiljø](https://www.arbeidstilsynet.no/arbeidsmiljo/kunstig-intelligens-og-arbeidsmiljo/)
 
 [Organisatorisk arbeidsmiljø](https://www.arbeidstilsynet.no/arbeidsmiljo/organisatorisk-arbeidsmiljo/)
 
@@ -85,3 +87,4 @@ Fann du det du leitte etter?
 
 - **2026-05-22** Første gang hentet
 - **2026-10-13** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

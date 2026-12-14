@@ -1,4 +1,4 @@
-<!-- innholds-hash: 93af63b55b1c21b6e5322eda4f18fb3fc76d237050d88b17d6cbd7430303b427 -->
+<!-- innholds-hash: 386a0e5bb88b2c422da5b0c580a02c2b2921dbf6fe6bbf934a5c4f09bd67cf94 -->
 
 # Høringer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Arbeidstilsynet – https://www.arbeidstilsynet.no/regelverk/horinger/
 - **Kategori:** Arbeidsmiljø og HMS
-- **Sist oppdatert i arkivet:** 2026-12-06T07:59:46Z
+- **Sist oppdatert i arkivet:** 2026-12-14T09:26:04Z
 
 ## Innhold
 
@@ -20,6 +20,7 @@ En liste over høringsinstanser ligger lagt ved alle høringene. Alle kan gi inn
 
 ### Pågående høringer
 
+- Høringsfrist 01. april 2027 [Høring - forslag til endring i reglene om regionale verneombud](https://www.arbeidstilsynet.no/regelverk/horinger/horing/?hearingId=3613)
 - Høringsfrist 31. januar 2027 4 svar [Høring - Fjerne kravet til røntgenundersøkelse ved bergarbeid](https://www.arbeidstilsynet.no/regelverk/horinger/horing/?hearingId=3884)
 
 ### Avsluttede høringer
@@ -52,3 +53,4 @@ En liste over høringsinstanser ligger lagt ved alle høringene. Alle kan gi inn
 - **2026-10-29** Innhold endret (se git-historikk for diff)
 - **2026-11-28** Innhold endret (se git-historikk for diff)
 - **2026-12-06** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

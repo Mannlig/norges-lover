@@ -1,18 +1,18 @@
 # Systemstatus – norges-lover-bot
 
-**Sist kjørt:** 2026-12-14 02:25 UTC
-**Kode:** `438495d3b`
-**Rundetid:** 4 t 35 min
+**Sist kjørt:** 2026-12-14 11:17 UTC
+**Kode:** `8d156d823`
+**Rundetid:** 6 t 51 min
 
 <!-- helse: stortinget=OK skatteetaten=OK dibk=OK nav=OK arbeidstilsynet=OK husbanken=OK -->
 
 | Kilde | Status | Nye | Endret | Uendret | Hentet OK | Feilet | Borte | I kø |
 |---|---|---|---|---|---|---|---|---|
 | stortinget | OK | 0 | 0 | 0 | 5 | 0 | 0 | 0 |
-| skatteetaten | OK | 112 | 0 | 38 | 162 | 0 | 13 | 41064 |
+| skatteetaten | OK | 112 | 0 | 38 | 150 | 0 | 0 | 40914 |
 | dibk | OK | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| nav | OK | 0 | 0 | 150 | 150 | 0 | 0 | 7995 |
-| arbeidstilsynet | OK | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| nav | OK | 0 | 0 | 150 | 177 | 0 | 5 | 8388 |
+| arbeidstilsynet | OK | 0 | 2 | 93 | 115 | 0 | 7 | 0 |
 | husbanken | OK | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 *«Uendret» betyr at siden ble hentet og sjekket uten at innholdet hadde endret seg.*
