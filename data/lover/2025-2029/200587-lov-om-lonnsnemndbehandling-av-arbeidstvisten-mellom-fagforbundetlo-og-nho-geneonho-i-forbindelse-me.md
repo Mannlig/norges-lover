@@ -1,4 +1,4 @@
-<!-- innholds-hash: 2fc00a63b30f443a4a7d7be1424e7da8b2a32df17bf292174530c306b9f9fc21 -->
+<!-- innholds-hash: 6f2b54002e6bf35e4fe24b41fc73c2ce1c21185ae8bb2c42a310d8435531e021 -->
 
 # Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200587
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -37,7 +37,27 @@
   },
   "korttittel": "Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten",
   "sak_fremmet_id": 200587,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Kjølmoen",
+      "foedselsdato": "/Date(105228000000+0200)/",
+      "fornavn": "Per Vidar",
+      "id": "PERKJL",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "MR",
+        "navn": "Møre og Romsdal"
+      },
+      "parti": {
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
   "status": 2,
   "tittel": "Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten",
@@ -51,3 +71,4 @@
 
 - **2026-12-11** Første gang hentet
 - **2026-12-14** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

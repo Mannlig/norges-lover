@@ -1,4 +1,4 @@
-<!-- innholds-hash: e444c8c0c4518f53cca4eb5bd0b660d7d863c9f726253d2c93f79238ef6d8543 -->
+<!-- innholds-hash: 0fbbac7cfcf079aad8cd7864fd1803d2b5684de436a212d02ab4d06d3afa3a4b -->
 
 # Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen, Ingunn Skogmo-Nordvang og Erlend Wiborg om å oppheve aldersgrense for kjøreseddel
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -152,7 +152,27 @@
   },
   "korttittel": "Representantforslag om å oppheve aldersgrense for kjøreseddel",
   "sak_fremmet_id": 200577,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Vestenfor",
+      "foedselsdato": "/Date(110152800000+0200)/",
+      "fornavn": "Solveig",
+      "id": "SOLVES",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Bu",
+        "navn": "Buskerud"
+      },
+      "parti": {
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1796857200000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen, Ingunn Skogmo-Nordvang og Erlend Wiborg om å oppheve aldersgrense for kjøreseddel",
@@ -166,3 +186,4 @@
 
 - **2026-12-09** Første gang hentet
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

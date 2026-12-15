@@ -1,4 +1,4 @@
-<!-- innholds-hash: 37c570e9e8b7a92c4d743ba29fb59ac6e48e895f79652b075d8483779353c59d -->
+<!-- innholds-hash: 7abd23398bb4749a0ba0492d33fdf34c7e266e9f4eaa5ce2847ded420c57894f -->
 
 # Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -40,19 +40,19 @@
   "saksordfoerer_liste": [
     {
       "doedsdato": null,
-      "etternavn": "Sjursæther",
-      "foedselsdato": "/Date(1149717600000+0200)/",
-      "fornavn": "Frøya Skjold",
-      "id": "FRYSJU",
-      "kjoenn": 1,
+      "etternavn": "Almeland",
+      "foedselsdato": "/Date(670201200000+0100)/",
+      "fornavn": "Grunde",
+      "id": "GKAL",
+      "kjoenn": 2,
       "fylke": {
         "historisk_fylke": false,
-        "id": "Ho",
-        "navn": "Hordaland"
+        "id": "Os",
+        "navn": "Oslo"
       },
       "parti": {
-        "id": "MDG",
-        "navn": "Miljøpartiet De Grønne",
+        "id": "V",
+        "navn": "Venstre",
         "representert_parti": true
       },
       "vara_representant": false
@@ -72,3 +72,4 @@
 - **2026-12-04** Første gang hentet
 - **2026-12-08** Innhold endret (se git-historikk for diff)
 - **2026-12-08** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

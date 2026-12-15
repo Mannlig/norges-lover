@@ -1,4 +1,4 @@
-<!-- innholds-hash: 18c93a1f621228896a81470acf6ddcf0e3ac736dc2b39f413e604699d8d0134a -->
+<!-- innholds-hash: fcd0b5fe36ac32fc8c7667b190d54411d8b8f743f0c3480e88a7b288add25054 -->
 
 # Skatter og avgifter 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200450
 - **Type:** 1
 - **Korttittel:** Skatter og avgifter 2027
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 LS (2026–2027); Innst. 3 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Forurensning, Vegtrafikk, Forsikring, Skattefradrag, Skatter, Landbruksprodukter, Elektrisitet, Olje og gass, Avgifter, Merverdiavgift, Toll, Banker, Utenrikshandel, Luftfart, Næringsliv, Bergverk, Jordbruk, Fylkeskommunenes økonomi, Kommunenes økonomi, Sjøfart, Kommunikasjonsteknologi, Lokalforvaltning, Statsbudsjettet, Trygder, Finanser, Folkehelse, Rusmidler, Distriktspolitikk, Industri
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200450
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -263,7 +263,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Skatter og avgifter 2027",
   "type": 1
 }
@@ -280,3 +280,4 @@
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

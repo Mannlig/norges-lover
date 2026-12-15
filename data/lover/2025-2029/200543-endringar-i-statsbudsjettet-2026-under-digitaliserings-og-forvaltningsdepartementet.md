@@ -1,4 +1,4 @@
-<!-- innholds-hash: b064bb7b826ff8b1221f8046b37bf365b15760e17333a773072b0f068de5fad4 -->
+<!-- innholds-hash: 8d80246c121612c6cb0d7c9421d4db8f16257519571f6495f4614475f172b7b9 -->
 
 # Endringar i statsbudsjettet 2026 under Digitaliserings- og forvaltningsdepartementet
 
@@ -9,12 +9,12 @@
 - **Type:** 1
 - **Korttittel:** Endringar i statsbudsjettet 2026 under Digitaliserings- og forvaltningsdepartementet
 - **Status:** 2
-- **Henvisning:** Prop. 20 S (2026–2027)
+- **Henvisning:** Prop. 20 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Samferdsel, Redningstjeneste, Internasjonalt samarbeid, Regjeringen, Statens personalpolitikk, Forskning, Forsikring, Departementer, Statslån, Arbeidsvilkår, Næringsliv, Statsforvaltning, Statseiendommer, Eu/eøs, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Kongen
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-07T18:36:11Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200543
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -154,10 +154,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 20 S (2026–2027)",
+  "henvisning": "Prop. 20 S (2026–2027), Innst. 112 S (2026-2027)",
   "id": 200543,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17668,
+  "innstilling_kode": 1,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -165,7 +165,7 @@
   "korttittel": "Endringar i statsbudsjettet 2026 under Digitaliserings- og forvaltningsdepartementet",
   "sak_fremmet_id": 200543,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringar i statsbudsjettet 2026 under Digitaliserings- og forvaltningsdepartementet",
   "type": 1
@@ -179,3 +179,4 @@
 - **2026-11-20** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-07** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

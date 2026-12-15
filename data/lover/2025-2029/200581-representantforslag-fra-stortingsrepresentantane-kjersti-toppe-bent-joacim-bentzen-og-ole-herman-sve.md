@@ -1,4 +1,4 @@
-<!-- innholds-hash: 312a0aff81f28e5150c07df6e32d1045b3b3ff5dc22091f8910d438f9bc22c80 -->
+<!-- innholds-hash: 02e8a2608900b6230305b0c658d9973944492a5684e659dad19ea9341429e6d7 -->
 
 # Representantforslag frå stortingsrepresentantane Kjersti Toppe, Bent-Joacim Bentzen og Ole Herman Sveian om tid og omsorg til barselkvinnene
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -49,7 +49,7 @@
     {
       "doedsdato": null,
       "etternavn": "Toppe",
-      "foedselsdato": "/Date(-69469200000+0200)/",
+      "foedselsdato": "/Date(-69472800000+0200)/",
       "fornavn": "Kjersti",
       "id": "KJT",
       "kjoenn": 1,
@@ -95,7 +95,27 @@
   },
   "korttittel": "Representantforslag om tid og omsorg til barselkvinnene",
   "sak_fremmet_id": 200581,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Røse",
+      "foedselsdato": "/Date(723337200000+0100)/",
+      "fornavn": "Ida Lindtveit",
+      "id": "IDARSE",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ak",
+        "navn": "Akershus"
+      },
+      "parti": {
+        "id": "KrF",
+        "navn": "Kristelig Folkeparti",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
   "status": 2,
   "tittel": "Representantforslag frå stortingsrepresentantane Kjersti Toppe, Bent-Joacim Bentzen og Ole Herman Sveian om tid og omsorg til barselkvinnene",
@@ -109,3 +129,4 @@
 
 - **2026-12-10** Første gang hentet
 - **2026-12-14** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: ae416472f350ebeb21f445e7fc0673fe907468894a69c6851c996f974b331d50 -->
+<!-- innholds-hash: e9d2f03e9fcaed4d88f9414e7e2b408bd325c62adc3298e01b8f0823fa5fb303 -->
 
 # Endringer i arbeidsmiljøloven (forskriftshjemmel om maskiner og annet arbeidsutstyr) og samtykke til godkjenning av EØS-komiteens beslutning nr. 171/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/1230 om maskiner
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Endringer i arbeidsmiljøloven (forskriftshjemmel om maskiner og annet arbeidsutstyr) og samtykke til godkjenning av EØS-komiteens beslutning nr. 171/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/1230 om maskiner (S-delen)
 - **Status:** 2
-- **Henvisning:** Prop. 7 LS (2026–2027)
+- **Henvisning:** Prop. 7 LS (2026–2027), Innst. 115 S (2026-2027)
 - **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** Eu/eøs, Kommunikasjonsteknologi, Arbeidsmiljø
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-11T09:22:16Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200503
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -49,10 +49,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 7 LS (2026–2027)",
+  "henvisning": "Prop. 7 LS (2026–2027), Innst. 115 S (2026-2027)",
   "id": 200503,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17669,
+  "innstilling_kode": 1,
   "komite": {
     "id": "ARBSOS",
     "navn": "Arbeids- og sosialkomiteen"
@@ -80,7 +80,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1794265200000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringer i arbeidsmiljøloven (forskriftshjemmel om maskiner og annet arbeidsutstyr) og samtykke til godkjenning av EØS-komiteens beslutning nr. 171/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/1230 om maskiner",
   "type": 2
@@ -95,3 +95,4 @@
 - **2026-11-09** Innhold endret (se git-historikk for diff)
 - **2026-11-10** Innhold endret (se git-historikk for diff)
 - **2026-11-11** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

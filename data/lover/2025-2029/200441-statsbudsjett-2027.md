@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4542b6596718459ea5edbb041a4891391b4005a4005ede37dec5877ef21f5284 -->
+<!-- innholds-hash: 36f4a2881b4e95c01800013dea7336dd80619d51e224bae3e0eba61005c51bc6 -->
 
 # Statsbudsjett 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200441
 - **Type:** 1
 - **Korttittel:** Statsbudsjettet 2027 (kapitler fordelt til kontroll- og konstitusjonskomiteen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 10 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** Riksrevisjonen, Forsvar, Politi og påtalemyndighet, Sivilombudet, Menneskerettigheter, Utviklingssamarbeid, Samfunnssikkerhet, Statsbudsjettet, Stortinget
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200441
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -123,7 +123,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Statsbudsjett 2027",
   "type": 1
 }
@@ -137,3 +137,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

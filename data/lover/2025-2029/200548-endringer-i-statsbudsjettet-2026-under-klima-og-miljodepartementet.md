@@ -1,4 +1,4 @@
-<!-- innholds-hash: 983e61537471ec835713e60bf4d04eefe18b3dd236bb8f202c7ada1c763f8b83 -->
+<!-- innholds-hash: 87b4c75f5cef08f1ed64de77263ab4fb61af88d5e53c2faa7c77b2230fdca0a1 -->
 
 # Endringer i statsbudsjettet 2026 under  Klima- og miljødepartementet
 
@@ -9,12 +9,12 @@
 - **Type:** 1
 - **Korttittel:** Endringer i statsbudsjettet 2026 under  Klima- og miljødepartementet
 - **Status:** 2
-- **Henvisning:** Prop. 15 S (2026–2027)
+- **Henvisning:** Prop. 15 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Forurensning, Internasjonalt samarbeid, Naturvern, Forskning, Departementer, Elektrisitet, Kulturvern, Kommunenes økonomi, Miljøvern, Sjøfart, Statseiendommer, Utviklingssamarbeid, Polarområder
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200548
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -119,10 +119,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 15 S (2026–2027)",
+  "henvisning": "Prop. 15 S (2026–2027), Innst. 112 S (2026-2027)",
   "id": 200548,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17668,
+  "innstilling_kode": 1,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -130,7 +130,7 @@
   "korttittel": "Endringer i statsbudsjettet 2026 under  Klima- og miljødepartementet",
   "sak_fremmet_id": 200548,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringer i statsbudsjettet 2026 under  Klima- og miljødepartementet",
   "type": 1
@@ -144,3 +144,4 @@
 - **2026-11-20** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-11** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

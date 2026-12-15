@@ -1,4 +1,4 @@
-<!-- innholds-hash: b3b702d8f9fd8dc168b05a60f278fa524872a83bc5d1408db62eaacc5edf68bf -->
+<!-- innholds-hash: 3184ad78faf61860e4f6af8d1a8789c9812825fc91cdadce4e46a74240e383e5 -->
 
 # Endringar i folketrygdlova og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200504
 - **Type:** 3
 - **Korttittel:** Endringar i folketrygdlova og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)
-- **Status:** 2
-- **Henvisning:** Prop. 9 L (2026–2027), Innst. 109 L (2026-2027)
+- **Status:** 1
+- **Henvisning:** Prop. 9 L (2026–2027), Innst. 109 L (2026-2027), Lovvedtak 30 (2026-2027)
 - **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** Trygder
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200504
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -35,7 +35,7 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 9 L (2026–2027), Innst. 109 L (2026-2027)",
+  "henvisning": "Prop. 9 L (2026–2027), Innst. 109 L (2026-2027), Lovvedtak 30 (2026-2027)",
   "id": 200504,
   "innstilling_id": 17664,
   "innstilling_kode": 2,
@@ -67,7 +67,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Endringar i folketrygdlova og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)",
   "type": 3
 }
@@ -82,3 +82,4 @@
 - **2026-11-11** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: b2c3dbecc807a0ebc2a2c178e2c90c24bf9c7c427cc71d8e416b0c70ad1d7725 -->
+<!-- innholds-hash: 55df3b56f0c77a3c7ad5f815e54c2065eb7a3098662e3af0be406a476d677202 -->
 
 # Endringer i statsbudsjettet 2026 under  Landbruks- og matdepartementet
 
@@ -9,12 +9,12 @@
 - **Type:** 1
 - **Korttittel:** Endringer i statsbudsjettet 2026 under  Landbruks- og matdepartementet
 - **Status:** 2
-- **Henvisning:** Prop. 25 S (2026–2027)
+- **Henvisning:** Prop. 25 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Forurensning, Forskning, Landbruk, Departementer, Landbruksprodukter, Elektrisitet, Avgifter, Priser og konkurranseforhold, Næringsutvikling, Jordbruk, Husdyr, Naturskader, Veterinærvesen, Samfunnssikkerhet, Skogbruk, Distriktspolitikk
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200540
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -140,10 +140,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 25 S (2026–2027)",
+  "henvisning": "Prop. 25 S (2026–2027), Innst. 112 S (2026-2027)",
   "id": 200540,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17668,
+  "innstilling_kode": 1,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -151,7 +151,7 @@
   "korttittel": "Endringer i statsbudsjettet 2026 under  Landbruks- og matdepartementet",
   "sak_fremmet_id": 200540,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringer i statsbudsjettet 2026 under  Landbruks- og matdepartementet",
   "type": 1
@@ -165,3 +165,4 @@
 - **2026-11-20** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-11** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5012439052a658fbf55ada485b924a541f8500bd2b7c51a55779c6ffd186cfd0 -->
+<!-- innholds-hash: 8c0ec00890a3a13f1867ed3853f297256efeaa3988899f79116561458262d8f0 -->
 
 # Statsbudsjett 2027
 
@@ -14,7 +14,7 @@
 - **Emner:** Havbruk, Kommunikasjonsteknologi, Statsbudsjettet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200451
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -51,7 +51,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 LS (2026–2027); Innst. 5 S (2026-2027)",
   "id": 200451,
-  "innstilling_id": -1,
+  "innstilling_id": 17562,
   "innstilling_kode": 0,
   "komite": {
     "id": "FINANS",
@@ -80,7 +80,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791324000000+0200)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027",
   "type": 1
@@ -96,3 +96,4 @@
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

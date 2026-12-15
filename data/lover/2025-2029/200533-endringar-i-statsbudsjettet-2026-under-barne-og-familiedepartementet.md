@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1edde2e27b9bb31281e3d9612a2c814f9d485bf1147df757706ee2d922672145 -->
+<!-- innholds-hash: 08cad83f2bbaa0b686bc502cc558f388ce2993248ec4a76d9f77d0cb355c98fb -->
 
 # Endringar i statsbudsjettet 2026 under Barne- og familiedepartementet
 
@@ -9,12 +9,12 @@
 - **Type:** 1
 - **Korttittel:** Endringar i statsbudsjettet 2026 under Barne- og familiedepartementet
 - **Status:** 2
-- **Henvisning:** Prop. 14 S (2026–2027)
+- **Henvisning:** Prop. 14 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Den norske kirke, Sosiale tjenester, Innvandrere, Internasjonalt samarbeid, Samer, Familie, Barn, Barnevern, Forskning, Departementer, Svangerskap, Forbrukersaker, Kulturvern, Ungdommer, Kommunenes økonomi, Utviklingssamarbeid, Trygder, Psykisk helse
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-07T18:36:11Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200533
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -154,10 +154,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 14 S (2026–2027)",
+  "henvisning": "Prop. 14 S (2026–2027), Innst. 112 S (2026-2027)",
   "id": 200533,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17668,
+  "innstilling_kode": 1,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -165,7 +165,7 @@
   "korttittel": "Endringar i statsbudsjettet 2026 under Barne- og familiedepartementet",
   "sak_fremmet_id": 200533,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringar i statsbudsjettet 2026 under Barne- og familiedepartementet",
   "type": 1
@@ -179,3 +179,4 @@
 - **2026-11-20** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-07** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

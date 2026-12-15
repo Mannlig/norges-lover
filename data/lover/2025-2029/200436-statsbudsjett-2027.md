@@ -1,4 +1,4 @@
-<!-- innholds-hash: 5e456c7c0ea9898ce0745c5bf0c54e80c99ed85d65ffdcf64cc722b3ad5c9a6d -->
+<!-- innholds-hash: 4c53d0b41b0106c642d61b90e9d93515161f8128a140b7e5a69001f1423d9cf3 -->
 
 # Statsbudsjett 2027 - Tilfeldige utgifter og inntekter, finansadministrasjon, utbytte, 90-poster, Statens pensjonsfond utland
 
@@ -14,7 +14,7 @@
 - **Emner:** Energi, Sysselsetting, Sosiale tjenester, Rettsvesen, Forurensning, Internasjonalt samarbeid, Studiefinansiering, Statens personalpolitikk, Forskning, Vegtrafikk, Departementer, Skatteadministrasjon, Helsevesen, Elektrisitet, Olje og gass, Avgifter, Merverdiavgift, Toll, Priser og konkurranseforhold, Statslån, Banker, Norges bank, Utenrikshandel, Jernbaner, Luftfart, Næringsliv, Næringsutvikling, Statlig eierskap, Fylkeskommunenes økonomi, Kommunenes økonomi, Husbanken, Politiske partier, Statsforvaltning, Statseiendommer, Økonomisk samarbeid, Utviklingssamarbeid, Polarområder, Kommunikasjonsteknologi, Samfunnssikkerhet, Lokalforvaltning, Statsbudsjettet, Trygder, Finanser, Vegvesen, Skogbruk, Stortinget, Rusmidler, Distriktspolitikk, Industri, Statens pensjonsfond
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T13:02:29Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200436
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -380,7 +380,7 @@
   "forslagstiller_liste": [],
   "henvisning": "Prop. 1 S (2026–2027); Innst. 5 S (2026-2027)",
   "id": 200436,
-  "innstilling_id": -1,
+  "innstilling_id": 17562,
   "innstilling_kode": 0,
   "komite": {
     "id": "FINANS",
@@ -409,7 +409,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791324000000+0200)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Statsbudsjett 2027 - Tilfeldige utgifter og inntekter, finansadministrasjon, utbytte, 90-poster, Statens pensjonsfond utland",
   "type": 1
@@ -425,3 +425,4 @@
 - **2026-10-15** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

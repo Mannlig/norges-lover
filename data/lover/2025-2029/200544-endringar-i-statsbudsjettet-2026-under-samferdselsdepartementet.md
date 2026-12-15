@@ -1,4 +1,4 @@
-<!-- innholds-hash: a00d9f8a87d39531aad13d584b0953fa2ae0da3474f3a8c94d2092938158de64 -->
+<!-- innholds-hash: 95f59ce8a364434214fdd970c7b391f0bcad7444338741545166c7e0668f26e7 -->
 
 # Endringar i statsbudsjettet 2026 under Samferdselsdepartementet
 
@@ -9,12 +9,12 @@
 - **Type:** 1
 - **Korttittel:** Endringar i statsbudsjettet 2026 under Samferdselsdepartementet
 - **Status:** 2
-- **Henvisning:** Prop. 19 S (2026–2027)
+- **Henvisning:** Prop. 19 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Samferdsel, Post, Forurensning, Internasjonalt samarbeid, Forskning, Funksjonshemmede, Departementer, Statslån, Jernbaner, Luftfart, Ferger, Statlig eierskap, Naturskader, Fylkeskommunenes økonomi, Kommunenes økonomi, Samfunnssikkerhet, Vegvesen
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200544
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -147,10 +147,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 19 S (2026–2027)",
+  "henvisning": "Prop. 19 S (2026–2027), Innst. 112 S (2026-2027)",
   "id": 200544,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17668,
+  "innstilling_kode": 1,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -158,7 +158,7 @@
   "korttittel": "Endringar i statsbudsjettet 2026 under Samferdselsdepartementet",
   "sak_fremmet_id": 200544,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringar i statsbudsjettet 2026 under Samferdselsdepartementet",
   "type": 1
@@ -172,3 +172,4 @@
 - **2026-11-20** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-11** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

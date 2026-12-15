@@ -1,4 +1,4 @@
-<!-- innholds-hash: d468100b6bba262385dcf501093e03df4463af7465eeaa75680cef98a2670aac -->
+<!-- innholds-hash: 4f3caf0b5bd674cb800738fec524103967af27c999db2289492bdfc63113b44c -->
 
 # Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200585
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -37,7 +37,27 @@
   },
   "korttittel": "Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)",
   "sak_fremmet_id": 200585,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Langfeldt",
+      "foedselsdato": "/Date(-58323600000+0100)/",
+      "fornavn": "Morgan",
+      "id": "MORL",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Bu",
+        "navn": "Buskerud"
+      },
+      "parti": {
+        "id": "FrP",
+        "navn": "Fremskrittspartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
   "status": 2,
   "tittel": "Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)",
@@ -51,3 +71,4 @@
 
 - **2026-12-11** Første gang hentet
 - **2026-12-14** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 758d565a912b56c74ee7b3ef9f7e432b23833b722ed5ccd26fee17b459ccac63 -->
+<!-- innholds-hash: 09fd4c3c65a7500d503ec5b054c45440902f9f39eb5f19ab101dc9d73d9ac257 -->
 
 # Statsbudsjett 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200439
 - **Type:** 1
 - **Korttittel:** Statsbudsjettet 2027 (kapitler fordelt til næringskomiteen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 8 S (2026-2027)
 - **Komité:** Næringskomiteen
 - **Emner:** Energi, Sysselsetting, Fiskerier, Fangst, Handel, Forurensning, Internasjonalt samarbeid, Naturvern, Forskning, Landbruk, Departementer, Kunst, Landbruksprodukter, Elektrisitet, Priser og konkurranseforhold, Statslån, Fiskeomsetning, Havbruk, Varehandel, Forbrukersaker, Utenrikshandel, Reiselivsnæring, Næringsliv, Næringsutvikling, Bergverk, Statlig eierskap, Kulturvern, Jordbruk, Husdyr, Naturskader, Reindrift, Veterinærvesen, Fylkeskommunenes økonomi, Kommunenes økonomi, Miljøvern, Kartverk, Sjøfart, Sikkerhet til sjøs, Statsforvaltning, Statseiendommer, Eu/eøs, Utviklingssamarbeid, Polarområder, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Statsbudsjettet, Folkehelse, Verftsindustri, Skogbruk, Distriktspolitikk, Industri, Frivillighet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T15:54:39Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200439
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -431,7 +431,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Statsbudsjett 2027",
   "type": 1
 }
@@ -446,3 +446,4 @@
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

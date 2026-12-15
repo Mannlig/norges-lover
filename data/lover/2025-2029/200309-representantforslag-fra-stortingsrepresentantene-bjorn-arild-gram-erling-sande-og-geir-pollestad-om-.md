@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1c22c500dd92dc18b4d3f1835b8769c07c31439a49dd9d8b9717061d469a53d9 -->
+<!-- innholds-hash: ff5a5a3ee0f1c6f72b1e01b75c454bcf1e37a0bf852b19566f51b2711b2600fe -->
 
 # Representantforslag fra stortingsrepresentantene Bjørn Arild Gram, Erling Sande og Geir Pollestad om forenklinger i SkatteFUNN-ordningen
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200309
 - **Type:** 1
 - **Korttittel:** Representantforslag om forenklinger i SkatteFUNN-ordningen
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Dokument 8:289 S (2025-2026), Innst. 3 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Forskning, Skattefradrag, Næringsutvikling
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200309
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 4,
   "emne_liste": [
     {
@@ -139,7 +139,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Representantforslag fra stortingsrepresentantene Bjørn Arild Gram, Erling Sande og Geir Pollestad om forenklinger i SkatteFUNN-ordningen",
   "type": 1
 }
@@ -177,3 +177,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

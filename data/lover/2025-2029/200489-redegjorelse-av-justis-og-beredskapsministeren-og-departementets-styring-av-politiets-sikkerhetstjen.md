@@ -1,4 +1,4 @@
-<!-- innholds-hash: a3c80875e71b2e2c0193ff319e6a325e9b9ffdfe397e09e6634d669b7a69e5e2 -->
+<!-- innholds-hash: 6b79c6ca0297772a0dd1c1897f43cf3997b48b11daeb5ceec1b4faac5bfc0231 -->
 
 # Redegjørelse av justis- og beredskapsministeren om PST og Justis- og beredskapsdepartementets styring av PST
 
@@ -10,11 +10,11 @@
 - **Korttittel:** Redegjørelse av justis- og beredskapsministeren om PST og Justis- og beredskapsdepartementets styring av PST
 - **Status:** 2
 - **Henvisning:** None
-- **Komité:** Kommunal- og forvaltningskomiteen
+- **Komité:** Justiskomiteen
 - **Emner:** Politi og påtalemyndighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200489
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -40,8 +40,8 @@
   "innstilling_id": -1,
   "innstilling_kode": 0,
   "komite": {
-    "id": "KOMMFORV",
-    "navn": "Kommunal- og forvaltningskomiteen"
+    "id": "JUSTIS",
+    "navn": "Justiskomiteen"
   },
   "korttittel": "Redegjørelse av justis- og beredskapsministeren om PST og Justis- og beredskapsdepartementets styring av PST",
   "sak_fremmet_id": 200489,
@@ -64,3 +64,4 @@
 - **2026-11-10** Innhold endret (se git-historikk for diff)
 - **2026-11-25** Innhold endret (se git-historikk for diff)
 - **2026-12-08** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

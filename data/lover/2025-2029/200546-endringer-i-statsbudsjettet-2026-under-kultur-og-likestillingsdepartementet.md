@@ -1,4 +1,4 @@
-<!-- innholds-hash: 45b4c749a7bbaf3639579f04d39abf7c4cf9f9f5257c884992b3f241d6e964e6 -->
+<!-- innholds-hash: 7c28a0835f86dd579d95e42dbbf5576abb3f38da7a5f27e49745facc8ad4afb5 -->
 
 # Endringer i statsbudsjettet 2026 under Kultur- og likestillingsdepartementet
 
@@ -9,12 +9,12 @@
 - **Type:** 1
 - **Korttittel:** Endringer i statsbudsjettet 2026 under Kultur- og likestillingsdepartementet
 - **Status:** 2
-- **Henvisning:** Prop. 24 S (2026–2027)
+- **Henvisning:** Prop. 24 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** Den norske kirke, Kultur, Likestilling, Forskning, Kunst, Kringkasting, Elektrisitet, Merverdiavgift, Priser og konkurranseforhold, Kulturvern, Massemedier, Statseiendommer, Eu/eøs, Frivillighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200546
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -126,10 +126,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 24 S (2026–2027)",
+  "henvisning": "Prop. 24 S (2026–2027), Innst. 112 S (2026-2027)",
   "id": 200546,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17668,
+  "innstilling_kode": 1,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -137,7 +137,7 @@
   "korttittel": "Endringer i statsbudsjettet 2026 under Kultur- og likestillingsdepartementet",
   "sak_fremmet_id": 200546,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringer i statsbudsjettet 2026 under Kultur- og likestillingsdepartementet",
   "type": 1
@@ -151,3 +151,4 @@
 - **2026-11-20** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-11** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

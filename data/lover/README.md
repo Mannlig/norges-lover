@@ -2,7 +2,7 @@
 
 Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger. **Dette er saksmetadata, ikke lovtekst.**
 
-**Antall dokumenter:** 2017
+**Antall dokumenter:** 2020
 
 ## Innhold
 
@@ -2022,7 +2022,10 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](2025-2029/200586-endringer-i-jordlova-og-skogbrukslova-omdisponering-fra-skog-til-innmarksbeite-overtredelsesgebyr-mv.md)
 - [Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten](2025-2029/200587-lov-om-lonnsnemndbehandling-av-arbeidstvisten-mellom-fagforbundetlo-og-nho-geneonho-i-forbindelse-me.md)
 - [Representantforslag fra stortingsrepresentantene Bjørn Larsen, Helge André Njåstad, Rune Midtun og Erlend Wiborg om retur og utsendelse av syrere i Norge](2025-2029/200588-representantforslag-fra-stortingsrepresentantene-bjorn-larsen-helge-andré-njastad-rune-midtun-og-erl.md)
+- [Riksrevisjonens undersøkelse av statens arbeid med CO2-fangst og -lagring](2025-2029/200589-riksrevisjonens-undersokelse-av-statens-arbeid-med-co2-fangst-og-lagring.md)
 - [Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets og Morten Stordalen om å stanse klimakrav for offshorefartøy](2025-2029/200590-representantforslag-fra-stortingsrepresentantene-kristoffer-sivertsen-tor-mikkel-wara-rikard-spets-o.md)
+- [Representantforslag fra stortingsrepresentantene Ole Herman Sveian, Trygve Slagsvold Vedum og Geir Pollestad om å stanse den varslede økningen i nettleien fra 1. januar 2027](2025-2029/200591-representantforslag-fra-stortingsrepresentantene-ole-herman-sveian-trygve-slagsvold-vedum-og-geir-po.md)
+- [Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Remi Sølvberg om å reversere teoretiseringa av norsk skole og kutte timetall](2025-2029/200592-representantforslag-fra-stortingsrepresentantene-hege-bae-nyholt-marie-sneve-martinussen-og-remi-sol.md)
 - [Grunnlovsforslag fra Ingvild Wetrhus Thorsvik, Guri Melby, Grunde Almeland, Ane Breivik, Abid Raja og Alfred Jens Bjørlo om ny § 103 (om rett til frivillig å avbryte eget svangerskap)](2025-2029/93233-grunnlovsforslag-fra-ingvild-wetrhus-thorsvik-guri-melby-grunde-almeland-ane-breivik-abid-raja-og-al.md)
 - [Grunnlovsforslag fra Michael Tetzschner om § 95 nytt tredje ledd (om at staten ikke skal kunne skatte- og avgiftsbelegge rettslig arbeid som utføres i forbindelse med saker som skal behandles av domstolene)](2025-2029/99311-grunnlovsforslag-fra-michael-tetzschner-om-95-nytt-tredje-ledd-om-at-staten-ikke-skal-kunne-skatte-o.md)
 - [Grunnlovsforslag fra Michael Tetzschner og Morten Wold om endring i § 98 (om forbud mot uforholdsmessig inngrep overfor den enkelte)](2025-2029/99312-grunnlovsforslag-fra-michael-tetzschner-og-morten-wold-om-endring-i-98-om-forbud-mot-uforholdsmessig.md)

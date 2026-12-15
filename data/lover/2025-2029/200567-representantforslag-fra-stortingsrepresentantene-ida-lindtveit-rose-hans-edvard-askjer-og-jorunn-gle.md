@@ -1,4 +1,4 @@
-<!-- innholds-hash: d6a22af0a592b234fc44acfecc0a06284fa810852b614dd4e9eb1d5adb437552 -->
+<!-- innholds-hash: c3d4b8c9f345642181024d5c019004282265bde90783e9f75414ff192f171f19 -->
 
 # Representantforslag fra stortingsrepresentantene Ida Lindtveit Røse, Hans Edvard Askjer og Jorunn Gleditsch Lossius om et nasjonalt tilsyn av eldreomsorgen
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-08T03:13:44Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200567
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -95,7 +95,27 @@
   },
   "korttittel": "Representantforslag om et nasjonalt tilsyn av eldreomsorgen",
   "sak_fremmet_id": 200567,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Toppe",
+      "foedselsdato": "/Date(-69472800000+0200)/",
+      "fornavn": "Kjersti",
+      "id": "KJT",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Ho",
+        "navn": "Hordaland"
+      },
+      "parti": {
+        "id": "Sp",
+        "navn": "Senterpartiet",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1796598000000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Ida Lindtveit Røse, Hans Edvard Askjer og Jorunn Gleditsch Lossius om et nasjonalt tilsyn av eldreomsorgen",
@@ -109,3 +129,4 @@
 
 - **2026-12-03** Første gang hentet
 - **2026-12-08** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

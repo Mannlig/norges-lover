@@ -1,4 +1,4 @@
-<!-- innholds-hash: e1942f0dbd6a58137b4680fc7d8517ff474006fed9c343de847b07efc4698d24 -->
+<!-- innholds-hash: 8f8b9063bc6599a536e85986b916194211c9441eef1d513f26b7cc3428d3f08c -->
 
 # Statsbudsjett 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200440
 - **Type:** 1
 - **Korttittel:** Statsbudsjettet 2027 (kapitler fordelt til energi- og miljøkomiteen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 9 S (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** Energi, Forurensning, Internasjonalt samarbeid, Naturvern, Forskning, Departementer, Elektrisitet, Vassdragsregulering, Olje og gass, Utenrikshandel, Reiselivsnæring, Næringsutvikling, Statlig eierskap, Kulturvern, Husdyr, Naturskader, Reindrift, Fylkeskommunenes økonomi, Kommunenes økonomi, Miljøvern, Kartverk, Sjøfart, Statseiendommer, Fn, Eu/eøs, Utviklingssamarbeid, Polarområder, Svalbard, Statsbudsjettet, Industri, Frivillighet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200440
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -277,7 +277,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Statsbudsjett 2027",
   "type": 1
 }
@@ -292,3 +292,4 @@
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

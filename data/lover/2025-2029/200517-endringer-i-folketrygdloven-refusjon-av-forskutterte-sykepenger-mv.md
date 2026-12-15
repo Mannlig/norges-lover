@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1cce149a18a7ac0f8714a59c279dc8bd7e87f4c5d466758cd788b7f1fe8ffa11 -->
+<!-- innholds-hash: 22fd2d7b615f72225026bafb881ab7a579ccb9f9448815f74b02af1b68d0703f -->
 
 # Endringer i folketrygdloven (refusjon av forskutterte sykepenger mv.)
 
@@ -9,12 +9,12 @@
 - **Type:** 3
 - **Korttittel:** Endringer i folketrygdloven (refusjon av forskutterte sykepenger mv.)
 - **Status:** 2
-- **Henvisning:** Prop. 11 L (2026–2027)
+- **Henvisning:** Prop. 11 L (2026–2027), Innst. 113 L (2026-2027)
 - **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** Trygder
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-20T12:13:16Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200517
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -35,10 +35,10 @@
     }
   ],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 11 L (2026–2027)",
+  "henvisning": "Prop. 11 L (2026–2027), Innst. 113 L (2026-2027)",
   "id": 200517,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17671,
+  "innstilling_kode": 2,
   "komite": {
     "id": "ARBSOS",
     "navn": "Arbeids- og sosialkomiteen"
@@ -66,7 +66,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1794870000000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringer i folketrygdloven (refusjon av forskutterte sykepenger mv.)",
   "type": 3
@@ -80,3 +80,4 @@
 - **2026-11-13** Første gang hentet
 - **2026-11-17** Innhold endret (se git-historikk for diff)
 - **2026-11-20** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

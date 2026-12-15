@@ -1,4 +1,4 @@
-<!-- innholds-hash: a992c8b8c02827d47a6f4fe71c87815127e27b9df9f2965d429eb7634cd327bc -->
+<!-- innholds-hash: 4e476d1a155f42bc124a0fcf772f69123bc1427fc74f54f026b8498826de8261 -->
 
 # Endringar i statsbudsjettet 2026 under Arbeids- og inkluderingsdepartementet
 
@@ -9,12 +9,12 @@
 - **Type:** 1
 - **Korttittel:** Endringar i statsbudsjettet 2026 under Arbeids- og inkluderingsdepartementet
 - **Status:** 2
-- **Henvisning:** Prop. 21 S (2026–2027)
+- **Henvisning:** Prop. 21 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-24T20:14:19Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200539
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -27,10 +27,10 @@
   "dokumentgruppe": 1,
   "emne_liste": [],
   "forslagstiller_liste": [],
-  "henvisning": "Prop. 21 S (2026–2027)",
+  "henvisning": "Prop. 21 S (2026–2027), Innst. 112 S (2026-2027)",
   "id": 200539,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17668,
+  "innstilling_kode": 1,
   "komite": {
     "id": "FINANS",
     "navn": "Finanskomiteen"
@@ -38,7 +38,7 @@
   "korttittel": "Endringar i statsbudsjettet 2026 under Arbeids- og inkluderingsdepartementet",
   "sak_fremmet_id": 200539,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1795474800000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Endringar i statsbudsjettet 2026 under Arbeids- og inkluderingsdepartementet",
   "type": 1
@@ -51,3 +51,4 @@
 
 - **2026-11-20** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

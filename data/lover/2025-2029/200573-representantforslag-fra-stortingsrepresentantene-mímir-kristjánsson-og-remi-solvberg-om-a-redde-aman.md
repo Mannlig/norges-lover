@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3304697247fd32a8d4990d904b21756bac98bdfffcf814db8f5fe8d61151a661 -->
+<!-- innholds-hash: 3bf3c026b17c7d0281e4ec8c8f7cec033d8bfbf09e1de5e6d7c37cb2fd3b6b55 -->
 
 # Representantforslag fra stortingsrepresentantene Mímir Kristjánsson og Remi Sølvberg om å redde Amandaprisen
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-08T16:52:14Z
+- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -76,7 +76,27 @@
   },
   "korttittel": "Representantforslag om å redde Amandaprisen",
   "sak_fremmet_id": 200573,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Jensen",
+      "foedselsdato": "/Date(431474400000+0200)/",
+      "fornavn": "Siren Julianne",
+      "id": "SIRJEN",
+      "kjoenn": 1,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Fi",
+        "navn": "Finnmark"
+      },
+      "parti": {
+        "id": "MDG",
+        "navn": "Miljøpartiet De Grønne",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Mímir Kristjánsson og Remi Sølvberg om å redde Amandaprisen",
@@ -90,3 +110,4 @@
 
 - **2026-12-07** Første gang hentet
 - **2026-12-08** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)
