@@ -1,4 +1,4 @@
-<!-- innholds-hash: 439ee28033ecc8235111aff0f3cfc1865ddc670727d4c8e8c7a2b670041f8b20 -->
+<!-- innholds-hash: 606e22901126e534750b8fddc5226af5a4bb48cad00fa9ce98b0b5ffdc2c5fdc -->
 
 # Representantforslag fra stortingsrepresentantene Sunniva Holmås Eidsvoll, Anne Lise Gjerstad Fredlund og Marian Hussein om lovfestet rett til barnehageplass for barn født i desember
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200575
 - **Type:** 3
 - **Korttittel:** Representantforslag om lovfestet rett til barnehageplass for barn født i desember
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:70 L (2026-2027)
-- **Komité:** 
+- **Komité:** Utdannings- og forskningskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T11:03:56Z
+- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -68,7 +68,7 @@
     {
       "doedsdato": null,
       "etternavn": "Eidsvoll",
-      "foedselsdato": "/Date(435708000000+0200)/",
+      "foedselsdato": "/Date(435715200000+0200)/",
       "fornavn": "Sunniva Holmås",
       "id": "SUNEID",
       "kjoenn": 1,
@@ -89,12 +89,15 @@
   "id": 200575,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "UFO",
+    "navn": "Utdannings- og forskningskomiteen"
+  },
   "korttittel": "Representantforslag om lovfestet rett til barnehageplass for barn født i desember",
   "sak_fremmet_id": 200575,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Sunniva Holmås Eidsvoll, Anne Lise Gjerstad Fredlund og Marian Hussein om lovfestet rett til barnehageplass for barn født i desember",
   "type": 3
 }
@@ -106,3 +109,4 @@
 
 - **2026-12-08** Første gang hentet
 - **2026-12-11** Innhold endret (se git-historikk for diff)
+- **2026-12-14** Innhold endret (se git-historikk for diff)

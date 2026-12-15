@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6cf93ada2b041ec75f072522ee0cdf479b4d21077d1f651f0793404958eff73e -->
+<!-- innholds-hash: 3a07931f04474a01972801ae6fda4a6ef3b4ae3bb5930509d940c176a9f9988f -->
 
 # Representantforslag frå stortingsrepresentantane Ove Trellevik, Erling Sande, Hans Edvard Askjer og Stig Even Lillestøl om å stogge prosessen med marint vern av Sognefjorden og sikre ei målretta forvaltning
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200579
 - **Type:** 2
 - **Korttittel:** Representantforslag om å stogge prosessen med marint vern av Sognefjorden og sikre ei målretta forvaltning
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:74 S (2026-2027)
-- **Komité:** 
+- **Komité:** Energi- og miljøkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T13:45:48Z
+- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200579
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -49,7 +49,7 @@
     {
       "doedsdato": null,
       "etternavn": "Askjer",
-      "foedselsdato": "/Date(-247539600000+0100)/",
+      "foedselsdato": "/Date(-247536000000+0100)/",
       "fornavn": "Hans Edvard",
       "id": "HANASK",
       "kjoenn": 2,
@@ -108,12 +108,15 @@
   "id": 200579,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "ENERGI",
+    "navn": "Energi- og miljøkomiteen"
+  },
   "korttittel": "Representantforslag om å stogge prosessen med marint vern av Sognefjorden og sikre ei målretta forvaltning",
   "sak_fremmet_id": 200579,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796857200000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag frå stortingsrepresentantane Ove Trellevik, Erling Sande, Hans Edvard Askjer og Stig Even Lillestøl om å stogge prosessen med marint vern av Sognefjorden og sikre ei målretta forvaltning",
   "type": 2
 }
@@ -124,3 +127,4 @@
 ## Endringshistorikk
 
 - **2026-12-10** Første gang hentet
+- **2026-12-14** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: a6668c88a48306e4f21f30457808f45a41211318f7f1e4f150e5b80a8c19d7d5 -->
+<!-- innholds-hash: 9123a1631b0fb71fee1420a6583c0cd73116ef4e5ac0926189344538b94f013b -->
 
 # Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets, Morten Stordalen, Pål Morten Borgli, Rune Midtun, May Helen Hetland Ervik, Sylvi Listhaug og Marius Arion Nilsen om en trygg kraftbalanse og nasjonal prioritering av kraft og nettkapasitet
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200580
 - **Type:** 2
 - **Korttittel:** Representantforslag om en trygg kraftbalanse og nasjonal prioritering av kraft og nettkapasitet
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:75 S (2026-2027)
-- **Komité:** 
+- **Komité:** Energi- og miljøkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T13:45:48Z
+- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200580
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -203,12 +203,15 @@
   "id": 200580,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "ENERGI",
+    "navn": "Energi- og miljøkomiteen"
+  },
   "korttittel": "Representantforslag om en trygg kraftbalanse og nasjonal prioritering av kraft og nettkapasitet",
   "sak_fremmet_id": 200580,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796857200000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets, Morten Stordalen, Pål Morten Borgli, Rune Midtun, May Helen Hetland Ervik, Sylvi Listhaug og Marius Arion Nilsen om en trygg kraftbalanse og nasjonal prioritering av kraft og nettkapasitet",
   "type": 2
 }
@@ -219,3 +222,4 @@
 ## Endringshistorikk
 
 - **2026-12-10** Første gang hentet
+- **2026-12-14** Innhold endret (se git-historikk for diff)

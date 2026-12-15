@@ -1,4 +1,4 @@
-<!-- innholds-hash: 4872ca61b0f1208062088d9a69403b3d4b5eeb06b03db097cca0010e6706274a -->
+<!-- innholds-hash: d468100b6bba262385dcf501093e03df4463af7465eeaa75680cef98a2670aac -->
 
 # Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200585
 - **Type:** 3
 - **Korttittel:** Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Prop. 34 L (2026-2027)
-- **Komité:** 
+- **Komité:** Familie- og kulturkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T11:03:56Z
+- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200585
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -31,12 +31,15 @@
   "id": 200585,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "FAMKULT",
+    "navn": "Familie- og kulturkomiteen"
+  },
   "korttittel": "Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)",
   "sak_fremmet_id": 200585,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796985900000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
+  "status": 2,
   "tittel": "Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)",
   "type": 3
 }
@@ -47,3 +50,4 @@
 ## Endringshistorikk
 
 - **2026-12-11** Første gang hentet
+- **2026-12-14** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: e8017e86f392cdbbd078d4ea4b69bec3e3f84351537b0983c53c2c9fd83ddd25 -->
+<!-- innholds-hash: 312a0aff81f28e5150c07df6e32d1045b3b3ff5dc22091f8910d438f9bc22c80 -->
 
 # Representantforslag frå stortingsrepresentantane Kjersti Toppe, Bent-Joacim Bentzen og Ole Herman Sveian om tid og omsorg til barselkvinnene
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200581
 - **Type:** 2
 - **Korttittel:** Representantforslag om tid og omsorg til barselkvinnene
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:76 S (2026-2027)
-- **Komité:** 
+- **Komité:** Helse- og omsorgskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T13:45:48Z
+- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -49,7 +49,7 @@
     {
       "doedsdato": null,
       "etternavn": "Toppe",
-      "foedselsdato": "/Date(-69472800000+0200)/",
+      "foedselsdato": "/Date(-69469200000+0200)/",
       "fornavn": "Kjersti",
       "id": "KJT",
       "kjoenn": 1,
@@ -89,12 +89,15 @@
   "id": 200581,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "HELSEOMS",
+    "navn": "Helse- og omsorgskomiteen"
+  },
   "korttittel": "Representantforslag om tid og omsorg til barselkvinnene",
   "sak_fremmet_id": 200581,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796857200000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag frå stortingsrepresentantane Kjersti Toppe, Bent-Joacim Bentzen og Ole Herman Sveian om tid og omsorg til barselkvinnene",
   "type": 2
 }
@@ -105,3 +108,4 @@
 ## Endringshistorikk
 
 - **2026-12-10** Første gang hentet
+- **2026-12-14** Innhold endret (se git-historikk for diff)

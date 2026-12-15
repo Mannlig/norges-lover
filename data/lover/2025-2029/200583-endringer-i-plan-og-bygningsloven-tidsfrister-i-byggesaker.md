@@ -1,4 +1,4 @@
-<!-- innholds-hash: 243a45e0a994cdcc0390ca5c2c19fdfb5c5e6508095fe0915ea6d0235f48bb1b -->
+<!-- innholds-hash: 720534e3bd62b06e5741b270af1c1fce3cb28b987874b8c532a6378c0e8782db -->
 
 # Endringer i plan- og bygningsloven  (tidsfrister i byggesaker)
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200583
 - **Type:** 3
 - **Korttittel:** Endringer i plan- og bygningsloven  (tidsfrister i byggesaker)
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Prop. 35 L (2026-2027)
-- **Komité:** 
+- **Komité:** Kommunal- og forvaltningskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T11:03:56Z
+- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200583
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -31,12 +31,15 @@
   "id": 200583,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "KOMMFORV",
+    "navn": "Kommunal- og forvaltningskomiteen"
+  },
   "korttittel": "Endringer i plan- og bygningsloven  (tidsfrister i byggesaker)",
   "sak_fremmet_id": 200583,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796985900000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
+  "status": 2,
   "tittel": "Endringer i plan- og bygningsloven  (tidsfrister i byggesaker)",
   "type": 3
 }
@@ -47,3 +50,4 @@
 ## Endringshistorikk
 
 - **2026-12-11** Første gang hentet
+- **2026-12-14** Innhold endret (se git-historikk for diff)

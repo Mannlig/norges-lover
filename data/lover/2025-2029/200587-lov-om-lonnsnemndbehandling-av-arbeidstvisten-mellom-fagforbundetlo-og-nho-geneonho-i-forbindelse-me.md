@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7e2050e1a79b9d0e338537c2d7b709cf81af73276a453a364918620c2d0627be -->
+<!-- innholds-hash: 2fc00a63b30f443a4a7d7be1424e7da8b2a32df17bf292174530c306b9f9fc21 -->
 
 # Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200587
 - **Type:** 3
 - **Korttittel:** Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Prop. 38 L (2026-2027)
-- **Komité:** 
+- **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T11:03:56Z
+- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200587
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -31,12 +31,15 @@
   "id": 200587,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "ARBSOS",
+    "navn": "Arbeids- og sosialkomiteen"
+  },
   "korttittel": "Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten",
   "sak_fremmet_id": 200587,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1796985900000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
+  "status": 2,
   "tittel": "Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO  i forbindelse med tariffrevisjonen 2026  av BPA-overenskomsten",
   "type": 3
 }
@@ -47,3 +50,4 @@
 ## Endringshistorikk
 
 - **2026-12-11** Første gang hentet
+- **2026-12-14** Innhold endret (se git-historikk for diff)
