@@ -1,21 +1,21 @@
-<!-- innholds-hash: f2106434ca4a1ce2b35be1c5bf2d9c123223dcb06cdae576b0053b2d21be2222 -->
+<!-- innholds-hash: 1573f76d5c847898980d1e242451e05784768453e8849d81e4e26d0d0072766b -->
 
 # Arkiv - Alderspensjon pr. 30. juni 1998-2007 - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/relatert-informasjon/arkiv-alderspensjon-pr.30.juni-1998-2007
-- **Sist oppdatert i arkivet:** 2026-10-12T00:14:30Z
+- **Sist oppdatert i arkivet:** 2026-12-16T08:56:51Z
 
 ## Innhold
 
-Publisert 28.10.2007 | Oppdatert 25.09.2013
+Publisert 28.10.2007 | Oppdatert 26.11.2026
 
 ## Arkiv - Alderspensjon pr. 30. juni 1998-2007
 
 #### Tabeller
 
-- [Alderspensjonister etter ytelse. 30. juni 1998-2007. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/relatert-informasjon/805361199.cms%20)
+- [Alderspensjonister etter ytelse. 30. juni 1998-2007. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/tabeller/alderspensjonister-etter-ytelse.30.juni-1998-2007.antall)
 - [Alderspensjonister. Kjønn og alder. 30. juni 1998-2007. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/tabeller/alderspensjonister.kjonn-og-alder.30.juni-1998-2007.antall)
 - [Alderspensjonister. Kjønn, alder og ytelse. 30. juni 2007. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/tabeller/alderspensjonister.kjonn-alder-og-ytelse.30.juni-2007.antall)
 - [Alderspensjonister etter alder. Fylke. 30. juni 2007. Antall og prosent](https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/tabeller/alderspensjonister-etter-alder.fylke.30.juni-2007.antall)
@@ -42,3 +42,4 @@ Antall nye alderspensjonister var i 1. halvår 2007 21 236. Antallet har svingt 
 ## Endringshistorikk
 
 - **2026-10-12** Første gang hentet
+- **2026-12-16** Innhold endret (se git-historikk for diff)

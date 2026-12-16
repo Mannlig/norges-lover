@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7306aa5241b65655d0e6f721cfb0e423c26e613113047d876470fb51548a3b07 -->
+<!-- innholds-hash: a11b32a187b852b0f17e6e3c776bb7f6e46cc23c6b5f53f68aa24ef46d8678a0 -->
 
 # Refusjon av særavgifter for næringsdrivende
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Skatteetaten – https://www.skatteetaten.no/bedrift-og-organisasjon/avgifter/saravgifter/rapportere/soke-refusjon-av-saravgifter/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-11T21:25:35Z
+- **Sist oppdatert i arkivet:** 2026-12-16T07:28:58Z
 
 ## Innhold
 
@@ -16,7 +16,7 @@ Har du betalt særavgifter du ønsker å få refundert, er det avhengig av om du
 
 ### Registrert som særavgiftspliktig
 
-Dersom virksomheten din er registrert som særavgiftpliktig er hovedprinsippet at du ikke skal søke om å få refusjon, men du skal [endre særavgiftsmeldingen.](https://www.skatteetaten.no/bedrift-og-organisasjon/avgifter/saravgifter/rapportere/saravgiftsmelding/)
+Dersom virksomheten din er registrert som særavgiftpliktig, er hovedprinsippet at du ikke skal søke om å få refusjon, men du skal [endre særavgiftsmeldingen.](https://www.skatteetaten.no/bedrift-og-organisasjon/avgifter/saravgifter/rapportere/saravgiftsmelding/)
 
 Det finnes unntak for enkelte avgiftsområder som du må søke refusjon for:
 
@@ -136,3 +136,4 @@ Hvis du ønsker å få tilbake toll, må du [sende søknad til Tolletaten](https
 - **2026-06-19** Innhold endret (se git-historikk for diff)
 - **2026-07-05** Innhold endret (se git-historikk for diff)
 - **2026-10-11** Innhold endret (se git-historikk for diff)
+- **2026-12-16** Innhold endret (se git-historikk for diff)
