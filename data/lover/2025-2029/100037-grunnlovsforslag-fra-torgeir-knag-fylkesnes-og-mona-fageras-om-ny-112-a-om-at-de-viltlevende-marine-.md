@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0202ab69542dc826d40d45cb6986553eea6db680e3287a8a43944c976a1ac034 -->
+<!-- innholds-hash: 2744901e0f3a7e33fce09f7cfb526006f6251ae658c87c65d06a3e9640f174e4 -->
 
 # Grunnlovsforslag fra Torgeir Knag Fylkesnes og Mona Fagerås om ny § 112 a (om at de viltlevende marine ressursene tilhører fellesskapet og skal komme kystsamfunnene til gode)
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Grunnlovsforslag om ny § 112 a (om at de viltlevende marine ressursene tilhører fellesskapet og skal komme kystsamfunnene til gode)
 - **Status:** 2
-- **Henvisning:** Dokument 12:38 (2023-2024)
+- **Henvisning:** Dokument 12:38 (2023-2024), Innst. 123 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** Sysselsetting, Fiskerier, Fangst, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100037
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -95,10 +95,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 12:38 (2023-2024)",
+  "henvisning": "Dokument 12:38 (2023-2024), Innst. 123 S (2026-2027)",
   "id": 100037,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17676,
+  "innstilling_kode": 1,
   "komite": {
     "id": "KONTROLL",
     "navn": "Kontroll- og konstitusjonskomiteen"
@@ -126,7 +126,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1760997600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Grunnlovsforslag fra Torgeir Knag Fylkesnes og Mona Fagerås om ny § 112 a (om at de viltlevende marine ressursene tilhører fellesskapet og skal komme kystsamfunnene til gode)",
   "type": 2
@@ -140,3 +140,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

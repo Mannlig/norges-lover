@@ -1,4 +1,4 @@
-<!-- innholds-hash: 011cc20a9c8819f466866c75c744899cafe6170cb92de9ceb5b63bdba1561d3d -->
+<!-- innholds-hash: a4321b91baf201f99316e6da455685fb8b11bf03836ce7d5aa0dffe8b476eec2 -->
 
 # Statsbudsjett 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200447
 - **Type:** 1
 - **Korttittel:** Statsbudsjettet 2027 (kapitler fordelt til kommunal- og forvaltningskomiteen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 16 S (2026-2027)
 - **Komité:** Kommunal- og forvaltningskomiteen
 - **Emner:** Samferdsel, Kultur, Sysselsetting, Sosiale tjenester, Sivilrett, Personvern, Innvandrere, Internasjonalt samarbeid, Regjeringen, Valg, Fylker, Boligsaker, Samer, Barnehager, Barnevern, Statens personalpolitikk, Forskning, Omsorgstjenester, Funksjonshemmede, Departementer, Helsevesen, Statslån, Arbeidsvilkår, Lønn og inntekt, Varehandel, Trossamfunn, Ferger, Næringsliv, Næringsutvikling, Kulturvern, Språk, Naturskader, Reindrift, Fylkeskommunenes økonomi, Kommunenes økonomi, Bygningsvesen, Husbanken, Kartverk, Politiske partier, Statsforvaltning, Statseiendommer, Videregående skoler, Menneskerettigheter, Eu/eøs, Utviklingssamarbeid, Polarområder, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Kongen, Grunnskole, Lokalforvaltning, Statsbudsjettet, Vegvesen, Rusmidler, Voksenopplæring, Distriktspolitikk, Industri, Frivillighet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200447
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -473,7 +473,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Statsbudsjett 2027",
   "type": 1
 }
@@ -488,3 +488,4 @@
 - **2026-10-20** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

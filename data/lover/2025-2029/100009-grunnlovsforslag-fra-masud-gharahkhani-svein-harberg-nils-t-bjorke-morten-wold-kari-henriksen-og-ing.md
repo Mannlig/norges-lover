@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1a4e9cf0ed49d3f142dc9fb2e1e3699c27766e472b028d659126ee318b42a492 -->
+<!-- innholds-hash: 11ecdc07b7260235db9a5ac48998412b4330b3d054d05d55fd8cf3ccb9e15661 -->
 
 # Grunnlovsforslag fra Masud Gharahkhani, Svein Harberg, Nils T. Bjørke, Morten Wold, Kari Henriksen og Ingrid Fiskaa om endring i Grunnlovens tittel og i §§ 2, 3, 6, 9, 13, 16, 17, 21, 26, 28, 30, 45, 67, 74, 80, 86, 88, 90, 114, 115 og 121 (om retting av språklige feil og inkonsistenser)
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Grunnlovsforslag om endring i Grunnlovens tittel og i §§ 2, 3, 6, 9, 13, 16, 17, 21, 26, 28, 30, 45, 67, 74, 80, 86, 88, 90, 114, 115 og 121 (om retting av språklige feil og inkonsistenser)
 - **Status:** 2
-- **Henvisning:** Dokument 12:10 (2023-2024)
+- **Henvisning:** Dokument 12:10 (2023-2024), Innst. 122 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** Språk, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100009
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -157,10 +157,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 12:10 (2023-2024)",
+  "henvisning": "Dokument 12:10 (2023-2024), Innst. 122 S (2026-2027)",
   "id": 100009,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17672,
+  "innstilling_kode": 1,
   "komite": {
     "id": "KONTROLL",
     "navn": "Kontroll- og konstitusjonskomiteen"
@@ -188,7 +188,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1760997600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Grunnlovsforslag fra Masud Gharahkhani, Svein Harberg, Nils T. Bjørke, Morten Wold, Kari Henriksen og Ingrid Fiskaa om endring i Grunnlovens tittel og i §§ 2, 3, 6, 9, 13, 16, 17, 21, 26, 28, 30, 45, 67, 74, 80, 86, 88, 90, 114, 115 og 121 (om retting av språklige feil og inkonsistenser)",
   "type": 2
@@ -202,3 +202,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

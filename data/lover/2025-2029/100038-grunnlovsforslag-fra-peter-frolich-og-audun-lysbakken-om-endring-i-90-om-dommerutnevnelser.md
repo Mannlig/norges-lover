@@ -1,4 +1,4 @@
-<!-- innholds-hash: 03e72efbeaf9e2ea1f86f2468cffdab1d69eed3f02d1bd2e73e06a078cff6783 -->
+<!-- innholds-hash: ac73dbecb4db32c82264607a75703dbf1825320d1a2f31966cceb028fa84d894 -->
 
 # Grunnlovsforslag fra Peter Frølich og Audun Lysbakken om endring i § 90 (om dommerutnevnelser)
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Grunnlovsforslag om endring i § 90 (om dommerutnevnelser)
 - **Status:** 2
-- **Henvisning:** Dokument 12:39 (2023-2024)
+- **Henvisning:** Dokument 12:39 (2023-2024), Innst. 122 S (2026-2027)
 - **Komité:** Kontroll- og konstitusjonskomiteen
 - **Emner:** Domstoler, Regjeringen, Språk, Grunnloven
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100038
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -95,10 +95,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 12:39 (2023-2024)",
+  "henvisning": "Dokument 12:39 (2023-2024), Innst. 122 S (2026-2027)",
   "id": 100038,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17672,
+  "innstilling_kode": 1,
   "komite": {
     "id": "KONTROLL",
     "navn": "Kontroll- og konstitusjonskomiteen"
@@ -126,7 +126,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1760997600000+0200)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Grunnlovsforslag fra Peter Frølich og Audun Lysbakken om endring i § 90 (om dommerutnevnelser)",
   "type": 2
@@ -140,3 +140,4 @@
 - **2026-10-06** Første gang hentet
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

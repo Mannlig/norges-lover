@@ -1,4 +1,4 @@
-<!-- innholds-hash: 23b08d3b28d44c3b098e755a53e47de3ed6455c1c9df49f48d1d2663688235ae -->
+<!-- innholds-hash: 93898114c9740c1ff171c27fc187d5ec474fd7ef478a569c9ebbe2b691121b11 -->
 
 # Representantforslag fra stortingsrepresentantene Bjørn Larsen, Helge André Njåstad, Rune Midtun og Erlend Wiborg om retur og utsendelse av syrere i Norge
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200588
 - **Type:** 2
 - **Korttittel:** Representantforslag om retur og utsendelse av syrere i Norge
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:77 S (2026-2027)
-- **Komité:** 
+- **Komité:** Kommunal- og forvaltningskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-14T13:18:34Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200588
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -108,12 +108,15 @@
   "id": 200588,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "KOMMFORV",
+    "navn": "Kommunal- og forvaltningskomiteen"
+  },
   "korttittel": "Representantforslag om retur og utsendelse av syrere i Norge",
   "sak_fremmet_id": 200588,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bjørn Larsen, Helge André Njåstad, Rune Midtun og Erlend Wiborg om retur og utsendelse av syrere i Norge",
   "type": 2
 }
@@ -124,3 +127,4 @@
 ## Endringshistorikk
 
 - **2026-12-14** Første gang hentet
+- **2026-12-15** Innhold endret (se git-historikk for diff)

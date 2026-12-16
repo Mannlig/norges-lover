@@ -1,4 +1,4 @@
-<!-- innholds-hash: f7bcfa8737b72222cb5f1413df2a324c1bea6b64a05ef83e362512cbf43e414a -->
+<!-- innholds-hash: 9cf1cd80c66b89809597689389088d29aece9eec0af1782a20fb0852d5cb83b6 -->
 
 # Representantforslag fra stortingsrepresentantene Maren Grøthe, Geir Inge Lien, Geir Pollestad og Trygve Slagsvold Vedum om å omklassifisere Statkraft fra kategori 1 til kategori 2 i statens eierskapsforvaltning
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om å omklassifisere Statkraft fra kategori 1 til kategori 2 i statens eierskapsforvaltning
 - **Status:** 2
-- **Henvisning:** Dokument 8:25 S (2026–2027)
+- **Henvisning:** Dokument 8:25 S (2026–2027), Innst. 119 S (2026-2027)
 - **Komité:** Næringskomiteen
 - **Emner:** Elektrisitet, Statlig eierskap
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-06T12:40:11Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200479
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -119,10 +119,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:25 S (2026–2027)",
+  "henvisning": "Dokument 8:25 S (2026–2027), Innst. 119 S (2026-2027)",
   "id": 200479,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17675,
+  "innstilling_kode": 1,
   "komite": {
     "id": "NÆRING",
     "navn": "Næringskomiteen"
@@ -150,7 +150,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1792620000000+0200)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Maren Grøthe, Geir Inge Lien, Geir Pollestad og Trygve Slagsvold Vedum om å omklassifisere Statkraft fra kategori 1 til kategori 2 i statens eierskapsforvaltning",
   "type": 2
@@ -165,3 +165,4 @@
 - **2026-10-22** Innhold endret (se git-historikk for diff)
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0f697e18df22985f49cf4835d28e9612a99201168f33bc7991f16b9a066b90a7 -->
+<!-- innholds-hash: 1b2de074003ca219438f4d601db1e15622040ce60aac0d4f33dc85eb1cc190c3 -->
 
 # Representantforslag fra stortingsrepresentantene Remi Sølvberg, Geir Jørgensen og Bjørnar Moxnes om å gjenreise norsk jernbane
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om å gjenreise norsk jernbane
 - **Status:** 2
-- **Henvisning:** Dokument 8:27 S (2026–2027)
+- **Henvisning:** Dokument 8:27 S (2026–2027), Innst. 118 S (2026-2027)
 - **Komité:** Samferdselskomiteen
 - **Emner:** Jernbaner, Statlig eierskap
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-06T12:40:11Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200482
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -100,10 +100,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:27 S (2026–2027)",
+  "henvisning": "Dokument 8:27 S (2026–2027), Innst. 118 S (2026-2027)",
   "id": 200482,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17677,
+  "innstilling_kode": 1,
   "komite": {
     "id": "SAM",
     "navn": "Samferdselskomiteen"
@@ -131,7 +131,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1793660400000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Remi Sølvberg, Geir Jørgensen og Bjørnar Moxnes om å gjenreise norsk jernbane",
   "type": 2
@@ -145,3 +145,4 @@
 - **2026-10-22** Første gang hentet
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

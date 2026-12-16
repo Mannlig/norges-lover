@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3809f3c7a23a9f7ef708dd0e718475390b94e1d14547b694516f7a8d7bfe89e0 -->
+<!-- innholds-hash: ac8426f2dc8ea7237fd25026e881a66243ea0c5bb7a59df6b7a9a18bf8897dc5 -->
 
 # Representantforslag fra stortingsrepresentantene Frøya Skjold Sjursæther, Une Bastholm, Ingrid Liland og Lars Lønberg Henriksen om å forby jakt på ekorn
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om å forby jakt på ekorn
 - **Status:** 2
-- **Henvisning:** Dokument 8:10 S (2026–2027)
+- **Henvisning:** Dokument 8:10 S (2026–2027), Innst. 121 S (2026-2027)
 - **Komité:** Energi- og miljøkomiteen
 - **Emner:** Naturvern
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-10-20T17:35:40Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200429
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -112,10 +112,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:10 S (2026–2027)",
+  "henvisning": "Dokument 8:10 S (2026–2027), Innst. 121 S (2026-2027)",
   "id": 200429,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17673,
+  "innstilling_kode": 1,
   "komite": {
     "id": "ENERGI",
     "navn": "Energi- og miljøkomiteen"
@@ -143,7 +143,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1791842400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Frøya Skjold Sjursæther, Une Bastholm, Ingrid Liland og Lars Lønberg Henriksen om å forby jakt på ekorn",
   "type": 2
@@ -158,3 +158,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-10-20** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

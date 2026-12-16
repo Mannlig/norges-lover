@@ -1,4 +1,4 @@
-<!-- innholds-hash: d766afeb5e90a48fbf34e2ec3fb15010be88e6fc0261fe42a9928f9e2e68e748 -->
+<!-- innholds-hash: e9751afdc2dff3faa76d7e367181fc0006f2abfb6c8ec985b17578a7b73837fb -->
 
 # Representantforslag fra stortingsrepresentantene Bård Ludvig Thorheim, Mari Holm Lønseth, Anne Kristine Linnestad og Ove Trellevik om en nasjonal miljøfleksibilitetsordning
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om en nasjonal miljøfleksibilitetsordning
 - **Status:** 2
-- **Henvisning:** Dokument 8:31 S (2026–2027)
+- **Henvisning:** Dokument 8:31 S (2026–2027), Innst. 117 S (2026-2027)
 - **Komité:** Næringskomiteen
 - **Emner:** Naturvern, Havbruk
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-06T12:40:11Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200486
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -157,10 +157,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:31 S (2026–2027)",
+  "henvisning": "Dokument 8:31 S (2026–2027), Innst. 117 S (2026-2027)",
   "id": 200486,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17679,
+  "innstilling_kode": 1,
   "komite": {
     "id": "NÆRING",
     "navn": "Næringskomiteen"
@@ -188,7 +188,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1793660400000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bård Ludvig Thorheim, Mari Holm Lønseth, Anne Kristine Linnestad og Ove Trellevik om en nasjonal miljøfleksibilitetsordning",
   "type": 2
@@ -202,3 +202,4 @@
 - **2026-10-22** Første gang hentet
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

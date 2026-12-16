@@ -1,4 +1,4 @@
-<!-- innholds-hash: bad8330211b5f72325efdea691c9e7ffcea34d90fd3ec2f95f6675d354fae60d -->
+<!-- innholds-hash: a579abdaf946cf169317be1fed1953b519e3c8164a4f67ee55fb1e78c71f6cd3 -->
 
 # Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets og Morten Stordalen om å stanse klimakrav for offshorefartøy
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200590
 - **Type:** 2
 - **Korttittel:** Representantforslag om å stanse klimakrav for offshorefartøy
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:78 S (2026-2027)
-- **Komité:** 
+- **Komité:** Energi- og miljøkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-14T20:45:07Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200590
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -108,12 +108,15 @@
   "id": 200590,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "ENERGI",
+    "navn": "Energi- og miljøkomiteen"
+  },
   "korttittel": "Representantforslag om å stanse klimakrav for offshorefartøy",
   "sak_fremmet_id": 200590,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1797202800000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets og Morten Stordalen om å stanse klimakrav for offshorefartøy",
   "type": 2
 }
@@ -124,3 +127,4 @@
 ## Endringshistorikk
 
 - **2026-12-14** Første gang hentet
+- **2026-12-15** Innhold endret (se git-historikk for diff)

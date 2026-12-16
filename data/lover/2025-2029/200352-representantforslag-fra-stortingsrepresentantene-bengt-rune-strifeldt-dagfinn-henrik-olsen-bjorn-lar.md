@@ -1,4 +1,4 @@
-<!-- innholds-hash: 053adad418b7f6512b01614e27e264b376a82382a06df66c39149d0eb4823808 -->
+<!-- innholds-hash: ad2aa73efbd29d2364746e2e6c3f74f96648b84f0890211f041b5e509907a585 -->
 
 # Representantforslag fra stortingsrepresentantene Bengt Rune Strifeldt, Dagfinn Henrik Olsen, Bjørn Larsen og Helge André Njåstad om innføring av rullerende maksimal tillatt biomasse (MTB) for å sikre helårsarbeidsplasser, bidra til bedre miljø og dyrevelferd og økt verdiskaping
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om innføring av rullerende maksimal tillatt biomasse (MTB) for å sikre helårsarbeidsplasser, bidra til bedre miljø og dyrevelferd og økt verdiskaping
 - **Status:** 2
-- **Henvisning:** Dokument 8:304 S (2025–2026)
+- **Henvisning:** Dokument 8:304 S (2025–2026), Innst. 117 S (2026-2027)
 - **Komité:** Næringskomiteen
 - **Emner:** Havbruk
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-04T18:28:04Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200352
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -112,10 +112,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:304 S (2025–2026)",
+  "henvisning": "Dokument 8:304 S (2025–2026), Innst. 117 S (2026-2027)",
   "id": 200352,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17679,
+  "innstilling_kode": 1,
   "komite": {
     "id": "NÆRING",
     "navn": "Næringskomiteen"
@@ -143,7 +143,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1781474400000+0200)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bengt Rune Strifeldt, Dagfinn Henrik Olsen, Bjørn Larsen og Helge André Njåstad om innføring av rullerende maksimal tillatt biomasse (MTB) for å sikre helårsarbeidsplasser, bidra til bedre miljø og dyrevelferd og økt verdiskaping",
   "type": 2
@@ -332,3 +332,4 @@
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-10-06** Innhold endret (se git-historikk for diff)
 - **2026-12-04** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

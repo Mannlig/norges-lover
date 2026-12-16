@@ -1,4 +1,4 @@
-<!-- innholds-hash: b9757be121f4111b62332561de6c38b13f179760065890f5536f139888ff3787 -->
+<!-- innholds-hash: 159dd0035bd0c158aac285304033e1668a8212aad0ac9b0fc343b5d0c0126266 -->
 
 # Representantforslag fra stortingsrepresentantene Bård Ludvig Thorheim, Anne Kristine Linnestad, Ove Trellevik og Erna Solberg om en mer fremtidsrettet havbruksnæring
 
@@ -9,12 +9,12 @@
 - **Type:** 2
 - **Korttittel:** Representantforslag om en mer fremtidsrettet havbruksnæring
 - **Status:** 2
-- **Henvisning:** Dokument 8:32 S (2026–2027)
+- **Henvisning:** Dokument 8:32 S (2026–2027), Innst. 117 S (2026-2027)
 - **Komité:** Næringskomiteen
 - **Emner:** Havbruk, Statsforvaltning
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-06T12:40:11Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200488
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -119,10 +119,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:32 S (2026–2027)",
+  "henvisning": "Dokument 8:32 S (2026–2027), Innst. 117 S (2026-2027)",
   "id": 200488,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17679,
+  "innstilling_kode": 1,
   "komite": {
     "id": "NÆRING",
     "navn": "Næringskomiteen"
@@ -150,7 +150,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1793660400000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bård Ludvig Thorheim, Anne Kristine Linnestad, Ove Trellevik og Erna Solberg om en mer fremtidsrettet havbruksnæring",
   "type": 2
@@ -164,3 +164,4 @@
 - **2026-10-22** Første gang hentet
 - **2026-11-03** Innhold endret (se git-historikk for diff)
 - **2026-11-06** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

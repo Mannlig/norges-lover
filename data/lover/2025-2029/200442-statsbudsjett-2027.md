@@ -1,4 +1,4 @@
-<!-- innholds-hash: 08b453c09bfb1a958442b2acb05c44562196d9ff1b73e7a27da75d645aede82f -->
+<!-- innholds-hash: e8f4bac71fc0390e846589310fb355b495d3ddb7f69e3e1dcc86e02c30e853ec -->
 
 # Statsbudsjett 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200442
 - **Type:** 1
 - **Korttittel:** Statsbudsjettet 2027 (kapitler fordelt til helse- og omsorgskomiteen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 11 S (2026-2027)
 - **Komité:** Helse- og omsorgskomiteen
 - **Emner:** Sysselsetting, Sosiale tjenester, Personvern, Forurensning, Internasjonalt samarbeid, Fylker, Boligsaker, Barnevern, Forskning, Omsorgstjenester, Funksjonshemmede, Departementer, Helsevesen, Helseinstitusjoner, Sykehus, Helsepersonell, Svangerskap, Sykdommer, Merverdiavgift, Statslån, Fylkeskommunenes økonomi, Kommunenes økonomi, Husbanken, Høyere utdanning, Eu/eøs, Kommunikasjonsteknologi, Samfunnssikkerhet, Statsbudsjettet, Trygder, Folkehelse, Rusmidler, Psykisk helse, Frivillighet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T08:16:22Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200442
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -291,7 +291,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796684400000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Statsbudsjett 2027",
   "type": 1
 }
@@ -306,3 +306,4 @@
 - **2026-10-16** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)

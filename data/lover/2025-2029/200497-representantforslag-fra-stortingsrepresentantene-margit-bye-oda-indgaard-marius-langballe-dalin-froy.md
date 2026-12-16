@@ -1,4 +1,4 @@
-<!-- innholds-hash: 09b5efff481363dc4f3a7b88b34127a601e170c165bfea9973edd6184125a5f2 -->
+<!-- innholds-hash: 9ba3f5323be2a139af7d23f95a585cefdbbb3fc0deaf7f9aa535b4f2f554c44d -->
 
 # Representantforslag fra stortingsrepresentantene Margit Bye, Oda Indgaard, Marius Langballe Dalin, Frøya Skjold Sjursæther, Lars Lønberg Henriksen og Une Bastholm om en tryggere hverdag for syklister
 
@@ -10,12 +10,12 @@
 - **Korttittel:** Representantforslag om en tryggere hverdag for syklister
 
 - **Status:** 2
-- **Henvisning:** Dokument 8:36 S (2026–2027)
+- **Henvisning:** Dokument 8:36 S (2026–2027), Innst. 116 S (2026-2027)
 - **Komité:** Samferdselskomiteen
 - **Emner:** Vegtrafikk
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-11-10T20:42:42Z
+- **Sist oppdatert i arkivet:** 2026-12-15T22:47:14Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200497
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -151,10 +151,10 @@
       "vara_representant": false
     }
   ],
-  "henvisning": "Dokument 8:36 S (2026–2027)",
+  "henvisning": "Dokument 8:36 S (2026–2027), Innst. 116 S (2026-2027)",
   "id": 200497,
-  "innstilling_id": -1,
-  "innstilling_kode": 0,
+  "innstilling_id": 17678,
+  "innstilling_kode": 1,
   "komite": {
     "id": "SAM",
     "navn": "Samferdselskomiteen"
@@ -182,7 +182,7 @@
       "vara_representant": false
     }
   ],
-  "sist_oppdatert_dato": "/Date(1794265200000+0100)/",
+  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Margit Bye, Oda Indgaard, Marius Langballe Dalin, Frøya Skjold Sjursæther, Lars Lønberg Henriksen og Une Bastholm om en tryggere hverdag for syklister",
   "type": 2
@@ -198,3 +198,4 @@
 - **2026-11-06** Innhold endret (se git-historikk for diff)
 - **2026-11-10** Innhold endret (se git-historikk for diff)
 - **2026-11-10** Innhold endret (se git-historikk for diff)
+- **2026-12-15** Innhold endret (se git-historikk for diff)
