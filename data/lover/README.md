@@ -2,7 +2,7 @@
 
 Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger. **Dette er saksmetadata, ikke lovtekst.**
 
-**Antall dokumenter:** 2020
+**Antall dokumenter:** 2025
 
 ## Innhold
 
@@ -2026,6 +2026,11 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets og Morten Stordalen om å stanse klimakrav for offshorefartøy](2025-2029/200590-representantforslag-fra-stortingsrepresentantene-kristoffer-sivertsen-tor-mikkel-wara-rikard-spets-o.md)
 - [Representantforslag fra stortingsrepresentantene Ole Herman Sveian, Trygve Slagsvold Vedum og Geir Pollestad om å stanse den varslede økningen i nettleien fra 1. januar 2027](2025-2029/200591-representantforslag-fra-stortingsrepresentantene-ole-herman-sveian-trygve-slagsvold-vedum-og-geir-po.md)
 - [Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Remi Sølvberg om å reversere teoretiseringa av norsk skole og kutte timetall](2025-2029/200592-representantforslag-fra-stortingsrepresentantene-hege-bae-nyholt-marie-sneve-martinussen-og-remi-sol.md)
+- [Representantforslag fra stortingsrepresentantene Bård Hoksrud, Liv Gustavsen, May Helen Hetland Ervik, Ingunn Skogmo-Nordvang, Frank Edvard Sve, Erlend Wiborg, Morgan Langfeldt, Jon Engen-Helgheim, Tom Staahle og Julia Brännström Nordtug om å sikre togpendlerne tog fremfor buss for tog](2025-2029/200593-representantforslag-fra-stortingsrepresentantene-bard-hoksrud-liv-gustavsen-may-helen-hetland-ervik-.md)
+- [Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bengt Fasteraune og Trygve Slagsvold Vedum om hastetiltak for togkapasiteten](2025-2029/200594-representantforslag-fra-stortingsrepresentantene-geir-inge-lien-bengt-fasteraune-og-trygve-slagsvold.md)
+- [Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om å sikre at integrering fører til arbeid, ikke stønadsavhengighet](2025-2029/200595-representantforslag-fra-stortingsrepresentantene-anna-molberg-amalie-gunnufsen-tage-pettersen-erlend.md)
+- [Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om trygge veier for alle trafikanter](2025-2029/200596-representantforslag-fra-stortingsrepresentantene-bard-hoksrud-frank-edvard-sve-may-helen-hetland-erv.md)
+- [Representantforslag fra stortingsrepresentantene Julie E. Stuestøl, Ingrid Liland, Marius Langballe Dalin, Grunde Almeland og Guri Melby om en mer uavhengig prosess for valg av medlemmer til Den Norske Nobelkomite](2025-2029/200597-representantforslag-fra-stortingsrepresentantene-julie-e-stuestol-ingrid-liland-marius-langballe-dal.md)
 - [Grunnlovsforslag fra Ingvild Wetrhus Thorsvik, Guri Melby, Grunde Almeland, Ane Breivik, Abid Raja og Alfred Jens Bjørlo om ny § 103 (om rett til frivillig å avbryte eget svangerskap)](2025-2029/93233-grunnlovsforslag-fra-ingvild-wetrhus-thorsvik-guri-melby-grunde-almeland-ane-breivik-abid-raja-og-al.md)
 - [Grunnlovsforslag fra Michael Tetzschner om § 95 nytt tredje ledd (om at staten ikke skal kunne skatte- og avgiftsbelegge rettslig arbeid som utføres i forbindelse med saker som skal behandles av domstolene)](2025-2029/99311-grunnlovsforslag-fra-michael-tetzschner-om-95-nytt-tredje-ledd-om-at-staten-ikke-skal-kunne-skatte-o.md)
 - [Grunnlovsforslag fra Michael Tetzschner og Morten Wold om endring i § 98 (om forbud mot uforholdsmessig inngrep overfor den enkelte)](2025-2029/99312-grunnlovsforslag-fra-michael-tetzschner-og-morten-wold-om-endring-i-98-om-forbud-mot-uforholdsmessig.md)
