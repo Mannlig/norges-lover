@@ -1,4 +1,4 @@
-<!-- innholds-hash: 796829f680a810337283294e6a47f8b7629384ab65c164ee422429f214233f6b -->
+<!-- innholds-hash: 3417d156b9933471c04179563bff983a8da55f3de1eee23748562f0d39c4ad0d -->
 
 # Representantforslag fra stortingsrepresentantene Bård Hoksrud, Liv Gustavsen, May Helen Hetland Ervik, Ingunn Skogmo-Nordvang, Frank Edvard Sve, Erlend Wiborg, Morgan Langfeldt, Jon Engen-Helgheim, Tom Staahle og Julia Brännström Nordtug om å sikre togpendlerne tog fremfor buss for tog
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200593
 - **Type:** 2
 - **Korttittel:** Representantforslag om å sikre togpendlerne tog fremfor buss for tog
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:81 S (2026-2027)
-- **Komité:** 
+- **Komité:** Samferdselskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-16T12:02:08Z
+- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -222,12 +222,15 @@
   "id": 200593,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "SAM",
+    "navn": "Samferdselskomiteen"
+  },
   "korttittel": "Representantforslag om å sikre togpendlerne tog fremfor buss for tog",
   "sak_fremmet_id": 200593,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1797375600000+0100)/",
-  "status": 3,
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Liv Gustavsen, May Helen Hetland Ervik, Ingunn Skogmo-Nordvang, Frank Edvard Sve, Erlend Wiborg, Morgan Langfeldt, Jon Engen-Helgheim, Tom Staahle og Julia Brännström Nordtug om å sikre togpendlerne tog fremfor buss for tog",
   "type": 2
 }
@@ -238,3 +241,4 @@
 ## Endringshistorikk
 
 - **2026-12-16** Første gang hentet
+- **2026-12-16** Innhold endret (se git-historikk for diff)

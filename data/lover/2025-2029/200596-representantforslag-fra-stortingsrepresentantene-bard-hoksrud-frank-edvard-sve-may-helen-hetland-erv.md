@@ -1,4 +1,4 @@
-<!-- innholds-hash: d9504c25b58695a38c712efeb4e3844689b4e1082bf9989682e4286cff7f7c47 -->
+<!-- innholds-hash: b2fe113243f9cd181bae0b909979a10bd39f00806ee73d616c55565d23534cee -->
 
 # Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om trygge veier for alle trafikanter
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200596
 - **Type:** 2
 - **Korttittel:** Representantforslag om trygge veier for alle trafikanter
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:84 S (2026-2027)
-- **Komité:** 
+- **Komité:** Samferdselskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-16T12:02:08Z
+- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200596
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -127,12 +127,15 @@
   "id": 200596,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "SAM",
+    "navn": "Samferdselskomiteen"
+  },
   "korttittel": "Representantforslag om trygge veier for alle trafikanter",
   "sak_fremmet_id": 200596,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1797375600000+0100)/",
-  "status": 3,
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om trygge veier for alle trafikanter",
   "type": 2
 }
@@ -143,3 +146,4 @@
 ## Endringshistorikk
 
 - **2026-12-16** Første gang hentet
+- **2026-12-16** Innhold endret (se git-historikk for diff)

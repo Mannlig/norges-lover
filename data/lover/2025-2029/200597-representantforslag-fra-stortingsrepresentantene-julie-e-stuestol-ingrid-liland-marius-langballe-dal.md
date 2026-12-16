@@ -1,4 +1,4 @@
-<!-- innholds-hash: e84c38d80de7ddc399aa4f582efb1e0b39438dee7fae8733cf7e7e6a96e23299 -->
+<!-- innholds-hash: d624fdd575459f995fe466264304335c719f8da5c823ae17adacbd4d52cf4c45 -->
 
 # Representantforslag fra stortingsrepresentantene Julie E. Stuestøl, Ingrid Liland, Marius Langballe Dalin, Grunde Almeland og Guri Melby om en mer uavhengig prosess for valg av medlemmer til Den Norske Nobelkomite
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200597
 - **Type:** 2
 - **Korttittel:** Representantforslag om en mer uavhengig prosess for valg av medlemmer til Den Norske Nobelkomite
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:85 S (2026-2027)
-- **Komité:** 
+- **Komité:** Stortingets presidentskap
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-16T12:02:08Z
+- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200597
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -127,12 +127,15 @@
   "id": 200597,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "PRES",
+    "navn": "Stortingets presidentskap"
+  },
   "korttittel": "Representantforslag om en mer uavhengig prosess for valg av medlemmer til Den Norske Nobelkomite",
   "sak_fremmet_id": 200597,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1797375600000+0100)/",
-  "status": 3,
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Julie E. Stuestøl, Ingrid Liland, Marius Langballe Dalin, Grunde Almeland og Guri Melby om en mer uavhengig prosess for valg av medlemmer til Den Norske Nobelkomite",
   "type": 2
 }
@@ -143,3 +146,4 @@
 ## Endringshistorikk
 
 - **2026-12-16** Første gang hentet
+- **2026-12-16** Innhold endret (se git-historikk for diff)

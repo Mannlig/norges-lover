@@ -1,4 +1,4 @@
-<!-- innholds-hash: 89848d9ce27032b59e66433695ef8d1414d496118046106122c06dbed45e369a -->
+<!-- innholds-hash: 6594f970cfe471b5ef598bc6b2dcf9a7e4867b95b77004eca36dd49a7c77f9f9 -->
 
 # Statsbudsjett 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200446
 - **Type:** 1
 - **Korttittel:** Statsbudsjettet 2027 (kapitler fordelt til arbeids- og sosialkomiteen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 15 S (2026-2027)
 - **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** Arbeidsliv, Sysselsetting, Fiskerier, Sosiale tjenester, Domstoler, Innvandrere, Internasjonalt samarbeid, Likestilling, Familie, Statens personalpolitikk, Forskning, Funksjonshemmede, Forsikring, Departementer, Helsepersonell, Sykdommer, Olje og gass, Avgifter, Statslån, Arbeidsvilkår, Lønn og inntekt, Næringsliv, Kommunenes økonomi, Sjøfart, Menneskerettigheter, Eu/eøs, Kommunikasjonsteknologi, Samfunnssikkerhet, Statsbudsjettet, Trygder, Arbeidsmiljø, Rusmidler, Psykisk helse, Frivillighet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-09T15:54:39Z
+- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200446
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -278,7 +278,7 @@
   "sak_fremmet_id": 200446,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1796770800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Statsbudsjett 2027",
   "type": 1
 }
@@ -292,3 +292,4 @@
 - **2026-10-14** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-09** Innhold endret (se git-historikk for diff)
+- **2026-12-16** Innhold endret (se git-historikk for diff)

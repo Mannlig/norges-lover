@@ -1,11 +1,11 @@
-<!-- innholds-hash: 00ca13f967a2ebb8bf9ddb6478cf7b8fef344a519469dde4ec1326e725c39fc5 -->
+<!-- innholds-hash: c73fdffea531c2d53780acb4802a534e87d4721b9ff940e90056eb5118edbac1 -->
 
 # Arkiv - Alderspensjon. September 2025. - nav.no
 
 ## Kildeinformasjon
 
 - **Kilde:** NAV (Arbeids- og velferdsdirektoratet) – https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/relatert-informasjon/arkiv-alderspensjon.september-2025
-- **Sist oppdatert i arkivet:** 2026-11-23T14:58:23Z
+- **Sist oppdatert i arkivet:** 2026-12-16T22:10:19Z
 
 ## Innhold
 
@@ -17,7 +17,7 @@ Statistikk per 30. september 2025
 
 #### Pressmelding
 
-- [1 av 20 som mottar alderspensjon fra Nav er bosatt i utlandet](https://www.nav.no/_/error/404?message=Not+Found.+1d1vi87blh9lsqrs4ekhbkbnl7)
+- [1 av 20 som mottar alderspensjon fra Nav er bosatt i utlandet](https://www.nav.no/_/error/404?message=Not+Found.+6stadi2s7u8enra74ebi0ctjvq)
 
 #### Årsnotat
 
@@ -95,3 +95,4 @@ Rettelse: Tabellen "Minstepensjonister. Kjønn og alder. September 2015- 2025" e
 
 - **2026-10-12** Første gang hentet
 - **2026-11-23** Innhold endret (se git-historikk for diff)
+- **2026-12-16** Innhold endret (se git-historikk for diff)

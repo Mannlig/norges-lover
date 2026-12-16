@@ -1,6 +1,6 @@
-<!-- innholds-hash: 33c8715f0f9c4a4a57ffd9fe2f1ed3b9ffc8256b397f6997f4c01238c89d4284 -->
+<!-- innholds-hash: a4e02882457862ddfdc9f4d6d4d04564cba84ffcf818fa256d5fecd701696b03 -->
 
-# Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om å sikre at integrering fører til arbeid, ikke stønadsavhengighet
+# Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om  å sikre at integrering fører til arbeid, ikke stønadsavhengighet
 
 ## Metadata
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200595
 - **Type:** 2
 - **Korttittel:** Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:83 S (2026-2027)
-- **Komité:** 
+- **Komité:** Arbeids- og sosialkomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-16T12:02:08Z
+- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -127,13 +127,16 @@
   "id": 200595,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "ARBSOS",
+    "navn": "Arbeids- og sosialkomiteen"
+  },
   "korttittel": "Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
   "sak_fremmet_id": 200595,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1797375600000+0100)/",
-  "status": 3,
-  "tittel": "Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+  "status": 2,
+  "tittel": "Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om  å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
   "type": 2
 }
 ```
@@ -143,3 +146,4 @@
 ## Endringshistorikk
 
 - **2026-12-16** Første gang hentet
+- **2026-12-16** Innhold endret (se git-historikk for diff)

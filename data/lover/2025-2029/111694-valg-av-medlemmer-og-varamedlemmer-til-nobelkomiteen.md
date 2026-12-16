@@ -1,4 +1,4 @@
-<!-- innholds-hash: 422a3c0fbc8c0c9812b9ee1ad00bf0a6344d0ddce9784c71371797f288a77c79 -->
+<!-- innholds-hash: f549f333b182286ad8ee33ad74396ae1a396873cf19511d86ec53d068d3d7ad0 -->
 
 # Valg av medlemmer og varamedlemmer til Nobelkomiteen
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 111694
 - **Type:** 2
 - **Korttittel:** Valg av medlemmer og varamedlemmer til Nobelkomiteen
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Innst. 111 S (2026-2027)
 - **Komité:** Valgkomiteen
 - **Emner:** Stortingsrepresentanter, Fredsarbeid
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-11T17:42:28Z
+- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=111694
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 7,
   "emne_liste": [
     {
@@ -54,7 +54,7 @@
   "sak_fremmet_id": 111694,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1796770800000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Valg av medlemmer og varamedlemmer til Nobelkomiteen",
   "type": 2
 }
@@ -66,3 +66,4 @@
 
 - **2026-12-09** Første gang hentet
 - **2026-12-11** Innhold endret (se git-historikk for diff)
+- **2026-12-16** Innhold endret (se git-historikk for diff)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1703a819fff551be97ed8797a711c5848c9081960bc1f52e95158fed7e9c2b4c -->
+<!-- innholds-hash: 28afc02b4797668e8606457fd535535f2d03b6ee20db6f08608d579601f7bd21 -->
 
 # Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bengt Fasteraune og Trygve Slagsvold Vedum om hastetiltak for togkapasiteten
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200594
 - **Type:** 2
 - **Korttittel:** Representantforslag om hastetiltak for togkapasiteten
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:82 S (2026-2027)
-- **Komité:** 
+- **Komité:** Samferdselskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-16T12:02:08Z
+- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -89,12 +89,15 @@
   "id": 200594,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "SAM",
+    "navn": "Samferdselskomiteen"
+  },
   "korttittel": "Representantforslag om hastetiltak for togkapasiteten",
   "sak_fremmet_id": 200594,
   "saksordfoerer_liste": [],
   "sist_oppdatert_dato": "/Date(1797375600000+0100)/",
-  "status": 3,
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bengt Fasteraune og Trygve Slagsvold Vedum om hastetiltak for togkapasiteten",
   "type": 2
 }
@@ -105,3 +108,4 @@
 ## Endringshistorikk
 
 - **2026-12-16** Første gang hentet
+- **2026-12-16** Innhold endret (se git-historikk for diff)

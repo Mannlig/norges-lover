@@ -1,4 +1,4 @@
-<!-- innholds-hash: f47a11da2dd7d7dfe28d14390b1f3ab1fff6d2bc90b18f6b5c9a06dde0bbbc7a -->
+<!-- innholds-hash: e48977d7da9113d2ee5d1dfa6bde6e216242bab7de2738e0bcbbef052e5ef216 -->
 
 # Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Remi Sølvberg om å reversere teoretiseringa av norsk skole og kutte timetall
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200592
 - **Type:** 2
 - **Korttittel:** Representantforslag om å reversere teoretiseringa av norsk skole og kutte timetall
-- **Status:** 3
+- **Status:** 2
 - **Henvisning:** Dokument 8:79 S (2026-2027)
-- **Komité:** 
+- **Komité:** Utdannings- og forskningskomiteen
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
+- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200592
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -89,12 +89,15 @@
   "id": 200592,
   "innstilling_id": -1,
   "innstilling_kode": 0,
-  "komite": null,
+  "komite": {
+    "id": "UFO",
+    "navn": "Utdannings- og forskningskomiteen"
+  },
   "korttittel": "Representantforslag om å reversere teoretiseringa av norsk skole og kutte timetall",
   "sak_fremmet_id": 200592,
   "saksordfoerer_liste": [],
-  "sist_oppdatert_dato": "/Date(1797289200000+0100)/",
-  "status": 3,
+  "sist_oppdatert_dato": "/Date(1797375600000+0100)/",
+  "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Remi Sølvberg om å reversere teoretiseringa av norsk skole og kutte timetall",
   "type": 2
 }
@@ -105,3 +108,4 @@
 ## Endringshistorikk
 
 - **2026-12-15** Første gang hentet
+- **2026-12-16** Innhold endret (se git-historikk for diff)
