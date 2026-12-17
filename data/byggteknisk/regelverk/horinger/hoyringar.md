@@ -1,4 +1,4 @@
-<!-- innholds-hash: 259a7d333d11b8100a282fa8e83583b1d29d35a49375f4ccbf73ca76d6d40ef0 -->
+<!-- innholds-hash: 854566d4eaee2ced1d6770af5b9519d961f3c338b86348887664975216d1902f -->
 
 # Høringer
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Direktoratet for byggkvalitet (DiBK) – https://www.dibk.no/regelverk/horinger/hoyringar/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-11-23T11:36:22Z
+- **Sist oppdatert i arkivet:** 2026-12-17T05:11:48Z
 
 ## Innhold
 
@@ -20,6 +20,8 @@ Direktoratet for byggkvalitet gjennomfører høringer på oppdrag fra Kommunal- 
 
 ### Pågående høringer
 
+- [Høringsfrist 16.03.2027 Status På høring Publisert 16.12.2026 Høringsnotat – Dokumentasjon for oppfyllelse av krav](https://www.dibk.no/regelverk/horinger/hoyringar/horingsnotat-dokumentasjon-for-oppfyllelse-av-krav)
+- [Høringsfrist 16.03.2027 Status På høring Publisert 16.12.2026 Høringsnotat Endring av regler for ventilasjon, lys og utsyn](https://www.dibk.no/regelverk/horinger/hoyringar/horingsnotat-endring-av-regler-for-ventilasjon-lys-og-utsyn)
 - [Høringsfrist 18.02.2027 Status På høring Publisert 18.11.2026 Høringsnotat endringer i TEK17 § 7-4 Unntaksbestemmelse for utbygging i områder med skredfare fra overvåkede fjellpartier](https://www.dibk.no/regelverk/horinger/hoyringar/horingsnotat-endringer-i-tek17-7-4-unntaksbestemmelse-for-utbygging-i-omrader-med-skredfare-fra-overvakede-fjellpartier)
 
 ### Avsluttet
@@ -64,3 +66,4 @@ Direktoratet for byggkvalitet gjennomfører høringer på oppdrag fra Kommunal- 
 - **2026-06-27** Innhold endret (se git-historikk for diff)
 - **2026-10-07** Innhold endret (se git-historikk for diff)
 - **2026-11-23** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)
