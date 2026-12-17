@@ -1,4 +1,4 @@
-<!-- innholds-hash: 11a32230d209de9f316967fd1e585eec443572c4680c5b269d03b02a3fbd5e46 -->
+<!-- innholds-hash: 22bc66e4e4478654e37538b165090e6adf8cbea84fecdf3ffae9d9a7443d5b74 -->
 
 # Representantforslag fra stortingsrepresentantene Erlend Svardal Bøe, Haagen Poppe og Anna Molberg om å la kommunene selv regulere konsum av alkohol på offentlig sted
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:58 S (2026–2027)
 - **Komité:** Helse- og omsorgskomiteen
-- **Emner:** 
+- **Emner:** Rusmidler
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
+- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200531
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,15 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 61,
+      "id": 211,
+      "navn": "Rusmidler",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -130,3 +138,4 @@
 - **2026-11-19** Første gang hentet
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)

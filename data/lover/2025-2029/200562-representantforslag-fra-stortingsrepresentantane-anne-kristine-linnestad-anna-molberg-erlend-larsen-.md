@@ -1,4 +1,4 @@
-<!-- innholds-hash: d4ed26616e10639d62d476298cf774d34d9ca5a576a09c7c1f0e733cc97c889b -->
+<!-- innholds-hash: 80ff264ea2b801e66779740959f57004863f94f18798837ef166e3eb47f3c0a7 -->
 
 # Representantforslag frå stortingsrepresentantane Anne Kristine Linnestad, Anna Molberg, Erlend Larsen, Tage Pettersen og Trond Helleland om å gjenreise tilliten til jernbanen
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:65 S (2026–2027)
 - **Komité:** Samferdselskomiteen
-- **Emner:** 
+- **Emner:** Jernbaner
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
+- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200562
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,15 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 107,
+      "navn": "Jernbaner",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -167,3 +175,4 @@
 
 - **2026-12-01** Første gang hentet
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)

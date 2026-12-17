@@ -1,4 +1,4 @@
-<!-- innholds-hash: 7f7728f38f60365ea866dbd9669dec9326b9f12c67a0a839d8147a8d26c13b97 -->
+<!-- innholds-hash: 64e86b3b8d29115e069644b980868b85371036f71d533c6144e0e70ae776c637 -->
 
 # Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bent-Joacim Bentzen, Erling Sande og Geir Pollestad om å sikre fremtiden til Kystruten
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:64 S (2026–2027)
 - **Komité:** Samferdselskomiteen
-- **Emner:** 
+- **Emner:** Sjøfart, Samfunnssikkerhet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-03T15:10:46Z
+- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200561
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 143,
+      "navn": "Sjøfart",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 181,
+      "id": 181,
+      "navn": "Samfunnssikkerhet",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -148,3 +163,4 @@
 
 - **2026-12-01** Første gang hentet
 - **2026-12-03** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)

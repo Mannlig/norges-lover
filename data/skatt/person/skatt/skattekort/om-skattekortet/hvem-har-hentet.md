@@ -1,4 +1,4 @@
-<!-- innholds-hash: ee89b25665b28b5225be30792a1712753c4e83f87805ada0d063c1138cfb5169 -->
+<!-- innholds-hash: e0617027fa1c72c18787f1e8a7ce4a00423507c6fe275e82fddc59f5f74c0059 -->
 
 # Se hvilke arbeidsgivere som har hentet skattekortet ditt
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Skatteetaten – https://www.skatteetaten.no/person/skatt/skattekort/om-skattekortet/hvem-har-hentet/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-11T22:09:18Z
+- **Sist oppdatert i arkivet:** 2026-12-17T12:19:46Z
 
 ## Innhold
 
@@ -46,7 +46,7 @@ Hvis en arbeidsgiver du ikke jobber for i år, har hentet skattekortet ditt, kan
 
 ### Dersom du tidligere har fått ytelser fra NAV
 
-Dersom du tidligere har fått ytelser fra NAV som du ikke kommer til å ha i 2026, er det viktig at du sjekker grunnlaget for skattekortet og endrer dette dersom grunnlaget ikke stemmer.
+Dersom du tidligere har fått ytelser fra NAV som du ikke kommer til å ha i 2027, er det viktig at du sjekker grunnlaget for skattekortet og endrer dette dersom grunnlaget ikke stemmer.
 
 ---
 *Automatisk hentet fra [Skatteetaten](https://www.skatteetaten.no/person/skatt/skattekort/om-skattekortet/hvem-har-hentet/) av norges-lover-bot.*
@@ -54,3 +54,4 @@ Dersom du tidligere har fått ytelser fra NAV som du ikke kommer til å ha i 202
 ## Endringshistorikk
 
 - **2026-10-11** Første gang hentet
+- **2026-12-17** Innhold endret (se git-historikk for diff)

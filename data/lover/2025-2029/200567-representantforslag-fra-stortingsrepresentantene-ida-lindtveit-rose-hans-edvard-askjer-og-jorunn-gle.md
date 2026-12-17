@@ -1,4 +1,4 @@
-<!-- innholds-hash: c3d4b8c9f345642181024d5c019004282265bde90783e9f75414ff192f171f19 -->
+<!-- innholds-hash: 738ef4d0ec0cd9ca85596a6f35258dbed9e1c4949db6fe3fd8a5781333fd6630 -->
 
 # Representantforslag fra stortingsrepresentantene Ida Lindtveit Røse, Hans Edvard Askjer og Jorunn Gleditsch Lossius om et nasjonalt tilsyn av eldreomsorgen
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:67 S (2026–2027)
 - **Komité:** Helse- og omsorgskomiteen
-- **Emner:** 
+- **Emner:** Omsorgstjenester
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-15T16:18:57Z
+- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200567
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,15 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 61,
+      "id": 48,
+      "navn": "Omsorgstjenester",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -130,3 +138,4 @@
 - **2026-12-03** Første gang hentet
 - **2026-12-08** Innhold endret (se git-historikk for diff)
 - **2026-12-15** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)

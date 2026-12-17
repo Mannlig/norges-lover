@@ -2,7 +2,7 @@
 
 Byggtekniske krav og veiledere fra Direktoratet for byggkvalitet. `regelverk/byggteknisk-forskrift-tek17/` er gjeldende TEK17; `regelverk/tek/` er den opphevede TEK10.
 
-**Antall dokumenter:** 738
+**Antall dokumenter:** 740
 
 ## Innhold
 
@@ -423,6 +423,8 @@ Byggtekniske krav og veiledere fra Direktoratet for byggkvalitet. `regelverk/byg
 - [Forslag til ny bestemmelse om solenergi i byggteknisk forskrift (TEK17) kapittel 14 Energi](regelverk/horinger/hoyringar/horing.solenergi.md)
 - [Høring. Tryggere bolighandel](regelverk/horinger/hoyringar/horing.tryggere-bolighandel.md)
 - [Høringer](regelverk/horinger/hoyringar/horinger.md)
+- [Høringsnotat – Dokumentasjon for oppfyllelse av krav](regelverk/horinger/hoyringar/horingsnotat-dokumentasjon-for-oppfyllelse-av-krav.md)
+- [Høringsnotat Endring av regler for ventilasjon, lys og utsyn](regelverk/horinger/hoyringar/horingsnotat-endring-av-regler-for-ventilasjon-lys-og-utsyn.md)
 - [Høringsnotat   endringer i TEK17 § 7-4 Unntaksbestemmelse for utbygging i områder med skredfare fra overvåkede fjellpartier](regelverk/horinger/hoyringar/horingsnotat-endringer-i-tek17-7-4-unntaksbestemmelse-for-utbygging-i-omrader-med-skredfare-fra-overvakede-fjellpartier.md)
 - [Forslag til endringer i energikrav i byggteknisk forskrift](regelverk/horinger/hoyringar/horingsnotat-om-endringer-i-energikrav-i-byggteknisk-forskrift.md)
 - [Forslag til endringer i klimakrav i byggteknisk forskrift](regelverk/horinger/hoyringar/horingsnotat-om-klimakrav-i-byggteknisk-forskrift.md)

@@ -1,4 +1,4 @@
-<!-- innholds-hash: 6abb5a2334ba7ffc29f8822c2f146a2dbe50b147d03a0c11d2dd7fc9851bf94a -->
+<!-- innholds-hash: 191c4109d79a715d38ee06cd11f5d04e361ceace28282e722f78307aaad47297 -->
 
 # Endringar i statsbudsjettet 2026 under  Nærings- og fiskeridepartementet
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Prop. 26 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
-- **Emner:** Energi, Sysselsetting, Fiskerier, Handel, Forurensning, Internasjonalt samarbeid, Forskning, Departementer, Priser og konkurranseforhold, Statslån, Havbruk, Varehandel, Forbrukersaker, Næringsliv, Næringsutvikling, Bergverk, Statlig eierskap, Fylkeskommunenes økonomi, Kommunenes økonomi, Miljøvern, Sjøfart, Sikkerhet til sjøs, Statsforvaltning, Statseiendommer, Eu/eøs, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Industri
+- **Emner:** Energi, Sysselsetting, Fiskerier, Handel, Forurensning, Internasjonalt samarbeid, Forskning, Departementer, Olje og gass, Avgifter, Priser og konkurranseforhold, Statslån, Banker, Havbruk, Varehandel, Forbrukersaker, Utenrikshandel, Næringsliv, Næringsutvikling, Bergverk, Statlig eierskap, Fylkeskommunenes økonomi, Kommunenes økonomi, Miljøvern, Sjøfart, Sikkerhet til sjøs, Statsforvaltning, Statseiendommer, Eu/eøs, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Trygder, Industri
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-16T19:20:47Z
+- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200541
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -84,6 +84,20 @@
     },
     {
       "er_hovedemne": false,
+      "hovedemne_id": 4,
+      "id": 74,
+      "navn": "Olje og gass",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 80,
+      "navn": "Avgifter",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
       "hovedemne_id": 187,
       "id": 83,
       "navn": "Priser og konkurranseforhold",
@@ -94,6 +108,13 @@
       "hovedemne_id": 187,
       "id": 86,
       "navn": "Statslån",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 187,
+      "id": 87,
+      "navn": "Banker",
       "underemne_liste": []
     },
     {
@@ -115,6 +136,13 @@
       "hovedemne_id": 113,
       "id": 98,
       "navn": "Forbrukersaker",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 113,
+      "id": 99,
+      "navn": "Utenrikshandel",
       "underemne_liste": []
     },
     {
@@ -223,6 +251,13 @@
       "underemne_liste": []
     },
     {
+      "er_hovedemne": true,
+      "hovedemne_id": 186,
+      "id": 186,
+      "navn": "Trygder",
+      "underemne_liste": []
+    },
+    {
       "er_hovedemne": false,
       "hovedemne_id": 113,
       "id": 223,
@@ -257,3 +292,4 @@
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-15** Innhold endret (se git-historikk for diff)
 - **2026-12-16** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)

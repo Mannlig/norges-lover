@@ -1,4 +1,4 @@
-<!-- innholds-hash: e758d8a97af79b95d3c3978ad990cc53f611d06c3859164d2128677009c89355 -->
+<!-- innholds-hash: f63685061782ccfc72e3af4aca67dd3ddd47ab2fa7eaf98b2bc1a6cd9ea7c5cf -->
 
 # Tallene i skattekortet
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Skatteetaten – https://www.skatteetaten.no/person/skatt/skattekort/om-skattekortet/tallene-i-skattekortet/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-11T22:12:38Z
+- **Sist oppdatert i arkivet:** 2026-12-17T12:23:32Z
 
 ## Innhold
 
@@ -20,11 +20,11 @@ Skattekortet viser hvor mye skatt arbeidsgiver eller utbetaler skal trekke fra i
 
 Tallene i skattekortet er basert på inntekter, utgifter, formue og gjeld du hadde året før og det vi tror er sannsynlig at du vil ha i det nye året.
 
-Når vi beregner lønn eller pensjon i skattekortet for 2026, bruker vi opplysningene fra din arbeidsgiver eller pensjonsutbetaler for oktober 2025 og ganger tallet med 12. Se eksempel under.
+Når vi beregner lønn eller pensjon i skattekortet for 2027, bruker vi opplysningene fra din arbeidsgiver eller pensjonsutbetaler for oktober 2026 og ganger tallet med 12. Se eksempel under.
 
-I noen tilfeller bruker vi opplysninger fra de siste 12 måneder fra november 2024 til oktober 2025. Vi bruker det som gir høyest inntekt av disse to alternativene.
+I noen tilfeller bruker vi opplysninger fra de siste 12 måneder fra november 2025 til oktober 2026. Vi bruker det som gir høyest inntekt av disse to alternativene.
 
-I tillegg justerer vi lønn eller pensjon opp med en forventet økning. For 2026 er den på 4 prosent. Hvis du forventer en høyere økning eller nedgang i lønn eller pensjon, bør du endre lønnsinntektene.
+I tillegg justerer vi lønn eller pensjon opp med en forventet økning. For 2027 er den på 4 prosent. Hvis du forventer en høyere økning eller nedgang i lønn eller pensjon, bør du endre lønnsinntektene.
 
 | Fastlønn | Kroner 40 000 x 12 = | kroner 480 000 |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ I tillegg justerer vi lønn eller pensjon opp med en forventet økning. For 2026
 
 (* Disse tallene justeres ikke opp med 4 prosent)
 
-#### Slik regner vi ut årsinntekten for 2026:
+#### Slik regner vi ut årsinntekten for 2027:
 
 ((kroner 487 000 x 1,04) + kr 5 592)) = kr 512 072 (avrundet til kroner 512 000).
 
@@ -44,13 +44,13 @@ Du kan se hva [din arbeidsgiver eller andre utbetalere har sendt oss](https://ww
 
 Opplysningene henter vi fra det siste skatteoppgjøret ditt, og justerer med forventet renteoppgang eller rentenedgang.
 
-Har du tatt opp lån i 2025, er det ikke forhåndsutfylt. Da må du selv legge det til. Skattekortet blir ikke automatisk oppdatert.
+Har du tatt opp lån i 2026, er det ikke forhåndsutfylt. Da må du selv legge det til. Skattekortet blir ikke automatisk oppdatert.
 
 Sjekk at informasjonen om lån og renter er riktig slik at skattetrekket ditt blir riktig. Hvis tallene er feil bør du [endre skattekortet](https://www.skatteetaten.no/person/skatt/skattekort/bestille-endre/).
 
-I 2024 hadde du 100 000 kroner i banken og fikk i snitt 3,0 prosent i rente. Det ga deg 3 000 kroner i renteinntekter. For å ta hensyn til renteendring, vil skattekortet du har fått for 2026 vise at vi har antatt at dine renteinntekter vil være 2 880 kroner.
+I 2025 hadde du 100 000 kroner i banken og fikk i snitt 3,0 prosent i rente. Det ga deg 3 000 kroner i renteinntekter. For å ta hensyn til renteendring, vil skattekortet du har fått for 2027 vise at vi har antatt at dine renteinntekter vil være 3 150 kroner.
 
-I 2024 hadde du et banklån på 3 millioner kroner og du betalte 5,5 prosent i rente. I løpet av året blir det 165 000 kroner i renter. For å ta hensyn til renteendringer, vil skattekortet du har fått for 2026 vise at vi har antatt at du vil få 150 150 kroner i renteutgifter.
+I 2025 hadde du et banklån på 3 millioner kroner og du betalte 5,5 prosent i rente. I løpet av året blir det 165 000 kroner i renter. For å ta hensyn til renteendringer, vil skattekortet du har fått for 2027 vise at vi har antatt at du vil få 174 900 kroner i renteutgifter.
 
 [Les mer om rentene av lånet](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/bank-og-lan/lan-og-renter/#skattekort-skattekortet-ditt-er-vanligvis-forhandsutfylt-med-ln-og-renter-p-ln-du-m-sjekke-at-opplysningene-stemmer-og-oppdatere-hvis-noe-er-feil).
 
@@ -60,7 +60,7 @@ Opplysningene henter vi fra det siste skatteoppgjøret ditt, og justerer med for
 
 Sjekk at informasjonen du får fra banken din er riktig slik at skattetrekket ditt er riktig. Hvis tallene er feil bør du endre skattekortet.
 
-I 2024 hadde du 100 000 kroner i banken og fikk i snitt 3,0 prosent i rente. Det ga deg 3 000 kroner i renteinntekter. For å ta hensyn til renteendring, vil skattekortet du har fått for 2026 vise at vi har antatt at dine renteinntekter vil være 2 880 kroner.
+I 2025 hadde du 100 000 kroner i banken og fikk i snitt 3,0 prosent i rente. Det ga deg 3 000 kroner i renteinntekter. For å ta hensyn til renteendring, vil skattekortet du har fått for 2027 vise at vi har antatt at dine renteinntekter vil være 3 150 kroner.
 
 Hvis du har formue, vil du se den i skattekortet.
 
@@ -76,9 +76,9 @@ Sjekk skattekortet om fradragene er oppført. Hvis noe mangler eller er feil, [l
 
 Alle som har et skattekort får et nytt hvert år.
 
-Skattekortet for 2026 kommer 15. desember. Du får beskjed på e-post eller SMS.
+Skattekortet for 2027 kommer 15. desember. Du får beskjed på e-post eller SMS.
 
-Hvis du ikke har fått nytt skattekort innen 9. januar 2026, kan det være at vi ikke har nok opplysninger til å beregne et skattekort. Da kan du [bestille skattekort](https://www.skatteetaten.no/person/skatt/skattekort/bestille-endre/) og legge inn opplysningene selv.
+Hvis du ikke har fått nytt skattekort i midten av januar 2027, kan det være at vi ikke har nok opplysninger til å beregne et skattekort. Da kan du [bestille skattekort](https://www.skatteetaten.no/person/skatt/skattekort/bestille-endre/) og legge inn opplysningene selv.
 
 Du får skattekortet sendt til din folkeregistrerte adresse hvis du ikke har [elektronisk ID](https://www.skatteetaten.no/om-skatteetaten/ebruker/bli-elektronisk-bruker/).
 
@@ -129,3 +129,4 @@ Utenlandske arbeidstakere som har kildeskatt på lønn har likt skattetrekk hele
 ## Endringshistorikk
 
 - **2026-10-11** Første gang hentet
+- **2026-12-17** Innhold endret (se git-historikk for diff)

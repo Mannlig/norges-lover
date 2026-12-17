@@ -1,4 +1,4 @@
-<!-- innholds-hash: 3417d156b9933471c04179563bff983a8da55f3de1eee23748562f0d39c4ad0d -->
+<!-- innholds-hash: fa37851d8b171c4d26b26f80fdff44c9ca488ec2d76f0a5f889e24a839ba8244 -->
 
 # Representantforslag fra stortingsrepresentantene Bård Hoksrud, Liv Gustavsen, May Helen Hetland Ervik, Ingunn Skogmo-Nordvang, Frank Edvard Sve, Erlend Wiborg, Morgan Langfeldt, Jon Engen-Helgheim, Tom Staahle og Julia Brännström Nordtug om å sikre togpendlerne tog fremfor buss for tog
 
@@ -14,7 +14,7 @@
 - **Emner:** 
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-16T19:20:46Z
+- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -228,7 +228,27 @@
   },
   "korttittel": "Representantforslag om å sikre togpendlerne tog fremfor buss for tog",
   "sak_fremmet_id": 200593,
-  "saksordfoerer_liste": [],
+  "saksordfoerer_liste": [
+    {
+      "doedsdato": null,
+      "etternavn": "Sølvberg",
+      "foedselsdato": "/Date(208044000000+0200)/",
+      "fornavn": "Remi",
+      "id": "REMSLV",
+      "kjoenn": 2,
+      "fylke": {
+        "historisk_fylke": false,
+        "id": "Øs",
+        "navn": "Østfold"
+      },
+      "parti": {
+        "id": "R",
+        "navn": "Rødt",
+        "representert_parti": true
+      },
+      "vara_representant": false
+    }
+  ],
   "sist_oppdatert_dato": "/Date(1797375600000+0100)/",
   "status": 2,
   "tittel": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Liv Gustavsen, May Helen Hetland Ervik, Ingunn Skogmo-Nordvang, Frank Edvard Sve, Erlend Wiborg, Morgan Langfeldt, Jon Engen-Helgheim, Tom Staahle og Julia Brännström Nordtug om å sikre togpendlerne tog fremfor buss for tog",
@@ -242,3 +262,4 @@
 
 - **2026-12-16** Første gang hentet
 - **2026-12-16** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)

@@ -2,7 +2,7 @@
 
 Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger. **Dette er saksmetadata, ikke lovtekst.**
 
-**Antall dokumenter:** 2025
+**Antall dokumenter:** 2027
 
 ## Innhold
 
@@ -2031,6 +2031,8 @@ Saker fra Stortingets åpne API: tittel, status, komité, emner og henvisninger.
 - [Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om  å sikre at integrering fører til arbeid, ikke stønadsavhengighet](2025-2029/200595-representantforslag-fra-stortingsrepresentantene-anna-molberg-amalie-gunnufsen-tage-pettersen-erlend.md)
 - [Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om trygge veier for alle trafikanter](2025-2029/200596-representantforslag-fra-stortingsrepresentantene-bard-hoksrud-frank-edvard-sve-may-helen-hetland-erv.md)
 - [Representantforslag fra stortingsrepresentantene Julie E. Stuestøl, Ingrid Liland, Marius Langballe Dalin, Grunde Almeland og Guri Melby om en mer uavhengig prosess for valg av medlemmer til Den Norske Nobelkomite](2025-2029/200597-representantforslag-fra-stortingsrepresentantene-julie-e-stuestol-ingrid-liland-marius-langballe-dal.md)
+- [Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Jorunn Gleditsch Lossius og Harry Valderhaug om å frita husholdningene fra nettleie](2025-2029/200598-representantforslag-fra-stortingsrepresentantene-hans-edvard-askjer-jorunn-gleditsch-lossius-og-harr.md)
+- [Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Jorunn Gleditsch Lossius og Harry Valderhaug om å gi alle husholdninger i områder med dyr strøm Norgespris automatisk uten å måtte søke](2025-2029/200599-representantforslag-fra-stortingsrepresentantene-hans-edvard-askjer-jorunn-gleditsch-lossius-og-harr.md)
 - [Grunnlovsforslag fra Ingvild Wetrhus Thorsvik, Guri Melby, Grunde Almeland, Ane Breivik, Abid Raja og Alfred Jens Bjørlo om ny § 103 (om rett til frivillig å avbryte eget svangerskap)](2025-2029/93233-grunnlovsforslag-fra-ingvild-wetrhus-thorsvik-guri-melby-grunde-almeland-ane-breivik-abid-raja-og-al.md)
 - [Grunnlovsforslag fra Michael Tetzschner om § 95 nytt tredje ledd (om at staten ikke skal kunne skatte- og avgiftsbelegge rettslig arbeid som utføres i forbindelse med saker som skal behandles av domstolene)](2025-2029/99311-grunnlovsforslag-fra-michael-tetzschner-om-95-nytt-tredje-ledd-om-at-staten-ikke-skal-kunne-skatte-o.md)
 - [Grunnlovsforslag fra Michael Tetzschner og Morten Wold om endring i § 98 (om forbud mot uforholdsmessig inngrep overfor den enkelte)](2025-2029/99312-grunnlovsforslag-fra-michael-tetzschner-og-morten-wold-om-endring-i-98-om-forbud-mot-uforholdsmessig.md)

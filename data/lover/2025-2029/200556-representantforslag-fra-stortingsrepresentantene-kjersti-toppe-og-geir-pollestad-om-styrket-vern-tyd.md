@@ -1,4 +1,4 @@
-<!-- innholds-hash: 49ec49df839812d4d6dc6205ad7c9ad22f42a021e254ebfecd1df7a15f40d9be -->
+<!-- innholds-hash: c53d340a0b2de89dfaf046a8b241b63588d2eebf05f13b7d11874608307941fe -->
 
 # Representantforslag fra stortingsrepresentantene Kjersti Toppe og Geir Pollestad om styrket vern, tydeligere ansvar og én vei inn for pårørende
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:63 S (2026–2027)
 - **Komité:** Helse- og omsorgskomiteen
-- **Emner:** 
+- **Emner:** Familie, Omsorgstjenester
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-02T00:22:20Z
+- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200556
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 40,
+      "id": 40,
+      "navn": "Familie",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 61,
+      "id": 48,
+      "navn": "Omsorgstjenester",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -111,3 +126,4 @@
 - **2026-11-25** Første gang hentet
 - **2026-11-26** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)

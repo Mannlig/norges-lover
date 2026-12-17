@@ -4,9 +4,9 @@ Hver mappe har sin egen README.md med full innholdsliste.
 
 | Mappe | Innhold | Dokumenter |
 |---|---|---|
-| [`lover/`](lover/) | Stortinget | 2025 |
-| [`skatt/`](skatt/) | Skatteetaten | 31676 |
-| [`byggteknisk/`](byggteknisk/) | DiBK (byggteknisk) | 738 |
+| [`lover/`](lover/) | Stortinget | 2027 |
+| [`skatt/`](skatt/) | Skatteetaten | 31788 |
+| [`byggteknisk/`](byggteknisk/) | DiBK (byggteknisk) | 740 |
 | [`nav/`](nav/) | NAV | 12180 |
 | [`arbeidstilsynet/`](arbeidstilsynet/) | Arbeidstilsynet | 173 |
 | [`husbanken/`](husbanken/) | Husbanken | 681 |

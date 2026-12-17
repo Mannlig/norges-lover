@@ -1,4 +1,4 @@
-<!-- innholds-hash: f9693dc1aefb0a22ecafcaaff6b8026db32c0abc452457ffe0653db7f734042a -->
+<!-- innholds-hash: f59e3db8c8d89a0ae1281d78027b9c4a14ff40e529c4b2c824a934c3e6dfe908 -->
 
 # Liste over godkjente organisasjoner for gavefradrag
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Skatteetaten – https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/gave-og-arv/gave-til-frivillige-organisasjoner/liste/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-11T22:17:02Z
+- **Sist oppdatert i arkivet:** 2026-12-17T12:27:19Z
 
 ## Innhold
 
@@ -24,6 +24,7 @@ Se hvordan [søke om godkjenning av organisasjoner](https://www.skatteetaten.no/
 
 #### Organisasjoner som har mottatt gave med fradragsrett for giver tidligere år:
 
+- [2025](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/gave-og-arv/gave-til-frivillige-organisasjoner/liste/gavemottakere-2025/)
 - [2024](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/gave-og-arv/gave-til-frivillige-organisasjoner/liste/gavemottakere-2024/)
 - [2023](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/gave-og-arv/gave-til-frivillige-organisasjoner/liste/organisasjoner-som-har-mottatt-gave-med-fradragsrett-for-giveren-i-2023/)
 - [2022](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/gave-og-arv/gave-til-frivillige-organisasjoner/liste/organisasjoner-som-har-mottatt-gave-med-fradragsrett-for-giveren-i-2022/)
@@ -46,3 +47,4 @@ Se hvordan [søke om godkjenning av organisasjoner](https://www.skatteetaten.no/
 ## Endringshistorikk
 
 - **2026-10-11** Første gang hentet
+- **2026-12-17** Innhold endret (se git-historikk for diff)

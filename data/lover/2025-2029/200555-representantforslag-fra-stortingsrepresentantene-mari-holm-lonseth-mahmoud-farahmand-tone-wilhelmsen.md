@@ -1,4 +1,4 @@
-<!-- innholds-hash: 1c6a793d49aa9376aab7981224e086b2d646ea5cf507e9548f1fc4d738bd1006 -->
+<!-- innholds-hash: c24cf7369edfe56dd774fd75f004d6c56da351c2230523a1f7c05a32b215c74b -->
 
 # Representantforslag fra stortingsrepresentantene Mari Holm Lønseth, Mahmoud Farahmand, Tone Wilhelmsen Trøen og Margret Hagerup om å beskytte ofrene for vold i nære relasjoner
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Dokument 8:61 S (2026–2027)
 - **Komité:** Justiskomiteen
-- **Emner:** 
+- **Emner:** Strafferett, Politi og påtalemyndighet
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-01T16:49:13Z
+- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200555
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -25,7 +25,22 @@
 {
   "behandlet_sesjon_id": null,
   "dokumentgruppe": 4,
-  "emne_liste": [],
+  "emne_liste": [
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 11,
+      "id": 14,
+      "navn": "Strafferett",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 11,
+      "id": 141,
+      "navn": "Politi og påtalemyndighet",
+      "underemne_liste": []
+    }
+  ],
   "forslagstiller_liste": [
     {
       "doedsdato": null,
@@ -149,3 +164,4 @@
 - **2026-11-25** Første gang hentet
 - **2026-11-26** Innhold endret (se git-historikk for diff)
 - **2026-12-01** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)
