@@ -2,7 +2,7 @@
 
 Stønader, ytelser, satser og grunnbeløp fra NAV.
 
-**Antall dokumenter:** 12180
+**Antall dokumenter:** 12181
 
 ## Innhold
 
@@ -12220,6 +12220,7 @@ Stønader, ytelser, satser og grunnbeløp fra NAV.
 - [Søknad om grunnstønad - nav.no](start/soknad-grunnstonad.md)
 - [Søknad om hjelpestønad - nav.no](start/soknad-hjelpestonad.md)
 - [Søknad om kontantstøtte - nav.no](start/soknad-kontantstotte.md)
+- [Søknad om forlengelse av omstillingsstønad - nav.no](start/soknad-om-forlengelse-av-omstillingsstonad.md)
 - [Søknad om hjelpemiddel til kognisjon, kommunikasjon og lese- og skrivevansker - nav.no](start/soknad-om-hjelpemiddel-til-kognisjon-kommunikasjon-og-lese-og-skrivevansker.md)
 - [Søknad om pensjonsopptjening for omsorgsarbeid - nav.no](start/soknad-om-pensjonsopptjening-for-omsorgsarbeid.md)
 - [Søknad om tilleggsstønader – støtte til flytting - nav.no](start/soknad-om-tilleggsstonader-stotte-til-flytting.md)

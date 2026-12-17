@@ -1,4 +1,4 @@
-<!-- innholds-hash: ed3413b3a25bf95cc203c2a5cece77cbf05e14a0a51b2aab885b53db2cf8b5d8 -->
+<!-- innholds-hash: 5bdb493b09b2fd5a2c251846c13440e8cf5c715e684c40c011ac212869abde0c -->
 
 # Representantforslag fra stortingsrepresentantene Frank Edvard Sve, Per-Willy Amundsen, Erlend Wiborg, Bengt Rune Strifeldt, Silje Hjemdal, Hans Andreas Limi, Dagfinn Henrik Olsen og Marius Arion Nilsen om tilpasninger i eller stans av innføring av EUs reviderte bygningsenergidirektiv
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 8:66 S (2024-2025), Innst. 208 S (2024-2025)
 - **Komité:** Kommunal- og forvaltningskomiteen
-- **Emner:** Energi, Boligsaker, Priser og konkurranseforhold, Bygningsvesen, Eu/eøs
+- **Emner:** Energi, Forurensning, Boligsaker, Priser og konkurranseforhold, Bygningsvesen, Eu/eøs
 - **Behandlet i sesjon:** 2024-2025
 - **Hentet fra sesjon:** 2024-2025 (stortingsperiode 2021-2025)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:09:06Z
+- **Sist oppdatert i arkivet:** 2026-12-17T17:42:26Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=101690
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -31,6 +31,13 @@
       "hovedemne_id": 4,
       "id": 4,
       "navn": "Energi",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 139,
+      "id": 21,
+      "navn": "Forurensning",
       "underemne_liste": []
     },
     {
@@ -259,3 +266,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-17** Innhold endret (se git-historikk for diff)

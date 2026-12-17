@@ -1,4 +1,4 @@
-<!-- innholds-hash: 191c4109d79a715d38ee06cd11f5d04e361ceace28282e722f78307aaad47297 -->
+<!-- innholds-hash: 60b41164b869d4db49462314f39f5b8708ce2f3384e04d9623fb34db878b05ea -->
 
 # Endringar i statsbudsjettet 2026 under  Nærings- og fiskeridepartementet
 
@@ -11,10 +11,10 @@
 - **Status:** 2
 - **Henvisning:** Prop. 26 S (2026–2027), Innst. 112 S (2026-2027)
 - **Komité:** Finanskomiteen
-- **Emner:** Energi, Sysselsetting, Fiskerier, Handel, Forurensning, Internasjonalt samarbeid, Forskning, Departementer, Olje og gass, Avgifter, Priser og konkurranseforhold, Statslån, Banker, Havbruk, Varehandel, Forbrukersaker, Utenrikshandel, Næringsliv, Næringsutvikling, Bergverk, Statlig eierskap, Fylkeskommunenes økonomi, Kommunenes økonomi, Miljøvern, Sjøfart, Sikkerhet til sjøs, Statsforvaltning, Statseiendommer, Eu/eøs, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Trygder, Industri
+- **Emner:** Energi, Sysselsetting, Fiskerier, Handel, Forurensning, Internasjonalt samarbeid, Forskning, Departementer, Olje og gass, Avgifter, Priser og konkurranseforhold, Statslån, Banker, Havbruk, Varehandel, Forbrukersaker, Utenrikshandel, Næringsliv, Næringsutvikling, Bergverk, Statlig eierskap, Fylkeskommunenes økonomi, Kommunenes økonomi, Miljøvern, Sjøfart, Sikkerhet til sjøs, Statsforvaltning, Statseiendommer, Eu/eøs, Svalbard, Kommunikasjonsteknologi, Samfunnssikkerhet, Trygder, Vegvesen, Industri
 - **Behandlet i sesjon:** 
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-17T10:32:42Z
+- **Sist oppdatert i arkivet:** 2026-12-17T17:42:01Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200541
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -259,6 +259,13 @@
     },
     {
       "er_hovedemne": false,
+      "hovedemne_id": 2,
+      "id": 189,
+      "navn": "Vegvesen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
       "hovedemne_id": 113,
       "id": 223,
       "navn": "Industri",
@@ -292,4 +299,5 @@
 - **2026-11-24** Innhold endret (se git-historikk for diff)
 - **2026-12-15** Innhold endret (se git-historikk for diff)
 - **2026-12-16** Innhold endret (se git-historikk for diff)
+- **2026-12-17** Innhold endret (se git-historikk for diff)
 - **2026-12-17** Innhold endret (se git-historikk for diff)

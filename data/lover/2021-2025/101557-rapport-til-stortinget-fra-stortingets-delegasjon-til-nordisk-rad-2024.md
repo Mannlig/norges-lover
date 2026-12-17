@@ -1,4 +1,4 @@
-<!-- innholds-hash: faf71196d31432a420f72f6a3fada07e3e98024c76fa12b384cfb774bfbfb3aa -->
+<!-- innholds-hash: b9bac8d64b0259189f4edfaefec830e6c56e3ed533aa2a561e41a74c1b805a93 -->
 
 # Rapport til Stortinget fra Stortingets delegasjon til Nordisk råd 2024
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 17 (2024-2025), Innst. 203 S (2024-2025)
 - **Komité:** Utenriks- og forsvarskomiteen
-- **Emner:** Nordisk samarbeid
+- **Emner:** Forsvar, Utenrikssaker, Nordisk samarbeid
 - **Behandlet i sesjon:** 2024-2025
 - **Hentet fra sesjon:** 2024-2025 (stortingsperiode 2021-2025)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:09:06Z
+- **Sist oppdatert i arkivet:** 2026-12-17T17:42:26Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=101557
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -26,6 +26,20 @@
   "behandlet_sesjon_id": "2024-2025",
   "dokumentgruppe": 6,
   "emne_liste": [
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 59,
+      "id": 59,
+      "navn": "Forsvar",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": true,
+      "hovedemne_id": 163,
+      "id": 163,
+      "navn": "Utenrikssaker",
+      "underemne_liste": []
+    },
     {
       "er_hovedemne": false,
       "hovedemne_id": 163,
@@ -78,3 +92,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-17** Innhold endret (se git-historikk for diff)

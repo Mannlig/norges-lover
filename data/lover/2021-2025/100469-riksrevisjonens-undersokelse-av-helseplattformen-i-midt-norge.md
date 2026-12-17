@@ -1,4 +1,4 @@
-<!-- innholds-hash: e873ae9489e748642c36213795d69ae42b1acdd24c1d4d049084993e149bbeee -->
+<!-- innholds-hash: b13f55612b9500a8ffcfab552488f6f8eafd7d09e02a5551a25c7cd0d00b093b -->
 
 # Riksrevisjonens undersøkelse av Helseplattformen i Midt-Norge
 
@@ -11,10 +11,10 @@
 - **Status:** 1
 - **Henvisning:** Dokument 3:3 (2024-2025), Innst. 153 S (2024-2025)
 - **Komité:** Kontroll- og konstitusjonskomiteen
-- **Emner:** Riksrevisjonen, Helsevesen, Helsepersonell, Kommunikasjonsteknologi
+- **Emner:** Riksrevisjonen, Helsevesen, Sykehus, Helsepersonell, Kommunikasjonsteknologi
 - **Behandlet i sesjon:** 2024-2025
 - **Hentet fra sesjon:** 2024-2025 (stortingsperiode 2021-2025)
-- **Sist oppdatert i arkivet:** 2026-10-06T19:09:06Z
+- **Sist oppdatert i arkivet:** 2026-12-17T17:42:26Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100469
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -38,6 +38,13 @@
       "hovedemne_id": 61,
       "id": 61,
       "navn": "Helsevesen",
+      "underemne_liste": []
+    },
+    {
+      "er_hovedemne": false,
+      "hovedemne_id": 61,
+      "id": 63,
+      "navn": "Sykehus",
       "underemne_liste": []
     },
     {
@@ -99,3 +106,4 @@
 ## Endringshistorikk
 
 - **2026-10-06** Første gang hentet
+- **2026-12-17** Innhold endret (se git-historikk for diff)
