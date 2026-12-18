@@ -1,4 +1,4 @@
-<!-- innholds-hash: 0f35dc34c985e51c614f9aebcff34660108f83404314cc4520275dfeeeb637f2 -->
+<!-- innholds-hash: 962954d398b2b72217adebb8b9b7925460f46fa6d3ad2149d8c8eddd080a78df -->
 
 # Bumiljøet si betydning for livskvalitet
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/boligsosialt-arbeid/bomiljo/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-12-10T03:17:51Z
+- **Sist oppdatert i arkivet:** 2026-12-18T05:37:31Z
 
 ## Innhold
 
@@ -52,7 +52,9 @@ Høge bustadprisar i byar gjer at stadig fleire får problem med å etablere seg
 
 Levekårsutfordringar har ein tendens til å hope seg opp i enkelte byområde. Mange barn veks opp i låginntektsfamiliar, der fleire bur trongt, leiger og har ustabile buforhold. Personar som leiger bustad, har oftare levekårsproblem og dårlegare buforhold enn personar som eig eigen bustad. Dette er problem som kan gå i arv til ein oppveksande generasjon.
 
-Husbanken har derfor i mange år hatt særleg merksemd på barn når det gjeld bruk av dei økonomiske verkemidla. Vanskelegstilte barnefamiliar bør få hjelp til å eige eigen bustad dersom dei ikkje klarer det på eiga hand. [Her finn du NOU 2020:16: Levekår i byer - gode lokalsamfunn for alle - regjeringen.no](https://www.regjeringen.no/no/dokumenter/nou-2020-16/id2798280/)
+Husbanken har derfor i mange år hatt særleg merksemd på barn når det gjeld bruk av dei økonomiske verkemidla. Vanskelegstilte barnefamiliar bør få hjelp til å eige eigen bustad dersom dei ikkje klarer det på eiga hand.
+
+[Her finn du NOU 2020:16: Levekår i byer - gode lokalsamfunn for alle - regjeringen.no](https://www.regjeringen.no/no/dokumenter/nou-2020-16/id2798280/)
 
 [Les meir om ordninga leige til eige](https://www.husbanken.no/boligsosialt-arbeid/leie-til-eie/)
 
@@ -82,7 +84,7 @@ Som nemnt, vil det for mange vere utfordrande å skaffe og behalde ein eigna bus
 
 [Les om korleis kommunen også kan drive bustadrådgiving](https://www.husbanken.no/boligsosialt-arbeid/boligradgivning-i-kommunen/)
 
-Sist oppdatert: 09.12.2026
+Sist oppdatert: 17.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/boligsosialt-arbeid/bomiljo/) av norges-lover-bot.*
@@ -91,3 +93,4 @@ Sist oppdatert: 09.12.2026
 
 - **2026-10-07** Første gang hentet
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-18** Innhold endret (se git-historikk for diff)

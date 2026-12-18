@@ -1,4 +1,4 @@
-<!-- innholds-hash: ee5760da1ad372743384122ebf648a687efc678ca71b39b03055490471f1e81a -->
+<!-- innholds-hash: e1a166bd02d0e4af15ef8927bf02a74f177ed4eb8f54c491a37297048dd004ae -->
 
 # Lån til oppgradering av eksisterende bolig
 
@@ -6,7 +6,7 @@
 
 - **Kilde:** Husbanken – https://www.husbanken.no/bransje/veileder-laan/lan-til-boligkvalitet/oppgradering-av-eksisterende-bolig/
 - **Sist oppdatert (kilde):** 2026-04-16
-- **Sist oppdatert i arkivet:** 2026-10-07T19:44:44Z
+- **Sist oppdatert i arkivet:** 2026-12-18T05:24:50Z
 
 ## Innhold
 
@@ -18,70 +18,80 @@ Veileder sist oppdatert 16.04.2026
 
 ## Lån til oppgradering av eksisterende bolig
 
-Husbanken kan gi lån til oppgraderingsprosjekter som bidrar vesentlig til en mer energieffektiv og tilgjengelig boligmasse.
+Husbanken kan gi lån til oppgraderingstiltak som gir vesentlig mer tilgjengelige eller energieffektive boliger.
 
-Husbanken skal som hovedregel kreve at oppgraderingsarbeidene har tiltak både innen energieffektivisering og tilgjengelighet. Husbanken kan gi lån til oppgradering av yttertak og lån til oppgradering av yttervegg inkludert vindu og dører. I tillegg til oppgradering av yttertak eller yttervegg må prosjektet inkludere oppgradering av felles trapperom eller to av følgende tiltak:
+Godkjente prosjektkostnader per bolig må være på minimum 2 ganger grunnbeløpet i folketrygden (2 G). Lånet skal i all hovedsak gå til tiltak som gir energieffektivisering eller økt tilgjengelighet, men en begrenset andel av lånet kan likevel gå til andre tiltak som bidrar til en moderne standard
 
-1. trinnfri atkomstvei
-2. oppgradering av inngangsdør eller inngangsparti
-3. overbygd inngangsparti med plass til vogn
-4. endret inngangsplan
-5. terskelfrie døråpninger
-6. tilgjengelig bad
+Ved lån til energieffektivisering må søker oppfylle kravene i enten punkt a eller b
 
-Husbanken kan også gi lån til omfattende og gode tiltak på ett av disse områdene. Dette gjelder:
-
-1. etterinstallering eller oppgradering av heis
-2. tilgjengelig og synlig inngangsparti
-3. tiltak som gjør at alle nødvendige boligfunksjoner er på inngangsplanet
-4. utbedring av baderom
-5. Enovas krav for oppgradering av bolig
-
-Før Husbanken kan gi lån til oppgradering, skal det gjøres en helhetlig vurdering av oppgraderingsbehov. Tiltak skal ikke hindre gjennomføring av andre viktige oppgraderingstiltak i fremtiden.
+1. forbedring av energikarakter: Boliger med energimerke C, D og E må oppnå minimum én karakter forbedring. Boliger med energikarakterene F og G må oppnå minimum to karakterer forbedring. Det gis bare lån til oppgradering av boliger som før oppgradering har energikarakter C eller dårligere
+2. prosentvis energieffektivisering: Energieffektiviteten i boligene må forbedres med minimum 30 prosent. Beregningen skal baseres på levert energi grensesnitt etter NS 3031:2025 (kWh/m2/oppvarmet BRA per år).
 
 (Forskriften § 2-5)
 
-Husbanken krever som hovedregel at oppgraderingsarbeidene må ha tiltak som bedrer både energieffektivitet og tilgjengelighet.
+### Veiledning § 2-5
+
+Fra 2027 er regelverket for lån til oppgradering av eksisterende bolig endret. Tidligere krevde Husbanken som hovedregel at oppgraderingsarbeidene måtte ha tiltak som bedret både energieffektivitet og tilgjengelighet. Husbanken krever nå at oppgraderingsarbeidene enten gir vesentlig mer tilgjengelige eller energieffektive boliger.
 
 Husbanken gir ikke lån til generelle vedlikeholds- eller oppussingsarbeider, men det kan inngå som deler av en oppgradering. Vilkåret er at tiltak som bedrer energieffektivitet og tilgjengelighet, utgjør hovedvekten i budsjettet.
 
-Husbanken gir ikke lån til store og dyre prosjekter. Arealreglene som gjelder for nybygg, er veiledende i oppgraderingssaker (se § 7-1).
+Husbanken gir bare lån til nøkterne boliger. Arealreglene som gjelder for nybygg, er veiledende i oppgraderingssaker (se § 7-1).
 
-Ved hovedombygging gjelder ikke Husbankens krav for lån til oppgradering av eksisterende bolig. Derimot gjelder kravene ved lån til oppføring av livsløpsboliger og miljøvennlige boliger.
+Ved hovedombygging gjelder ikke Husbankens krav for lån til oppgradering av eksisterende bolig. Ved slike tiltak gjelder i stedet kravene til lån til oppføring av livsløpsboliger og klimavennlige boliger.
 
-Det er kommunen som avgjør om oppgraderingen er en hovedombygging (jamfør plan- og bygningslovens § 31-2 «Tiltak på eksisterende byggverk» i rundskriv H-1/10 av 22.juni 2010 fra KRD).
-
-Er oppgraderingen så stor at den kategoriseres som hovedombygging, er det alltid krav om søknad og tillatelse fra kommunen. Ved en hovedombygging er arbeidene så omfattende at hele bygningen i det vesentlige blir fornyet.
-
-Eksempler på hovedombygging:
-
-- totalrenovering av bygget der bare bærende konstruksjoner står igjen
-- gjenoppbygging etter brann hvor bærende konstruksjoner må erstattes
-- erstatte, forsterke eller endre det vesentlige av byggets bærende konstruksjoner
-
-[Les mer om hovedombygging på dibk.no.](https://www.dibk.no/bygge-eller-endre/arbeid-pa-eksisterende-bygg/hovedombygging#:~:text=Ved%20en%20hovedombygging%20er%20arbeidene,TEK17)%20gjelder%20for%20hele%20bygningen.)
+Med hovedombygging menes arbeider som er så omfattende at hele bygningen i det vesentlige blir fornyet. Det er kommunen som avgjør om oppgraderingen er en hovedombygging (jf plan- og bygningslovens § 31-2 «Tiltak på eksisterende byggverk» i rundskriv H-1/10 av 22.juni 2010 fra KRD).
 
 Ved spesielle utfordringer knyttet til bygningsvern eller andre krevende bygningstekniske eller terrengmessige forhold, kan Husbanken fravike kravene etter å ha vurdert dokumentasjonen i saken.
 
 Ved oppgradering av boliger med antikvarisk og kulturhistorisk verdi (bygningsvern) må tiltakene være i samsvar med anbefalinger fra ansvarlige myndigheter på området.
 
+### Veiledning til første ledd (energieffektivitet eller tilgjengelighet)
+
+Søkeren må velge mellom å gjøre boligene mer energieffektive eller mer tilgjengelige. Veiledningstekst om energieffektivisering står i veiledningen til tredje ledd.
+
+#### Tilgjengelighetstiltak
+
+Husbanken stiller ikke lenger krav om spesifikke tiltak for å få lån til å gjøre en eksisterende bolig mer tilgjengelig. Det er imidlertid et krav at minimum prosjektkostnad per bolig er på 2 ganger grunnbeløpet i folketrygden. Se om dette i veiledningen til andre ledd.
+
+Lånet kan kombineres med tilskudd til aldersvennlig oppgradering av egen bolig fra Husbanken. Tilskuddet kan gis til privatpersoner som er 62 år eller eldre som skal oppgradere egen leide eller eide helårsbolig som søkeren er fast bosatt i. Tilskuddet er på 25 prosent av kostnadene, men maksimalt 75 000 kroner per bolig.
+
+Nedenfor gir vi eksempler på tilgjengelighetstiltak. Disse tiltakene var tidligere angitt i forskriftsteksten og fremgår fremdeles i søknadsløsningen. I søknadsløsningen er det i tillegg et felt der man kan angi «andre tiltak» hvis det er aktuelt i lånesaken.
+
+Noen aktuelle tilgjengelighetstiltak:
+
+1. Trinnfri adkomstvei fra biloppstillingsplass til inngangsdør som er lett å finne, brukbar for alle og har god belysning. Kontrast mellom gangvei og kantstein gir god veifinning.
+2. Inngangsdør som er enkel å åpne, har kontrast til omkringliggende vegger/karmer og er godt belyst. Foran inngangsdør skal det være et horisontalt hvileplan som gir snusirkel på minst 1500 mm utenfor dørens slagradius.
+3. Inngangsparti som er overdekket og har plass til barnevogn/rullestol under tak ved siden av inngangsdør.
+4. Endret inngangsplan handler om utvidet grunnflate eller endret planløsning som gir flere nødvendige boligfunksjoner i etasjen der inngangen er.
+5. Terskelfrie døråpninger og 9 M-dører til alle nødvendige rom på inngangsplanet (inngangsparti/entre, stue, kjøkken, minst ett bad/toalett, minst ett soverom, uteplass).
+6. Tilgjengelig bad med romslig dusj samt god plass rundt toalett og servant. Forsterking av vegger for ettermontering av utstyr, som for eksempel håndtak, sete eller armstøtte – både i dusjsonen og ellers i rommet.
+7. godt trapperom for boliger med felles oppgang (punkt 10 i NS 11001-2)
+
+Dokumentasjonen skal vise nåværende utforming og utforming etter at oppgraderingen er gjennomført. Dette kan være bilder, skisser og tegninger.
+
+Standarden NS 11001-2 kan skaffes på standard.no.
+
+### Veiledning til andre ledd (overordnede føringer)
+
+Husbanken gir bare lån til oppgradering av eksisterende boliger hvis godkjente prosjektkostnader per bolig er på minimum to ganger grunnbeløpet i folketrygden (2 G). Grunnbeløpet i folketrygden er fra 1. mai 2026 på 136 549 kroner. Frem til 1. mai 2027 vil derfor nedre grense for lån til oppgradering ligge på 273 098 kr (2 G) i prosjektkostnader per bolig.
+
+Det er som tidligere et visst rom for å lånefinansiere også andre tiltak som gjøres samtidig med tilgjengelighetstiltak eller energieffektiviseringstiltak. En begrenset andel av lånet kan gå til andre standardhevende tiltak i boligen, for eksempel modernisering av kjøkkenet. Dette vil gjøre det mulig å oppnå en helhetlig oppgradering av boligen. Husbanken gjør en skjønnsmessig vurdering av om kostnader til andre tiltak kan inkluderes i låneutmålingen.
+
 ### Generell veiledning, tips og råd
 
 #### Før oppstart
 
-En oppgradering forbedrer boligens kvaliteter. Universell utforming gjør hverdagen lettere for alle som bruker boligen, og det blir mulig å bo lenger i egen bolig. Etterisolering og vindtetting fører til bedre innekomfort, jevnere innetemperatur og lavere energikostnader. Man får også et bedre energimerke som kan øke boligens markedsverdi. Energieffektivisering er derfor et godt tiltak, både for deg som boligeier og for miljøet.
+En oppgradering forbedrer boligens kvaliteter. Universell utforming gjør hverdagen lettere for alle som bruker boligen, og det blir mulig å bo lenger i egen bolig. Vedlikehold og oppgradering gir muligheter for energieffektivisering som gjerne bare oppstår med noen tiårs mellomrom. Det er derfor viktig å utnytte disse mulighetene. Man får også et bedre energimerke som kan øke boligens markedsverdi. Energieffektivisering er derfor et godt tiltak, både for deg som boligeier og for miljøet.
 
 Det lønner seg med en skikkelig gjennomgang av byggets nåværende tilstand for å kartlegge aktuelle tiltak. Husbanken anbefaler at fagfolk som har erfaring med oppgradering av boliger vurderer hele byggets tilstand og muligheter.
 
 #### Lag en plan, trinn for trinn
 
-Det er ikke nødvendig å oppgradere alt samtidig, men alt må ses i sammenheng og bør foregå etter en langsiktig plan. Da oppnår man blant annet et bedre resultat, og tiltakene blir ikke til hinder for senere oppgradering.
+Det er ikke nødvendig å oppgradere alt samtidig, men alt må ses i sammenheng og bør foregå etter en langsiktig plan. Da oppnår man bl.a. et bedre resultat, og tiltakene blir ikke til hinder for senere oppgradering.
 
-I prosjekter som av ulike årsaker ikke kan utføres i ett samlet byggetrinn, skal tiltak på ett trinn ikke blokkere for videre oppgradering. Trinnvis oppgradering krever mer gjennomtenkte løsninger og spesielle tiltak for å skape god sammenheng i isolasjon og vindtetting i overganger mellom arbeid på ulike trinn. Slike spesielle tiltak kan for eksempel være å rulle opp vindsperre ved takfot for å skape god overlapp mot ny vindsperre ved senere arbeid på tilstøtende del. Disse skal beskrives som en del av dokumentasjonen.
+I prosjekter som av ulike årsaker ikke kan utføres i ett samlet byggetrinn, skal tiltak på ett trinn ikke blokkere for videre oppgradering. Trinnvis oppgradering krever mer gjennomtenkte løsninger og spesielle tiltak for å skape god sammenheng i isolasjon og vindtetting i overganger mellom arbeid på ulike trinn. Slike spesielle tiltak kan f.eks. være å rulle opp vindsperre ved takfot for å skape god overlapp mot ny vindsperre ved senere arbeid på tilstøtende del. Disse skal beskrives som en del av dokumentasjonen.
 
-#### Både energi og tilgjengelighet
-
-Vurder begge kvalitetsområdene uansett hvilke tiltak du planlegger, for eksempel:
+Vurder begge kvalitetsområdene uansett hvilke tiltak du planlegger, f.eks.:
 
 - Skal du skifte dører, vurder å øke dørbredden og tilstreb terskelfri adkomst.
 - Nye vinduer bør ha enkel enhåndsbetjening og være enkle å vaske på begge sider.
@@ -89,118 +99,33 @@ Vurder begge kvalitetsområdene uansett hvilke tiltak du planlegger, for eksempe
 - Skal badet oppgraderes, vurder samtidig å tilleggsisolere badets yttervegg fra innsiden.
 - Ved innvendig arbeid på tak, vurder kanalføring for ventilasjon.
 
-For å velge gode løsninger, se SINTEF Byggforsk sine anbefalinger og deres detaljblader som omhandler energibehov og tilgjengelighet med mer.
+### Veiledning til tredje ledd (krav ved energieffektiviseringstiltak)
 
-#### Utvendig isolasjon og vindtetting
+Låntakere kan velge mellom to likeverdige metoder for energieffektivisering, forbedring av energimerkekarakter eller prosentvis energieffektivisering. Oppnådd energieffektivisering dokumenteres enten ved forbedret energimerkekarakter eller ved en beregnet energibesparelse på minst 30 prosent. Begge alternativene har som formål å energieffektivisere boligbygninger, og er rettet mot de minst energieffektive byggene, der oppgraderingsbehovet er størst.
 
-Skal du tilleggsisolere eller bytte vinduer er det viktig med sammenhengende vindtetting. Alle overganger mellom bygningsdeler og komponenter vindtettes grundig med klemlist og/eller tape. Utførelse og detaljer skal være på nivå med det som er beskrevet i Byggforsks byggdetaljblad 520.401.
+Energieffektivisering kan for eksempel oppnås gjennom bedre isolasjon av tak og loft, utskifting av vinduer og dører, installasjon av varmepumpe eller installasjon av solcelleanlegg.
 
-Å tilleggsisolere utvendig gir vanligvis det beste resultatet, fordi huset får en sammenhengende isolerende «kappe» rundt seg. Det gir bedre vindtetting og færre kuldebroer. Man kan dessuten unngå større arbeider innvendig, slik at det er enklere å bli boende under oppgraderingen.
+Se tips til energieffektiviseringstiltak på Enovas hjemmeside[https://enova.no/nb/privat/bolig](https://enova.no/nb/privat/bolig) og Husbanken – Bolig- og bygningsdirektoratet (tidligere DiBKs) Smartere oppussing [https://www.dibk.no/smartere-oppussing](https://www.dibk.no/smartere-oppussing). Det fins også mange private informasjonsressurser som byggogbevar.no eller folketskraftloft.no.
 
-#### Dampsperre/dampbrems
+Lån kan kombineres med tilskudd fra Enova. Se hvilke tiltak som kan søkes tilskudd til på www.enova.no.
 
-Skal du tilleggsisolere utvendig, vurder samtidig eksisterende dampsperre eller total dampbremseeffekt av innvendige plater, papp og maling med mer. Det er smart for å unngå fukt fra kondens i konstruksjonen.
+Punkt a) er basert på forbedring av energimerke, etter den endrede energimerkeforskriften for bygninger, som trådte i kraft den 1. januar 2026.
 
-Dersom ny utvendig vindtetting blir kontinuerlig og grundig utført, reduseres behovet for tiltak på dampsperre/dampbrems.
+Søker må vedlegge energimerkeattest som viser energitilstand før og etter gjennomførte tiltak. Energimerking kan gjøres av boligeier selv eller ved hjelp av kvalifisert energirådgiver. [Ifølge energimerkeforskriften](https://lovdata.no/dokument/SF/forskrift/2009-12-18-1665/KAPITTEL_2#%C2%A712) er det alltid boligeier som er ansvarlig for at dataene som overføres er riktige.
 
-Vær ekstra oppmerksom på endringer i fukt- og termisk balanse, spesielt ved innvendig isolering av gamle hus. Se Riksantikvarens og SINTEF Byggforsks anbefalinger. Se mer på www.riksantikvaren.no, bks.byggforsk.no og www.byggogbevar.no.
+Hver bokstavkarakter i energimerkeordningen dekker et bestemt verdiintervall. Det kan dermed innebære at en bygning kan ligge på den nedre eller øvre enden av karakteren i energimerkekalaen. Dersom en bygning ligger tett opp mot en bedre karakter, kan det være svært lite som skal til for å komme over til en bedre karakter. Det er begrunnelsen for at det er satt et krav om å forbedre med to energikarakterer for bygg som har karakter G og F.
 
-#### Ventilasjon
+Søker kan benytte energimerkekalkulatoren på Enovas sider enova.no/nb/energimerking/energimerk-din-bolig til å beregne byggets energimerke. Det må gjøres en «detaljert registering» av tilstand før tiltak og planlagt tilstand etter tiltak. I den detaljerte registreringen må søkeren legge inn informasjon om areal, type konstruksjon for alle ytterflater og varmesystem. For bygningsdeler der tilstand eller konstruksjonstype er ukjent, bruker systemet standardverdier. Når de planlagte forbedringene er simulert, kan forhåndsvisningen av energiattesten benyttes som dokumentasjon. Energiattesten skal ikke utstedes.
 
-Når bygget blir vesentlig mer vindtett, fører det ofte til for lavt luftskifte. Derfor anbefaler Husbanken å installere balansert ventilasjon. Det gjenvinner varmen, forvarmet luften som kommer inn og sørger for at den brukte luften blir skiftet ut. Skal du tilleggsisolere og vindtette må du i det minste sørge for nok ventiler i vegg eller vinduskarm.
+Punkt b) innebærer en forbedring på minimum 30 prosent, uavhengig av byggets energimerke.
 
-#### Kuldebroer
+Beregning av prosentvis energiforbedring krever en energirådgiver som evaluerer bygningskroppen, tekniske installasjoner og byggets faktiske energiforbruk. Tiltak identifiseres med sikte på å oppnå en energireduksjon på 30 prosent eller mer, beregnet etter «levert energi»-innretning i henhold til NS 3031:2025.
 
-Varmetap og kald trekk kalles ofte for en kuldebro. Typiske steder er overgang mellom vegg og gulv eller tak, ved etasjeskiller eller balkonger. Dette kan du unngås ved å isolere veggen helhetlig fra utsiden, eller begrense det ved å tette sprekker bak listene. Kuldebroer er områder som er spesielt utsatt for innvendig mugg og råte.
+Ved søknad om lån legges det ved en tiltaksliste og en erklæring fra en energirådgiver. I erklæringen bekrefter rådgiveren at tiltakene vil gi minst 30 prosent forbedring i levert energi, og at boligen blir energimerket når arbeidet er ferdig.
 
-#### Vinduer i eldre eller verneverdige hus
+Når arbeidet er ferdig, må søkeren dokumentere forbedringen med en rapport fra energirådgiveren og en ny offisiell energiattest som viser boligens nye energitilstand.
 
-Det er fullt mulig å forbedre energieffektiviteten til gamle vinduer ved å føye til ett eller to lag glass på innsiden. Les mer om dette i «Informasjonsark om vinduer fra byantikvaren i Oslo» (Byantikvaren.no/vinduer/), rapport fra Riksantikvaren/Sintef: Vinduer i verneverdige hus (https://brage.bibsys.no) eller «Utbedring av eldre trevinduer» (Byggforsk.no)
-
-### Energieffektivitet og tilgjengelighet (§ 2-5 første ledd)
-
-Prosjekt kan kvalifisere for lån etter andre og tredje ledd. Dette gjelder alle typer boligbygg. For flerboligbygg med felles trappeoppgang kan Husbanken innfri kravene, ved at felles trapperom blir oppgradert.
-
-### Hva slags tiltak kan finansieres? (§ 2-5 andre ledd)
-
-Som hovedregel skal oppgraderingen minimum omfatte energieffektivisering av yttertak, eller yttervegger inklusive vinduer/dører med tilhørende vindtetting. Husbanken kan fravike kravet til samtidig oppgradering av vegg og vindu etter en konkret vurdering i hver enkelt sak. Det må da dokumenteres lav total miljøbelastning eller betydelig høy gjenværende teknisk levetid.
-
-Krav til U-verdi i oppgraderte bygningsdeler:
-
-- Vinduer og dører maks. 1,00 i gjennomsnitt
-- Yttervegger maks. 0,22 (18-20 cm mineralull)
-- Yttertak maks. 0,15 (cirka 30 cm mineralull)
-- Yttervegg i mur, mot terreng, maks. 0,30 (cirka 10 cm mineralull)
-
-Krav til vegger i mur eller betong, helt eller delvis mot terreng, gjelder bare dersom det samtidig gjøres tiltak på veggen. Minst halvparten av isolasjonen må være på utsiden av veggen.
-
-Husbanken kan fravike krav til U-verdi for de enkelte bygningsdeler, så lenge det samlede varmetapstallet ikke øker jamfør Husbankens tiltaksmodell for energioppgradering. Dette gjelder varmetapstall uten medregnet ventilasjon og luftlekkasje (infiltrasjon).
-
-Prosjekter som oppfyller støtte fra Enova for oppgradering av bolig nivå 3 eller bedre (for privateide boliger) og Lavenergihus klasse 2 eller bedre for borettslag, vil automatisk oppfylle Husbankens energikriterier for lån til oppgradering.
-
-Se mer på [enova.no](https://www.enova.no/).
-
-Ved hovedombygging gjelder de samme krav til universell utforming og miljø/energi som for nybygg. Husbanken krever følgende dokumentasjon av energi­effektivisering:
-
-- En beskrivelse av energiytelsen til nåværende bygningsdeler, komponenter og installasjoner for eksempel tykkelse og type isolasjon. Dette kan gjerne være produktark fra produsenten.
-- En grundig beskrivelse av tiltak: U-verdier, materialvalg med mer.
-- Kontrakten med den utførende skal beskrive hvordan kriteriene skal oppfylles.
-- En beskrivelse av ventilasjonsløsning som sikrer tilstrekkelig luftskifte.
-- Beregning av energimerke før og etter tiltak. Se mer på [enova.no/energimerking](https://enova.no/energimerking)
-
-Ved eventuelle avvik og omfordeling av U-verdikravene, skal all dokumentasjon og alle beregninger av U-verdier, varmetapstall og så videre være i samsvar med NS 3031. Det er ikke anledning til å omfordele varmetap på fremtidige tiltak.
-
-Husbanken krever også dokumentasjon på at de planlagte tiltakene ikke er til hinder for videre oppgradering, som
-
-- installasjon av balansert ventilasjon
-- gode overganger mellom etterisolerte bygningsdeler som tak/vegg, vegg/grunnmur, sokkel/kjeller
-- trinnfri adkomst og andre tiltak som forbedrer tilgjengeligheten
-
-#### Nærmere om bokstav a) – f)
-
-1. Trinnfri adkomstvei fra biloppstillingsplass til inngangsdør som er lett å finne, brukbar for alle og har god belysning. Kontrast mellom gangvei og kantstein gir god veifinning.
-2. Inngangsdør som er enkel å åpne, har kontrast til omkringliggende vegger/karmer og er godt belyst. Foran inngangsdør skal det være et horisontalt hvileplan som gir snusirkel på minst 1500 mm utenfor dørens slagradius.
-3. Inngangsparti som er overdekket og har plass til barnevogn/rullestol under tak ved siden av inngangsdør.
-4. Endret inngangsplan handler om utvidet grunnflate eller endret planløsning som gir flere nødvendige boligfunksjoner i etasjen der inngangen er. Rom som ligger i tilbygg skal oppfylle kravene til universell utforming satt i NS 11001-2. Nye bygningsdeler skal også oppfylle kravene til energi og miljø i forskriften fra Husbanken.
-5. Terskelfrie døråpninger og 9 M-dører til alle nødvendige rom på inngangsplanet (inngangsparti/entre, stue, kjøkken, minst ett bad/toalett, minst ett soverom, uteplass).
-6. Tilgjengelig bad med romslig dusj samt god plass rundt toalett og servant. Veggene skal forsterkes for ettermontering av utstyr, som for eksempel håndtak, sete eller armstøtte – både i dusjsonen og ellers i rommet. Rommet skal ha terskelfri adkomst og 9 M-dør.
-
-Krav til godt trapperom for boliger med felles oppgang (punkt 10 i NS 11001-2):
-
-- Gulv i trapperom skal være sklisikkert, og inntrinn skal gi plass til hele foten.
-- Det skal være god markering av trappenese og trappetrinn ved god bruk av kontraster.
-- Ved nederste og øverste trinn skal det være et visuelt og taktilt oppmerksomhetsfelt/farefelt, som markerer at trappen starter/slutter.
-- Det skal være god belysning i trappen, slik at trinnene er godt synlige.
-- Det skal være håndlist på begge sider i hele trappeløpet, gjerne i to høyder.
-
-#### Krav til dokumentasjon av universell utforming
-
-Dokumentér at planlagte tiltak er tilnærmet NS 11001-2 (Norsk standard for universell utforming av byggverk) for den aktuelle bygningsdelen som oppgraderingen omfatter. Avvik fra NS 11001-2 skal begrunnes.
-
-Dokumentasjon skal vise nåværende utforming og utforming etter at oppgraderingen er gjennomført. Dette kan være bilder, skisser eller tegninger.
-
-Standarden NS 11001-2 kan skaffes på [standard.no](https://www.standard.no/).
-
-### Omfattende tiltak innenfor energi­effektivisering eller tilgjengelighet (§2-5 tredje ledd)
-
-#### Nærmere om bokstav a) - e)
-
-Husbanken kan også gi lån til omfattende og gode tiltak på ett av disse områdene:
-
-1. Prosjekt som sikrer trinnfri adkomst til alle leilighetene i en blokk ved etterinstallering av heis.
-2. Et tilgjengelig inngangsparti er et viktig aspekt av en universelt utformet bolig. Alle punktene nedenfor må være oppfylt: For mer informasjon se NS 11001-2, punkt 7 «Inngangsparti»
-  - Trinnfri adkomstvei fra biloppstillingsplass til inngangsdør som er lett å finne, brukbar for alle og har god belysning. Kontrast mellom gangvei og kantsteiner gir god veifinning.
-  - Inngangsdør skal være enkel å åpne (automatisk døråpner), ha kontrast til omkringliggende vegger/karmer og være godt belyst. Foran inngangsdøren skal det være et horisontalt hvileplan som gir en fri snusirkel på minst 1500 mm utenfor dørens slagradius.
-  - Inngangspartiet skal være overdekket og det skal være plass til barnevogn/rullestol under tak ved siden av inngangsdøren.
-3. Med nødvendige boligfunksjoner på inngangsplanet menes her: inngangsparti/entre, stue, kjøkken, minst ett soverom, bad med toalett og plass til vaskemaskin. Rommene må ikke oppfylle alle kravene i NS 11001-2 ved oppgradering innenfor husets eksisterende grunnflate, men du skal dokumentere at dette har vært vurdert. Begge punktene nedenfor må være oppfylt:
-  - Nye dører skal være 9 M-dør og terskelfrie, eller tersklene skal være avfaset.
-  - Om grunnflaten utvides (for å få alle nødvendige boligfunksjoner på inngangsplanet eller av andre grunner), skal rom som ligger i påbygg oppfylle krav til universell utforming satt i NS 11001-2. Nye bygningsdeler skal også oppfylle Husbankens krav til energi og miljø.
-4. Baderommet skal ligge på inngangsplanet. Alle punktene nedenfor må være oppfylt.
-  - Terskelfri tilkomst og 9 M-dør.
-  - Romslig dusj og god plass rundt toalett og servant.
-  - Forsterke veggene for å gi festemulighet til ettermontering av utstyr, som for eksempel håndtak, sete eller armstøtte både i dusjsonen og ellers i rommet.
-  - Toalett og bad med dusj bør være i samme rom. I eldre bygg er ofte toalett og dusj i rom ved siden av hverandre. Her vil det være aktuelt å slå disse sammen til et bad.
-5. Prosjekter som oppfyller krav til støtte fra Enova for oppgradering av bolig nivå 3 eller bedre (for privateide boliger) eller støtte for oppgradering til lavenergihus klasse 2 eller bedre for borettslag, vil automatisk oppfylle Husbankens energikrav for lån til oppgradering.
+Husbanken stiller de samme kravene til kvalifikasjonene til energirådgivere som Enova gjør.
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/bransje/veileder-laan/lan-til-boligkvalitet/oppgradering-av-eksisterende-bolig/) av norges-lover-bot.*
@@ -208,3 +133,4 @@ Husbanken kan også gi lån til omfattende og gode tiltak på ett av disse områ
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-18** Innhold endret (se git-historikk for diff)

@@ -1,32 +1,30 @@
-<!-- innholds-hash: 89b8ea823eef611a66c20ffca8cfd29a177ccda7d294b1f4efd6fb1fcdf4f8c0 -->
+<!-- innholds-hash: b073bb135187fa888061889673ffc9e183dbeec6643526e0b43d45d6a0c79535 -->
 
-# Lån til å bygge miljøvennlig bolig eller livsløpsbolig
+# Lån til å bygge klimavennlig bolig eller livsløpsbolig
 
 ## Kildeinformasjon
 
 - **Kilde:** Husbanken – https://www.husbanken.no/person/lan-fra-husbanken/bygge-miljovennlig-eller-livslopsbolig/
 - **Sist oppdatert (kilde):** ukjent
-- **Sist oppdatert i arkivet:** 2026-10-07T19:29:52Z
+- **Sist oppdatert i arkivet:** 2026-12-18T05:11:57Z
 
 ## Innhold
 
-## Lån til å bygge miljøvennlig bolig eller livsløpsbolig
+## Lån til å bygge klimavennlig bolig eller livsløpsbolig
 
-Du kan søke om lån fra Husbanken til å bygge bolig som oppfyller krav til enten tilgjengelighet eller miljø. Du kan bygge en livsløpsbolig som er tilpasset ulike faser i livet, eller en miljøvennlig bolig med godt inneklima og lav miljøbelastning.
+Du kan søke om lån fra Husbanken til å bygge bolig som oppfyller krav til enten klima eller tilgjengelighet. Du kan bygge en livsløpsbolig som er tilpasset ulike faser i livet, eller en klimavennlig bolig med lavt klimagassutslipp fra byggematerialene.
 
 Husbanken stiller krav til boligens kvaliteter ut over [byggteknisk forskrift TEK17](https://dibk.no/regelverk/byggteknisk-forskrift-tek17/).
+
+Endringer i låneordningen
+
+### Nye lånekriterier fra 2027 – Søknad åpner 1. februar
 
 ### Om lånet
 
 ### Krav til boligen
 
 ### Før du søker
-
-### Søk om lån
-
-Logg deg inn for å søke om lån:
-
-[Søk om lån](https://soknad-lan.husbanken.no/)
 
 ### Etter at du har søkt
 
@@ -38,7 +36,7 @@ Logg deg inn for å søke om lån:
 
 [Gebyrer](https://www.husbanken.no/rente/gebyr/)
 
-Sist oppdatert: 07.08.2026
+Sist oppdatert: 17.12.2026
 
 ---
 *Automatisk hentet fra [Husbanken](https://www.husbanken.no/person/lan-fra-husbanken/bygge-miljovennlig-eller-livslopsbolig/) av norges-lover-bot.*
@@ -46,3 +44,4 @@ Sist oppdatert: 07.08.2026
 ## Endringshistorikk
 
 - **2026-10-07** Første gang hentet
+- **2026-12-18** Innhold endret (se git-historikk for diff)

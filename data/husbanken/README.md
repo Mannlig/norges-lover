@@ -2,7 +2,7 @@
 
 Bostøtte, startlån og tilskudd fra Husbanken.
 
-**Antall dokumenter:** 681
+**Antall dokumenter:** 682
 
 ## Innhold
 
@@ -660,8 +660,9 @@ Bostøtte, startlån og tilskudd fra Husbanken.
 - [Datoer for utbetaling av bostøtte](person/bostotte/utbetalingsdatoer.md)
 - [Er du verge eller fullmektig?](person/bostotte/verge.md)
 - [Bostøtte](person/bostotte.md)
-- [Lån til å bygge miljøvennlig bolig eller livsløpsbolig](person/lan-fra-husbanken/bygge-miljovennlig-eller-livslopsbolig.md)
+- [Lån til å bygge klimavennlig bolig eller livsløpsbolig](person/lan-fra-husbanken/bygge-miljovennlig-eller-livslopsbolig.md)
 - [Lån til å kjøpe nybygget bolig i et godkjent prosjekt](person/lan-fra-husbanken/kjop.md)
+- [Lån til transformasjon av bygg til boliger](person/lan-fra-husbanken/lan-til-transformasjon-av-bygg-til-boliger.md)
 - [Hva koster boliglånet?](person/lan-fra-husbanken/lanekalkulator.md)
 - [Lån til å oppgradere bolig](person/lan-fra-husbanken/oppgradering.md)
 - [Lån og tilskudd fra Husbanken for privatpersoner](person/lan-fra-husbanken.md)

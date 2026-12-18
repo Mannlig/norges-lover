@@ -1,4 +1,4 @@
-<!-- innholds-hash: 45305364d444dc6bffde85b14babe9c83146ab2290be1991b4f32b227199089e -->
+<!-- innholds-hash: 2e774d31a36c7eacbeef53a53ba38b0595db380ebee432072af16dfb73f48dec -->
 
 # Statsbudsjett 2027
 
@@ -8,13 +8,13 @@
 - **Sak-ID:** 200445
 - **Type:** 1
 - **Korttittel:** Statsbudsjettet 2027 (kapitler fordelt til familie- og kulturkomiteen)
-- **Status:** 2
+- **Status:** 1
 - **Henvisning:** Prop. 1 S (2026–2027); Innst. 14 S (2026-2027)
 - **Komité:** Familie- og kulturkomiteen
 - **Emner:** Den norske kirke, Kultur, Sosiale tjenester, Sivilrett, Innvandrere, Internasjonalt samarbeid, Likestilling, Samer, Familie, Barn, Barnevern, Forskning, Funksjonshemmede, Departementer, Svangerskap, Bibliotek og litteratur, Kunst, Kringkasting, Merverdiavgift, Priser og konkurranseforhold, Forbrukersaker, Trossamfunn, Næringsutvikling, Kulturvern, Massemedier, Språk, Ungdommer, Idrett, Kommunenes økonomi, Lotteri og spill, Statseiendommer, Menneskerettigheter, Eu/eøs, Utviklingssamarbeid, Kommunikasjonsteknologi, Statsbudsjettet, Trygder, Rusmidler, Voksenopplæring, Industri, Psykisk helse, Frivillighet
-- **Behandlet i sesjon:** 
+- **Behandlet i sesjon:** 2026-2027
 - **Hentet fra sesjon:** 2026-2027 (stortingsperiode 2025-2029)
-- **Sist oppdatert i arkivet:** 2026-12-10T21:29:59Z
+- **Sist oppdatert i arkivet:** 2026-12-18T00:55:47Z
 - **Sak-URL:** https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200445
 
 > Dette er saksmetadata fra Stortinget, ikke lovtekst.
@@ -23,7 +23,7 @@
 
 ```json
 {
-  "behandlet_sesjon_id": null,
+  "behandlet_sesjon_id": "2026-2027",
   "dokumentgruppe": 1,
   "emne_liste": [
     {
@@ -354,7 +354,7 @@
     }
   ],
   "sist_oppdatert_dato": "/Date(1796857200000+0100)/",
-  "status": 2,
+  "status": 1,
   "tittel": "Statsbudsjett 2027",
   "type": 1
 }
@@ -369,3 +369,4 @@
 - **2026-10-19** Innhold endret (se git-historikk for diff)
 - **2026-12-02** Innhold endret (se git-historikk for diff)
 - **2026-12-10** Innhold endret (se git-historikk for diff)
+- **2026-12-18** Innhold endret (se git-historikk for diff)
